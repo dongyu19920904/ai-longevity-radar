@@ -1,23 +1,67 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-11-29T02:05:31.098554Z",
+  "generated_at": "2026-11-29T10:26:01.503154Z",
   "window_hours": 24,
-  "total_items_raw": 2,
-  "total_items_all_mode": 2,
+  "total_items_raw": 5,
+  "total_items_all_mode": 5,
   "items_all": [
     {
-      "id": "26b2ec4ba7462f0dd385dc874a0793f27132f413",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmdTNFU5RVlzQWNHanI1aW9ndmFsWFFFWkI4T3ZkQTVvRG5YUmFZeV9qbVJsVkFMY29sZElWeVF5Nk1HNWh1bEIzMV8tYTRmQkVMTXQ0S0Y3YzJwbWl4N0FBelVtcWgyaVdONXdzT0pwZHpuRjFmYUk5dlNDY2dWd00tcEUxbHlFaGliWjR6cl9PZw?oc=5",
+      "id": "4bb6f23e524bbc09fd88ef64c40b793e6bbf8b24",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMk9ESkdHb0luRGpUY0VXbm1SN3N6UU4wdk4tMENKekd6bk43Y3Y5NzFqcE5mRzlTSC12aDRPdXpZX3d5NkdrRlF6VUp0SEJWcGQ4Ukt4MTlzWUtIYUIzTXhvMHJqSlVGQjUybF8zVk8wTUo3Y2dqVmh0WWw4U2NndnBYaVdQUlJuaWY3MkZzZ3JZYnRnc0dJcTFWTE53ZjdwRVRnOWpOWG52TENrSGJwV213S3hJcGlLdUhHNzVyMW5KS040ZXFrRnVJWmFjRVRFN2FGVzJ1RUwweXcyelVlWnp4TGtzTVlOZzVGNjBRaDlGUS1aN2RoRg?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "source": "Google News · AI Longevity",
       "source_type": "news",
-      "title": "AI could help humans live to 1,400 years by stopping aging - RBC-Ukraine",
-      "title_en": "AI could help humans live to 1,400 years by stopping aging - RBC-Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmdTNFU5RVlzQWNHanI1aW9ndmFsWFFFWkI4T3ZkQTVvRG5YUmFZeV9qbVJsVkFMY29sZElWeVF5Nk1HNWh1bEIzMV8tYTRmQkVMTXQ0S0Y3YzJwbWl4N0FBelVtcWgyaVdONXdzT0pwZHpuRjFmYUk5dlNDY2dWd00tcEUxbHlFaGliWjR6cl9PZw?oc=5",
-      "published_at": "2026-11-28T20:15:00Z",
-      "first_seen_at": "2026-11-29T02:05:31.098554Z",
-      "last_seen_at": "2026-11-29T02:05:31.098554Z",
+      "title": "AI boost to detect Australia’s No.1 killer - Toowoomba Chronicle",
+      "title_en": "AI boost to detect Australia’s No.1 killer - Toowoomba Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMk9ESkdHb0luRGpUY0VXbm1SN3N6UU4wdk4tMENKekd6bk43Y3Y5NzFqcE5mRzlTSC12aDRPdXpZX3d5NkdrRlF6VUp0SEJWcGQ4Ukt4MTlzWUtIYUIzTXhvMHJqSlVGQjUybF8zVk8wTUo3Y2dqVmh0WWw4U2NndnBYaVdQUlJuaWY3MkZzZ3JZYnRnc0dJcTFWTE53ZjdwRVRnOWpOWG52TENrSGJwV213S3hJcGlLdUhHNzVyMW5KS040ZXFrRnVJWmFjRVRFN2FGVzJ1RUwweXcyelVlWnp4TGtzTVlOZzVGNjBRaDlGUS1aN2RoRg?oc=5",
+      "published_at": "2026-11-29T08:29:00Z",
+      "first_seen_at": "2026-11-29T10:26:01.503154Z",
+      "last_seen_at": "2026-11-29T10:26:01.503154Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.168,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_longevity_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "76f0435ce9ce935bf0e43ee473291fd89b29a5ca",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYjVSUWdtSHJUMTgxdTRhMk5BQzhCUUdaenkweVdnREZydmFIdW9wYUg1ZFJ2MXotTHBhRkZnQ05Hd2hKNUpfY2hzMTJPeEhwX2JGU294YllhelgxOW1aVGg5SS1JSGcxTTJoYW0tTWU5b3dQSndvZDdmV1lGOHllR3dnVTh3LUNKQUhz?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "China’s aging villages play host to AI talent hubs - The Japan Times",
+      "title_en": "China’s aging villages play host to AI talent hubs - The Japan Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYjVSUWdtSHJUMTgxdTRhMk5BQzhCUUdaenkweVdnREZydmFIdW9wYUg1ZFJ2MXotTHBhRkZnQ05Hd2hKNUpfY2hzMTJPeEhwX2JGU294YllhelgxOW1aVGg5SS1JSGcxTTJoYW0tTWU5b3dQSndvZDdmV1lGOHllR3dnVTh3LUNKQUhz?oc=5",
+      "published_at": "2026-11-29T02:52:00Z",
+      "first_seen_at": "2026-11-29T10:26:01.503154Z",
+      "last_seen_at": "2026-11-29T10:26:01.503154Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": false,
@@ -52,6 +96,102 @@
       "biological_context_signals": []
     },
     {
+      "id": "26b2ec4ba7462f0dd385dc874a0793f27132f413",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmdTNFU5RVlzQWNHanI1aW9ndmFsWFFFWkI4T3ZkQTVvRG5YUmFZeV9qbVJsVkFMY29sZElWeVF5Nk1HNWh1bEIzMV8tYTRmQkVMTXQ0S0Y3YzJwbWl4N0FBelVtcWgyaVdONXdzT0pwZHpuRjFmYUk5dlNDY2dWd00tcEUxbHlFaGliWjR6cl9PZw?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "AI could help humans live to 1,400 years by stopping aging - RBC-Ukraine",
+      "title_en": "AI could help humans live to 1,400 years by stopping aging - RBC-Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmdTNFU5RVlzQWNHanI1aW9ndmFsWFFFWkI4T3ZkQTVvRG5YUmFZeV9qbVJsVkFMY29sZElWeVF5Nk1HNWh1bEIzMV8tYTRmQkVMTXQ0S0Y3YzJwbWl4N0FBelVtcWgyaVdONXdzT0pwZHpuRjFmYUk5dlNDY2dWd00tcEUxbHlFaGliWjR6cl9PZw?oc=5",
+      "published_at": "2026-11-28T20:15:00Z",
+      "first_seen_at": "2026-11-29T02:05:31.098554Z",
+      "last_seen_at": "2026-11-29T10:26:01.503154Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": false,
+      "longevity_score": 0.0,
+      "signal_score": 0.137,
+      "domain_score": 0.0,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "weak_aging_without_biological_context",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "57e307684840157fffa1dafee5ba1341661b828b",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TXRiNUVxd3hiUThsQTJsSWJLZ1N0NFZSbEdyUUNoN21reFZTb0EtUUlBcWkyVDJJZUNqTF81OWhCVkhzSjFuYXd6emNFQy1Sb1VnX2IyMUNIMjVUZlhz?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317 - BigGo Finance",
+      "title_zh": "大卫·辛克莱的最新长寿研究：人类逆转衰老、癌症治愈和人工智能药物发现 #317 - BigGo Finance",
+      "title_en": "David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317 - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TXRiNUVxd3hiUThsQTJsSWJLZ1N0NFZSbEdyUUNoN21reFZTb0EtUUlBcWkyVDJJZUNqTF81OWhCVkhzSjFuYXd6emNFQy1Sb1VnX2IyMUNIMjVUZlhz?oc=5",
+      "published_at": "2026-11-28T16:57:51Z",
+      "first_seen_at": "2026-11-29T10:26:01.503154Z",
+      "last_seen_at": "2026-11-29T10:26:01.503154Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.605,
+      "domain_score": 0.7,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "drug_discovery"
+      ],
+      "primary_topic": "drug_discovery",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging",
+        "longevity"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "drug discovery"
+      ],
+      "biological_context_signals": []
+    },
+    {
       "id": "83e736537097f219391ef6b62f54260bbde57e21",
       "canonical_key": "url:https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
       "site_id": "official_rss",
@@ -63,7 +203,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
       "published_at": "2026-11-28T13:44:12Z",
       "first_seen_at": "2026-11-28T20:55:46.582544Z",
-      "last_seen_at": "2026-11-29T02:05:31.098554Z",
+      "last_seen_at": "2026-11-29T10:26:01.503154Z",
       "ai_is_related": false,
       "ai_score": 0.08,
       "longevity_is_related": true,
@@ -103,18 +243,62 @@
   ],
   "items_all_raw": [
     {
-      "id": "26b2ec4ba7462f0dd385dc874a0793f27132f413",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmdTNFU5RVlzQWNHanI1aW9ndmFsWFFFWkI4T3ZkQTVvRG5YUmFZeV9qbVJsVkFMY29sZElWeVF5Nk1HNWh1bEIzMV8tYTRmQkVMTXQ0S0Y3YzJwbWl4N0FBelVtcWgyaVdONXdzT0pwZHpuRjFmYUk5dlNDY2dWd00tcEUxbHlFaGliWjR6cl9PZw?oc=5",
+      "id": "4bb6f23e524bbc09fd88ef64c40b793e6bbf8b24",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMk9ESkdHb0luRGpUY0VXbm1SN3N6UU4wdk4tMENKekd6bk43Y3Y5NzFqcE5mRzlTSC12aDRPdXpZX3d5NkdrRlF6VUp0SEJWcGQ4Ukt4MTlzWUtIYUIzTXhvMHJqSlVGQjUybF8zVk8wTUo3Y2dqVmh0WWw4U2NndnBYaVdQUlJuaWY3MkZzZ3JZYnRnc0dJcTFWTE53ZjdwRVRnOWpOWG52TENrSGJwV213S3hJcGlLdUhHNzVyMW5KS040ZXFrRnVJWmFjRVRFN2FGVzJ1RUwweXcyelVlWnp4TGtzTVlOZzVGNjBRaDlGUS1aN2RoRg?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "source": "Google News · AI Longevity",
       "source_type": "news",
-      "title": "AI could help humans live to 1,400 years by stopping aging - RBC-Ukraine",
-      "title_en": "AI could help humans live to 1,400 years by stopping aging - RBC-Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmdTNFU5RVlzQWNHanI1aW9ndmFsWFFFWkI4T3ZkQTVvRG5YUmFZeV9qbVJsVkFMY29sZElWeVF5Nk1HNWh1bEIzMV8tYTRmQkVMTXQ0S0Y3YzJwbWl4N0FBelVtcWgyaVdONXdzT0pwZHpuRjFmYUk5dlNDY2dWd00tcEUxbHlFaGliWjR6cl9PZw?oc=5",
-      "published_at": "2026-11-28T20:15:00Z",
-      "first_seen_at": "2026-11-29T02:05:31.098554Z",
-      "last_seen_at": "2026-11-29T02:05:31.098554Z",
+      "title": "AI boost to detect Australia’s No.1 killer - Toowoomba Chronicle",
+      "title_en": "AI boost to detect Australia’s No.1 killer - Toowoomba Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMk9ESkdHb0luRGpUY0VXbm1SN3N6UU4wdk4tMENKekd6bk43Y3Y5NzFqcE5mRzlTSC12aDRPdXpZX3d5NkdrRlF6VUp0SEJWcGQ4Ukt4MTlzWUtIYUIzTXhvMHJqSlVGQjUybF8zVk8wTUo3Y2dqVmh0WWw4U2NndnBYaVdQUlJuaWY3MkZzZ3JZYnRnc0dJcTFWTE53ZjdwRVRnOWpOWG52TENrSGJwV213S3hJcGlLdUhHNzVyMW5KS040ZXFrRnVJWmFjRVRFN2FGVzJ1RUwweXcyelVlWnp4TGtzTVlOZzVGNjBRaDlGUS1aN2RoRg?oc=5",
+      "published_at": "2026-11-29T08:29:00Z",
+      "first_seen_at": "2026-11-29T10:26:01.503154Z",
+      "last_seen_at": "2026-11-29T10:26:01.503154Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.168,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_longevity_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "76f0435ce9ce935bf0e43ee473291fd89b29a5ca",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYjVSUWdtSHJUMTgxdTRhMk5BQzhCUUdaenkweVdnREZydmFIdW9wYUg1ZFJ2MXotTHBhRkZnQ05Hd2hKNUpfY2hzMTJPeEhwX2JGU294YllhelgxOW1aVGg5SS1JSGcxTTJoYW0tTWU5b3dQSndvZDdmV1lGOHllR3dnVTh3LUNKQUhz?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "China’s aging villages play host to AI talent hubs - The Japan Times",
+      "title_en": "China’s aging villages play host to AI talent hubs - The Japan Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYjVSUWdtSHJUMTgxdTRhMk5BQzhCUUdaenkweVdnREZydmFIdW9wYUg1ZFJ2MXotTHBhRkZnQ05Hd2hKNUpfY2hzMTJPeEhwX2JGU294YllhelgxOW1aVGg5SS1JSGcxTTJoYW0tTWU5b3dQSndvZDdmV1lGOHllR3dnVTh3LUNKQUhz?oc=5",
+      "published_at": "2026-11-29T02:52:00Z",
+      "first_seen_at": "2026-11-29T10:26:01.503154Z",
+      "last_seen_at": "2026-11-29T10:26:01.503154Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": false,
@@ -149,6 +333,102 @@
       "biological_context_signals": []
     },
     {
+      "id": "26b2ec4ba7462f0dd385dc874a0793f27132f413",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmdTNFU5RVlzQWNHanI1aW9ndmFsWFFFWkI4T3ZkQTVvRG5YUmFZeV9qbVJsVkFMY29sZElWeVF5Nk1HNWh1bEIzMV8tYTRmQkVMTXQ0S0Y3YzJwbWl4N0FBelVtcWgyaVdONXdzT0pwZHpuRjFmYUk5dlNDY2dWd00tcEUxbHlFaGliWjR6cl9PZw?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "AI could help humans live to 1,400 years by stopping aging - RBC-Ukraine",
+      "title_en": "AI could help humans live to 1,400 years by stopping aging - RBC-Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmdTNFU5RVlzQWNHanI1aW9ndmFsWFFFWkI4T3ZkQTVvRG5YUmFZeV9qbVJsVkFMY29sZElWeVF5Nk1HNWh1bEIzMV8tYTRmQkVMTXQ0S0Y3YzJwbWl4N0FBelVtcWgyaVdONXdzT0pwZHpuRjFmYUk5dlNDY2dWd00tcEUxbHlFaGliWjR6cl9PZw?oc=5",
+      "published_at": "2026-11-28T20:15:00Z",
+      "first_seen_at": "2026-11-29T02:05:31.098554Z",
+      "last_seen_at": "2026-11-29T10:26:01.503154Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": false,
+      "longevity_score": 0.0,
+      "signal_score": 0.137,
+      "domain_score": 0.0,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "weak_aging_without_biological_context",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "57e307684840157fffa1dafee5ba1341661b828b",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TXRiNUVxd3hiUThsQTJsSWJLZ1N0NFZSbEdyUUNoN21reFZTb0EtUUlBcWkyVDJJZUNqTF81OWhCVkhzSjFuYXd6emNFQy1Sb1VnX2IyMUNIMjVUZlhz?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317 - BigGo Finance",
+      "title_zh": "大卫·辛克莱的最新长寿研究：人类逆转衰老、癌症治愈和人工智能药物发现 #317 - BigGo Finance",
+      "title_en": "David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317 - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TXRiNUVxd3hiUThsQTJsSWJLZ1N0NFZSbEdyUUNoN21reFZTb0EtUUlBcWkyVDJJZUNqTF81OWhCVkhzSjFuYXd6emNFQy1Sb1VnX2IyMUNIMjVUZlhz?oc=5",
+      "published_at": "2026-11-28T16:57:51Z",
+      "first_seen_at": "2026-11-29T10:26:01.503154Z",
+      "last_seen_at": "2026-11-29T10:26:01.503154Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.605,
+      "domain_score": 0.7,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "drug_discovery"
+      ],
+      "primary_topic": "drug_discovery",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging",
+        "longevity"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "drug discovery"
+      ],
+      "biological_context_signals": []
+    },
+    {
       "id": "83e736537097f219391ef6b62f54260bbde57e21",
       "canonical_key": "url:https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
       "site_id": "official_rss",
@@ -160,7 +440,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
       "published_at": "2026-11-28T13:44:12Z",
       "first_seen_at": "2026-11-28T20:55:46.582544Z",
-      "last_seen_at": "2026-11-29T02:05:31.098554Z",
+      "last_seen_at": "2026-11-29T10:26:01.503154Z",
       "ai_is_related": false,
       "ai_score": 0.08,
       "longevity_is_related": true,
