@@ -1,23 +1,258 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-11-29T10:26:01.503154Z",
+  "generated_at": "2026-11-29T19:14:56.560092Z",
   "window_hours": 24,
-  "total_items_raw": 5,
-  "total_items_all_mode": 5,
+  "total_items_raw": 12,
+  "total_items_all_mode": 12,
   "items_all": [
+    {
+      "id": "267636f70a0c49876629cd27199043936861d441",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMieEFVX3lxTE1mdm9uWUYtem5BX0VURHRpNXRxNnZGa2NtVFYtVWo3b3FBRzI4SUItSE9sYjlyOFB6SF9INEQ1Y3QxUmswY24ySGtGQlRFQWpXaXdkT1ZOeHF1TGJ1N3dobUowNDlSQ2NDdGtKNGtVeXNtWGNwUDdqbA?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "China’s aging villages play host to AI talent hubs - Taipei Times",
+      "title_en": "China’s aging villages play host to AI talent hubs - Taipei Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mdm9uWUYtem5BX0VURHRpNXRxNnZGa2NtVFYtVWo3b3FBRzI4SUItSE9sYjlyOFB6SF9INEQ1Y3QxUmswY24ySGtGQlRFQWpXaXdkT1ZOeHF1TGJ1N3dobUowNDlSQ2NDdGtKNGtVeXNtWGNwUDdqbA?oc=5",
+      "published_at": "2026-11-29T16:00:00Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": false,
+      "longevity_score": 0.0,
+      "signal_score": 0.137,
+      "domain_score": 0.0,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "weak_aging_without_biological_context",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "58f05dffcf9711cd3bd9db8df59c853ef0f880f4",
+      "canonical_key": "url:https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "ScienceDaily Healthy Aging",
+      "source_type": "news",
+      "title": "Memory loss may not be the first warning sign of Alzheimer’s",
+      "title_en": "Memory loss may not be the first warning sign of Alzheimer’s",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+      "published_at": "2026-11-29T13:17:14Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.46,
+      "domain_score": 0.6,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain",
+        "cognitive",
+        "disease"
+      ]
+    },
+    {
+      "id": "9ea3f05bc3fb02484b21cd6340ec1dcd8754e45a",
+      "canonical_key": "url:https://www.fightaging.org/archives/2026/11/fight-aging-newsletter-november-30th-2026",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Fight Aging!",
+      "source_type": "news",
+      "title": "Fight Aging! Newsletter, November 30th 2026",
+      "title_en": "Fight Aging! Newsletter, November 30th 2026",
+      "url": "https://www.fightaging.org/archives/2026/11/fight-aging-newsletter-november-30th-2026",
+      "published_at": "2026-11-29T12:21:59Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.8,
+      "signal_score": 0.56,
+      "domain_score": 0.8,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "age-related",
+        "aging",
+        "longevity"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "disease risk"
+      ],
+      "biological_context_signals": [
+        "disease",
+        "medicine"
+      ]
+    },
+    {
+      "id": "880d9bd23c41749c67dbd21f784d4b5ecf15d10f",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMie0FVX3lxTE9FWkM2cWRzT2wyNERubTRqMF9qUEtjbjJyVGIzMEZyYmU5dVdGVEtIQnVKX2hwTFV3Rkt2YzlBNXVnSkJfNmZ5WHJ0UGhzSktqLWZYdHBmV3FKSVRKUUxjbUZqeHpZQlhVMEt5cjd5MHBwWFlpRzJYZ3RXaw?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "China's aging villages play host to AI talent hubs - Tech Xplore",
+      "title_en": "China's aging villages play host to AI talent hubs - Tech Xplore",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FWkM2cWRzT2wyNERubTRqMF9qUEtjbjJyVGIzMEZyYmU5dVdGVEtIQnVKX2hwTFV3Rkt2YzlBNXVnSkJfNmZ5WHJ0UGhzSktqLWZYdHBmV3FKSVRKUUxjbUZqeHpZQlhVMEt5cjd5MHBwWFlpRzJYZ3RXaw?oc=5",
+      "published_at": "2026-11-29T11:40:01Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": false,
+      "longevity_score": 0.0,
+      "signal_score": 0.137,
+      "domain_score": 0.0,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "weak_aging_without_biological_context",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "3927ac9153b308db145f47ae330fefd5219b3abe",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMigAJBVV95cUxPRnl5empjVDluOXctZ3FCZmNhblBPNU41MVlMMFMwQmpiYTUxMXpzYnRVajM2Vkt6TWFGN042aXROSkdLaTNTM3VtZlN2TjloRUdwUnFxaHBtYTlNeXdlX09IMkx1dHRrNk15aG1wbUkzWGZkNlZrUXRKMlpDcTRlQ09WVWxqbTRVSVZlRWdtUEsyczJGajk2UHdIM1ctRVFlNUNiYzdBSEtPazM2UWk5dlhfNzY3RkQ5cVM5MkgwYkd2a01NOXVtLTdieFFCcENXNFhxX2pWZzdlTmtaNFpIQ0NLc2txcEd2WVl2N3dtLXJFTk1Gam9JRW5HNDg4YllY0gGGAkFVX3lxTE5zaEZaYW9STVhHWkZDd3VLV2x5MGlHZFBzSkp5Zk1sT2lOZlE4eWU4QTlQblduRjctd3FsZmhYN25OVk1YNEtWOGdiZ1A0ak93Njh4WjZRRU9vTG5vX3ZKY0FSVzJTblNlclVGbVhCSDM4S0tfWnAtUW80a21OUzRFX2lBd3JmcllqZG40SHNDZHZjekpZMk52VDdpUDctTXU0a1NFU0R4U0NDU19zYVNUZlAxWjB4YlNHMGdvOTRucTBIMXF3Wld0eFRtcV82RGRhbkplcUF5YXNjUjduX19qcmg2OVR2YVR3dXU0VG83aFotb21TYWZ1MHdPemhuekhiRkJvVkE?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "AI boost to detect Australia’s No.1 killer - News.com.au",
+      "title_en": "AI boost to detect Australia’s No.1 killer - News.com.au",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRnl5empjVDluOXctZ3FCZmNhblBPNU41MVlMMFMwQmpiYTUxMXpzYnRVajM2Vkt6TWFGN042aXROSkdLaTNTM3VtZlN2TjloRUdwUnFxaHBtYTlNeXdlX09IMkx1dHRrNk15aG1wbUkzWGZkNlZrUXRKMlpDcTRlQ09WVWxqbTRVSVZlRWdtUEsyczJGajk2UHdIM1ctRVFlNUNiYzdBSEtPazM2UWk5dlhfNzY3RkQ5cVM5MkgwYkd2a01NOXVtLTdieFFCcENXNFhxX2pWZzdlTmtaNFpIQ0NLc2txcEd2WVl2N3dtLXJFTk1Gam9JRW5HNDg4YllY0gGGAkFVX3lxTE5zaEZaYW9STVhHWkZDd3VLV2x5MGlHZFBzSkp5Zk1sT2lOZlE4eWU4QTlQblduRjctd3FsZmhYN25OVk1YNEtWOGdiZ1A0ak93Njh4WjZRRU9vTG5vX3ZKY0FSVzJTblNlclVGbVhCSDM4S0tfWnAtUW80a21OUzRFX2lBd3JmcllqZG40SHNDZHZjekpZMk52VDdpUDctTXU0a1NFU0R4U0NDU19zYVNUZlAxWjB4YlNHMGdvOTRucTBIMXF3Wld0eFRtcV82RGRhbkplcUF5YXNjUjduX19qcmg2OVR2YVR3dXU0VG83aFotb21TYWZ1MHdPemhuekhiRkJvVkE?oc=5",
+      "published_at": "2026-11-29T08:56:38Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.168,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_longevity_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
     {
       "id": "4bb6f23e524bbc09fd88ef64c40b793e6bbf8b24",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMk9ESkdHb0luRGpUY0VXbm1SN3N6UU4wdk4tMENKekd6bk43Y3Y5NzFqcE5mRzlTSC12aDRPdXpZX3d5NkdrRlF6VUp0SEJWcGQ4Ukt4MTlzWUtIYUIzTXhvMHJqSlVGQjUybF8zVk8wTUo3Y2dqVmh0WWw4U2NndnBYaVdQUlJuaWY3MkZzZ3JZYnRnc0dJcTFWTE53ZjdwRVRnOWpOWG52TENrSGJwV213S3hJcGlLdUhHNzVyMW5KS040ZXFrRnVJWmFjRVRFN2FGVzJ1RUwweXcyelVlWnp4TGtzTVlOZzVGNjBRaDlGUS1aN2RoRg?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
+      "source": "Google News · Brain Age",
       "source_type": "news",
       "title": "AI boost to detect Australia’s No.1 killer - Toowoomba Chronicle",
       "title_en": "AI boost to detect Australia’s No.1 killer - Toowoomba Chronicle",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMk9ESkdHb0luRGpUY0VXbm1SN3N6UU4wdk4tMENKekd6bk43Y3Y5NzFqcE5mRzlTSC12aDRPdXpZX3d5NkdrRlF6VUp0SEJWcGQ4Ukt4MTlzWUtIYUIzTXhvMHJqSlVGQjUybF8zVk8wTUo3Y2dqVmh0WWw4U2NndnBYaVdQUlJuaWY3MkZzZ3JZYnRnc0dJcTFWTE53ZjdwRVRnOWpOWG52TENrSGJwV213S3hJcGlLdUhHNzVyMW5KS040ZXFrRnVJWmFjRVRFN2FGVzJ1RUwweXcyelVlWnp4TGtzTVlOZzVGNjBRaDlGUS1aN2RoRg?oc=5",
       "published_at": "2026-11-29T08:29:00Z",
       "first_seen_at": "2026-11-29T10:26:01.503154Z",
-      "last_seen_at": "2026-11-29T10:26:01.503154Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": false,
@@ -96,6 +331,134 @@
       "biological_context_signals": []
     },
     {
+      "id": "4b0b50bac583e8f7a8319f144a0bdca7e799e1f9",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13814727",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Mitochondrial and inflammatory mechanisms linking SGLT2 inhibition to cardiac aging: a narrative review of mitohormesis, NLRP3 suppression, and cellular senescence",
+      "title_en": "Mitochondrial and inflammatory mechanisms linking SGLT2 inhibition to cardiac aging: a narrative review of mitohormesis, NLRP3 suppression, and cellular senescence",
+      "url": "https://europepmc.org/article/MED/PMC13814727",
+      "published_at": "2026-11-29T00:00:00Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": true,
+      "longevity_score": 0.76,
+      "signal_score": 0.665,
+      "domain_score": 0.76,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "aging_mechanism"
+      ],
+      "primary_topic": "aging_mechanism",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging",
+        "senescence"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cellular"
+      ]
+    },
+    {
+      "id": "01bb38e5755057b9bdd8ba63f64b7851ef431174",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13814722",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Nanotechnology-based targeted drug delivery systems in cancer therapy",
+      "title_en": "Nanotechnology-based targeted drug delivery systems in cancer therapy",
+      "url": "https://europepmc.org/article/MED/PMC13814722",
+      "published_at": "2026-11-29T00:00:00Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.22,
+      "signal_score": 0.18,
+      "domain_score": 0.22,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "7ac7a8d90ae9a86ff8f8d08778ee8ff0f40289a7",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13815260",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Skin in Deep Space: Dermatological Challenges of Long-Duration Lunar and Mars Exploration Missions",
+      "title_en": "Skin in Deep Space: Dermatological Challenges of Long-Duration Lunar and Mars Exploration Missions",
+      "url": "https://europepmc.org/article/MED/PMC13815260",
+      "published_at": "2026-11-29T00:00:00Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.22,
+      "signal_score": 0.18,
+      "domain_score": 0.22,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
       "id": "26b2ec4ba7462f0dd385dc874a0793f27132f413",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmdTNFU5RVlzQWNHanI1aW9ndmFsWFFFWkI4T3ZkQTVvRG5YUmFZeV9qbVJsVkFMY29sZElWeVF5Nk1HNWh1bEIzMV8tYTRmQkVMTXQ0S0Y3YzJwbWl4N0FBelVtcWgyaVdONXdzT0pwZHpuRjFmYUk5dlNDY2dWd00tcEUxbHlFaGliWjR6cl9PZw?oc=5",
       "site_id": "official_rss",
@@ -142,77 +505,27 @@
       "biological_context_signals": []
     },
     {
-      "id": "57e307684840157fffa1dafee5ba1341661b828b",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TXRiNUVxd3hiUThsQTJsSWJLZ1N0NFZSbEdyUUNoN21reFZTb0EtUUlBcWkyVDJJZUNqTF81OWhCVkhzSjFuYXd6emNFQy1Sb1VnX2IyMUNIMjVUZlhz?oc=5",
+      "id": "1e45fd3df9c4279bdd8c592d1b654b3c87820363",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWWY2cFV6TFo4TFR4dGFQdkZJT2VuWHpSRkdYOHVxNndXZEhTTm1tdlJXWFBEZUlXamt4TVA2Y0NMR1NUWHFTbzkwTVphcnpyUTYxaU5FZ2NJaW05bU5Ua0FKaW9VVUlEb2xEY1pBNndGb0dncXM0YTZwWmJhWTBaMW5MUmxYaG52VUZn?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
+      "source": "Google News · Healthy Aging AI",
       "source_type": "news",
-      "title": "David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317 - BigGo Finance",
-      "title_zh": "大卫·辛克莱的最新长寿研究：人类逆转衰老、癌症治愈和人工智能药物发现 #317 - BigGo Finance",
-      "title_en": "David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317 - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TXRiNUVxd3hiUThsQTJsSWJLZ1N0NFZSbEdyUUNoN21reFZTb0EtUUlBcWkyVDJJZUNqTF81OWhCVkhzSjFuYXd6emNFQy1Sb1VnX2IyMUNIMjVUZlhz?oc=5",
-      "published_at": "2026-11-28T16:57:51Z",
-      "first_seen_at": "2026-11-29T10:26:01.503154Z",
-      "last_seen_at": "2026-11-29T10:26:01.503154Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
+      "title": "10 Key Signs of Healthy Aging That Go Beyond Blood Tests - SSBCrack",
+      "title_en": "10 Key Signs of Healthy Aging That Go Beyond Blood Tests - SSBCrack",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWWY2cFV6TFo4TFR4dGFQdkZJT2VuWHpSRkdYOHVxNndXZEhTTm1tdlJXWFBEZUlXamt4TVA2Y0NMR1NUWHFTbzkwTVphcnpyUTYxaU5FZ2NJaW05bU5Ua0FKaW9VVUlEb2xEY1pBNndGb0dncXM0YTZwWmJhWTBaMW5MUmxYaG52VUZn?oc=5",
+      "published_at": "2026-11-28T19:56:17Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
       "longevity_is_related": true,
       "longevity_score": 0.7,
-      "signal_score": 0.605,
+      "signal_score": 0.51,
       "domain_score": 0.7,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "drug_discovery"
-      ],
-      "primary_topic": "drug_discovery",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "aging",
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [
-        "drug discovery"
-      ],
-      "biological_context_signals": []
-    },
-    {
-      "id": "83e736537097f219391ef6b62f54260bbde57e21",
-      "canonical_key": "url:https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "ScienceDaily Healthy Aging",
-      "source_type": "news",
-      "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-      "title_en": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-      "published_at": "2026-11-28T13:44:12Z",
-      "first_seen_at": "2026-11-28T20:55:46.582544Z",
-      "last_seen_at": "2026-11-29T10:26:01.503154Z",
-      "ai_is_related": false,
-      "ai_score": 0.08,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.184,
-      "domain_score": 0.6,
-      "relevance_tier": "all",
-      "relevance_path": "insufficient_domain_evidence",
-      "selection_reason": "仅保留在全部来源层",
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
       "topics": [
         "ai_longevity"
       ],
@@ -228,33 +541,264 @@
       "ai_signals": [],
       "longevity_signals": [
         "aging",
-        "anti-aging"
+        "healthy aging"
       ],
-      "noise_signals": [
-        "weight loss"
-      ],
+      "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
-      "biological_context_signals": [
-        "immune"
-      ]
+      "biological_context_signals": []
     }
   ],
   "items_all_raw": [
     {
+      "id": "267636f70a0c49876629cd27199043936861d441",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMieEFVX3lxTE1mdm9uWUYtem5BX0VURHRpNXRxNnZGa2NtVFYtVWo3b3FBRzI4SUItSE9sYjlyOFB6SF9INEQ1Y3QxUmswY24ySGtGQlRFQWpXaXdkT1ZOeHF1TGJ1N3dobUowNDlSQ2NDdGtKNGtVeXNtWGNwUDdqbA?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "China’s aging villages play host to AI talent hubs - Taipei Times",
+      "title_en": "China’s aging villages play host to AI talent hubs - Taipei Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mdm9uWUYtem5BX0VURHRpNXRxNnZGa2NtVFYtVWo3b3FBRzI4SUItSE9sYjlyOFB6SF9INEQ1Y3QxUmswY24ySGtGQlRFQWpXaXdkT1ZOeHF1TGJ1N3dobUowNDlSQ2NDdGtKNGtVeXNtWGNwUDdqbA?oc=5",
+      "published_at": "2026-11-29T16:00:00Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": false,
+      "longevity_score": 0.0,
+      "signal_score": 0.137,
+      "domain_score": 0.0,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "weak_aging_without_biological_context",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "58f05dffcf9711cd3bd9db8df59c853ef0f880f4",
+      "canonical_key": "url:https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "ScienceDaily Healthy Aging",
+      "source_type": "news",
+      "title": "Memory loss may not be the first warning sign of Alzheimer’s",
+      "title_en": "Memory loss may not be the first warning sign of Alzheimer’s",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+      "published_at": "2026-11-29T13:17:14Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.46,
+      "domain_score": 0.6,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain",
+        "cognitive",
+        "disease"
+      ]
+    },
+    {
+      "id": "9ea3f05bc3fb02484b21cd6340ec1dcd8754e45a",
+      "canonical_key": "url:https://www.fightaging.org/archives/2026/11/fight-aging-newsletter-november-30th-2026",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Fight Aging!",
+      "source_type": "news",
+      "title": "Fight Aging! Newsletter, November 30th 2026",
+      "title_en": "Fight Aging! Newsletter, November 30th 2026",
+      "url": "https://www.fightaging.org/archives/2026/11/fight-aging-newsletter-november-30th-2026",
+      "published_at": "2026-11-29T12:21:59Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.8,
+      "signal_score": 0.56,
+      "domain_score": 0.8,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "age-related",
+        "aging",
+        "longevity"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "disease risk"
+      ],
+      "biological_context_signals": [
+        "disease",
+        "medicine"
+      ]
+    },
+    {
+      "id": "880d9bd23c41749c67dbd21f784d4b5ecf15d10f",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMie0FVX3lxTE9FWkM2cWRzT2wyNERubTRqMF9qUEtjbjJyVGIzMEZyYmU5dVdGVEtIQnVKX2hwTFV3Rkt2YzlBNXVnSkJfNmZ5WHJ0UGhzSktqLWZYdHBmV3FKSVRKUUxjbUZqeHpZQlhVMEt5cjd5MHBwWFlpRzJYZ3RXaw?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "China's aging villages play host to AI talent hubs - Tech Xplore",
+      "title_en": "China's aging villages play host to AI talent hubs - Tech Xplore",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FWkM2cWRzT2wyNERubTRqMF9qUEtjbjJyVGIzMEZyYmU5dVdGVEtIQnVKX2hwTFV3Rkt2YzlBNXVnSkJfNmZ5WHJ0UGhzSktqLWZYdHBmV3FKSVRKUUxjbUZqeHpZQlhVMEt5cjd5MHBwWFlpRzJYZ3RXaw?oc=5",
+      "published_at": "2026-11-29T11:40:01Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": false,
+      "longevity_score": 0.0,
+      "signal_score": 0.137,
+      "domain_score": 0.0,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "weak_aging_without_biological_context",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "3927ac9153b308db145f47ae330fefd5219b3abe",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMigAJBVV95cUxPRnl5empjVDluOXctZ3FCZmNhblBPNU41MVlMMFMwQmpiYTUxMXpzYnRVajM2Vkt6TWFGN042aXROSkdLaTNTM3VtZlN2TjloRUdwUnFxaHBtYTlNeXdlX09IMkx1dHRrNk15aG1wbUkzWGZkNlZrUXRKMlpDcTRlQ09WVWxqbTRVSVZlRWdtUEsyczJGajk2UHdIM1ctRVFlNUNiYzdBSEtPazM2UWk5dlhfNzY3RkQ5cVM5MkgwYkd2a01NOXVtLTdieFFCcENXNFhxX2pWZzdlTmtaNFpIQ0NLc2txcEd2WVl2N3dtLXJFTk1Gam9JRW5HNDg4YllY0gGGAkFVX3lxTE5zaEZaYW9STVhHWkZDd3VLV2x5MGlHZFBzSkp5Zk1sT2lOZlE4eWU4QTlQblduRjctd3FsZmhYN25OVk1YNEtWOGdiZ1A0ak93Njh4WjZRRU9vTG5vX3ZKY0FSVzJTblNlclVGbVhCSDM4S0tfWnAtUW80a21OUzRFX2lBd3JmcllqZG40SHNDZHZjekpZMk52VDdpUDctTXU0a1NFU0R4U0NDU19zYVNUZlAxWjB4YlNHMGdvOTRucTBIMXF3Wld0eFRtcV82RGRhbkplcUF5YXNjUjduX19qcmg2OVR2YVR3dXU0VG83aFotb21TYWZ1MHdPemhuekhiRkJvVkE?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "AI boost to detect Australia’s No.1 killer - News.com.au",
+      "title_en": "AI boost to detect Australia’s No.1 killer - News.com.au",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRnl5empjVDluOXctZ3FCZmNhblBPNU41MVlMMFMwQmpiYTUxMXpzYnRVajM2Vkt6TWFGN042aXROSkdLaTNTM3VtZlN2TjloRUdwUnFxaHBtYTlNeXdlX09IMkx1dHRrNk15aG1wbUkzWGZkNlZrUXRKMlpDcTRlQ09WVWxqbTRVSVZlRWdtUEsyczJGajk2UHdIM1ctRVFlNUNiYzdBSEtPazM2UWk5dlhfNzY3RkQ5cVM5MkgwYkd2a01NOXVtLTdieFFCcENXNFhxX2pWZzdlTmtaNFpIQ0NLc2txcEd2WVl2N3dtLXJFTk1Gam9JRW5HNDg4YllY0gGGAkFVX3lxTE5zaEZaYW9STVhHWkZDd3VLV2x5MGlHZFBzSkp5Zk1sT2lOZlE4eWU4QTlQblduRjctd3FsZmhYN25OVk1YNEtWOGdiZ1A0ak93Njh4WjZRRU9vTG5vX3ZKY0FSVzJTblNlclVGbVhCSDM4S0tfWnAtUW80a21OUzRFX2lBd3JmcllqZG40SHNDZHZjekpZMk52VDdpUDctTXU0a1NFU0R4U0NDU19zYVNUZlAxWjB4YlNHMGdvOTRucTBIMXF3Wld0eFRtcV82RGRhbkplcUF5YXNjUjduX19qcmg2OVR2YVR3dXU0VG83aFotb21TYWZ1MHdPemhuekhiRkJvVkE?oc=5",
+      "published_at": "2026-11-29T08:56:38Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.168,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_longevity_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
       "id": "4bb6f23e524bbc09fd88ef64c40b793e6bbf8b24",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMk9ESkdHb0luRGpUY0VXbm1SN3N6UU4wdk4tMENKekd6bk43Y3Y5NzFqcE5mRzlTSC12aDRPdXpZX3d5NkdrRlF6VUp0SEJWcGQ4Ukt4MTlzWUtIYUIzTXhvMHJqSlVGQjUybF8zVk8wTUo3Y2dqVmh0WWw4U2NndnBYaVdQUlJuaWY3MkZzZ3JZYnRnc0dJcTFWTE53ZjdwRVRnOWpOWG52TENrSGJwV213S3hJcGlLdUhHNzVyMW5KS040ZXFrRnVJWmFjRVRFN2FGVzJ1RUwweXcyelVlWnp4TGtzTVlOZzVGNjBRaDlGUS1aN2RoRg?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
+      "source": "Google News · Brain Age",
       "source_type": "news",
       "title": "AI boost to detect Australia’s No.1 killer - Toowoomba Chronicle",
       "title_en": "AI boost to detect Australia’s No.1 killer - Toowoomba Chronicle",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMk9ESkdHb0luRGpUY0VXbm1SN3N6UU4wdk4tMENKekd6bk43Y3Y5NzFqcE5mRzlTSC12aDRPdXpZX3d5NkdrRlF6VUp0SEJWcGQ4Ukt4MTlzWUtIYUIzTXhvMHJqSlVGQjUybF8zVk8wTUo3Y2dqVmh0WWw4U2NndnBYaVdQUlJuaWY3MkZzZ3JZYnRnc0dJcTFWTE53ZjdwRVRnOWpOWG52TENrSGJwV213S3hJcGlLdUhHNzVyMW5KS040ZXFrRnVJWmFjRVRFN2FGVzJ1RUwweXcyelVlWnp4TGtzTVlOZzVGNjBRaDlGUS1aN2RoRg?oc=5",
       "published_at": "2026-11-29T08:29:00Z",
       "first_seen_at": "2026-11-29T10:26:01.503154Z",
-      "last_seen_at": "2026-11-29T10:26:01.503154Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": false,
@@ -333,6 +877,134 @@
       "biological_context_signals": []
     },
     {
+      "id": "4b0b50bac583e8f7a8319f144a0bdca7e799e1f9",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13814727",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Mitochondrial and inflammatory mechanisms linking SGLT2 inhibition to cardiac aging: a narrative review of mitohormesis, NLRP3 suppression, and cellular senescence",
+      "title_en": "Mitochondrial and inflammatory mechanisms linking SGLT2 inhibition to cardiac aging: a narrative review of mitohormesis, NLRP3 suppression, and cellular senescence",
+      "url": "https://europepmc.org/article/MED/PMC13814727",
+      "published_at": "2026-11-29T00:00:00Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": true,
+      "longevity_score": 0.76,
+      "signal_score": 0.665,
+      "domain_score": 0.76,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "aging_mechanism"
+      ],
+      "primary_topic": "aging_mechanism",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging",
+        "senescence"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cellular"
+      ]
+    },
+    {
+      "id": "01bb38e5755057b9bdd8ba63f64b7851ef431174",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13814722",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Nanotechnology-based targeted drug delivery systems in cancer therapy",
+      "title_en": "Nanotechnology-based targeted drug delivery systems in cancer therapy",
+      "url": "https://europepmc.org/article/MED/PMC13814722",
+      "published_at": "2026-11-29T00:00:00Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.22,
+      "signal_score": 0.18,
+      "domain_score": 0.22,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "7ac7a8d90ae9a86ff8f8d08778ee8ff0f40289a7",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13815260",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Skin in Deep Space: Dermatological Challenges of Long-Duration Lunar and Mars Exploration Missions",
+      "title_en": "Skin in Deep Space: Dermatological Challenges of Long-Duration Lunar and Mars Exploration Missions",
+      "url": "https://europepmc.org/article/MED/PMC13815260",
+      "published_at": "2026-11-29T00:00:00Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.22,
+      "signal_score": 0.18,
+      "domain_score": 0.22,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
       "id": "26b2ec4ba7462f0dd385dc874a0793f27132f413",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmdTNFU5RVlzQWNHanI1aW9ndmFsWFFFWkI4T3ZkQTVvRG5YUmFZeV9qbVJsVkFMY29sZElWeVF5Nk1HNWh1bEIzMV8tYTRmQkVMTXQ0S0Y3YzJwbWl4N0FBelVtcWgyaVdONXdzT0pwZHpuRjFmYUk5dlNDY2dWd00tcEUxbHlFaGliWjR6cl9PZw?oc=5",
       "site_id": "official_rss",
@@ -379,77 +1051,27 @@
       "biological_context_signals": []
     },
     {
-      "id": "57e307684840157fffa1dafee5ba1341661b828b",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TXRiNUVxd3hiUThsQTJsSWJLZ1N0NFZSbEdyUUNoN21reFZTb0EtUUlBcWkyVDJJZUNqTF81OWhCVkhzSjFuYXd6emNFQy1Sb1VnX2IyMUNIMjVUZlhz?oc=5",
+      "id": "1e45fd3df9c4279bdd8c592d1b654b3c87820363",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWWY2cFV6TFo4TFR4dGFQdkZJT2VuWHpSRkdYOHVxNndXZEhTTm1tdlJXWFBEZUlXamt4TVA2Y0NMR1NUWHFTbzkwTVphcnpyUTYxaU5FZ2NJaW05bU5Ua0FKaW9VVUlEb2xEY1pBNndGb0dncXM0YTZwWmJhWTBaMW5MUmxYaG52VUZn?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
+      "source": "Google News · Healthy Aging AI",
       "source_type": "news",
-      "title": "David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317 - BigGo Finance",
-      "title_zh": "大卫·辛克莱的最新长寿研究：人类逆转衰老、癌症治愈和人工智能药物发现 #317 - BigGo Finance",
-      "title_en": "David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317 - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TXRiNUVxd3hiUThsQTJsSWJLZ1N0NFZSbEdyUUNoN21reFZTb0EtUUlBcWkyVDJJZUNqTF81OWhCVkhzSjFuYXd6emNFQy1Sb1VnX2IyMUNIMjVUZlhz?oc=5",
-      "published_at": "2026-11-28T16:57:51Z",
-      "first_seen_at": "2026-11-29T10:26:01.503154Z",
-      "last_seen_at": "2026-11-29T10:26:01.503154Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
+      "title": "10 Key Signs of Healthy Aging That Go Beyond Blood Tests - SSBCrack",
+      "title_en": "10 Key Signs of Healthy Aging That Go Beyond Blood Tests - SSBCrack",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWWY2cFV6TFo4TFR4dGFQdkZJT2VuWHpSRkdYOHVxNndXZEhTTm1tdlJXWFBEZUlXamt4TVA2Y0NMR1NUWHFTbzkwTVphcnpyUTYxaU5FZ2NJaW05bU5Ua0FKaW9VVUlEb2xEY1pBNndGb0dncXM0YTZwWmJhWTBaMW5MUmxYaG52VUZn?oc=5",
+      "published_at": "2026-11-28T19:56:17Z",
+      "first_seen_at": "2026-11-29T19:14:56.560092Z",
+      "last_seen_at": "2026-11-29T19:14:56.560092Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
       "longevity_is_related": true,
       "longevity_score": 0.7,
-      "signal_score": 0.605,
+      "signal_score": 0.51,
       "domain_score": 0.7,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "drug_discovery"
-      ],
-      "primary_topic": "drug_discovery",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "aging",
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [
-        "drug discovery"
-      ],
-      "biological_context_signals": []
-    },
-    {
-      "id": "83e736537097f219391ef6b62f54260bbde57e21",
-      "canonical_key": "url:https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "ScienceDaily Healthy Aging",
-      "source_type": "news",
-      "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-      "title_en": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-      "published_at": "2026-11-28T13:44:12Z",
-      "first_seen_at": "2026-11-28T20:55:46.582544Z",
-      "last_seen_at": "2026-11-29T10:26:01.503154Z",
-      "ai_is_related": false,
-      "ai_score": 0.08,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.184,
-      "domain_score": 0.6,
-      "relevance_tier": "all",
-      "relevance_path": "insufficient_domain_evidence",
-      "selection_reason": "仅保留在全部来源层",
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
       "topics": [
         "ai_longevity"
       ],
@@ -465,17 +1087,13 @@
       "ai_signals": [],
       "longevity_signals": [
         "aging",
-        "anti-aging"
+        "healthy aging"
       ],
-      "noise_signals": [
-        "weight loss"
-      ],
+      "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
-      "biological_context_signals": [
-        "immune"
-      ]
+      "biological_context_signals": []
     }
   ]
 }
