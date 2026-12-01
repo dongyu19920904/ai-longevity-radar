@@ -1,25 +1,25 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-01T02:07:38.308288Z",
+  "generated_at": "2026-12-01T19:19:34.903542Z",
   "window_hours": 24,
-  "total_items": 6,
-  "total_items_raw": 60,
-  "total_items_all_mode": 60,
-  "archive_total": 5423,
+  "total_items": 7,
+  "total_items_raw": 68,
+  "total_items_all_mode": 68,
+  "archive_total": 5037,
   "site_count": 2,
   "source_count": 2,
   "site_stats": [
     {
       "site_id": "europepmc",
       "site_name": "Europe PMC",
-      "count": 3,
-      "raw_count": 37
+      "count": 4,
+      "raw_count": 38
     },
     {
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "count": 3,
-      "raw_count": 23
+      "raw_count": 29
     }
   ],
   "items": [
@@ -91,7 +91,7 @@
       "url": "https://europepmc.org/article/MED/43078670",
       "published_at": "2026-12-01T00:00:00Z",
       "first_seen_at": "2026-12-01T02:07:38.308288Z",
-      "last_seen_at": "2026-12-01T02:07:38.308288Z",
+      "last_seen_at": "2026-12-01T19:19:34.903542Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "longevity_is_related": true,
@@ -132,6 +132,61 @@
         "human",
         "metabolomic",
         "proteomic"
+      ]
+    },
+    {
+      "id": "42cd65eb8308f9ce8fe54c87c49b33fa7294e0ec",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZURiWUFTOU1fNDhURGFsLVk2c1FfTWRRWkhlUFR3eTVUeDdsalJxM0ZNd1B5MjNCTkNNbmxKYjB5cDVLdDl6NjRmeFhJZkVXZmRqVjdkN1Jxc3BZaC0xZnFkSENBUFFTYlk3YTZtNWdRNV9QNWpEMDR1Q3h6eTNrQTM2eG5RcnlVU2NtMHVDTkgyZVZzUGZzcHJmdGpWbG5rZWcwTFJXY01ZWkFfdlVucDEwOFlRUk1FUXFObWZveGY4dw?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Ajou University Hospital’s AI model links brain ageing to Alzheimer's, dementia - Healthcare Asia Magazine",
+      "title_zh": "亚州大学医院的AI模型将大脑衰老与阿尔茨海默病、失智症联系起来 - 《亚洲医疗保健》杂志",
+      "title_en": "Ajou University Hospital’s AI model links brain ageing to Alzheimer's, dementia - Healthcare Asia Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZURiWUFTOU1fNDhURGFsLVk2c1FfTWRRWkhlUFR3eTVUeDdsalJxM0ZNd1B5MjNCTkNNbmxKYjB5cDVLdDl6NjRmeFhJZkVXZmRqVjdkN1Jxc3BZaC0xZnFkSENBUFFTYlk3YTZtNWdRNV9QNWpEMDR1Q3h6eTNrQTM2eG5RcnlVU2NtMHVDTkgyZVZzUGZzcHJmdGpWbG5rZWcwTFJXY01ZWkFfdlVucDEwOFlRUk1FUXFObWZveGY4dw?oc=5",
+      "published_at": "2026-12-01T01:40:07Z",
+      "first_seen_at": "2026-12-01T19:19:34.903542Z",
+      "last_seen_at": "2026-12-01T19:19:34.903542Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "longevity_is_related": true,
+      "longevity_score": 0.9,
+      "signal_score": 0.724,
+      "domain_score": 0.9,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "aging_clock",
+        "neurodegeneration"
+      ],
+      "primary_topic": "aging_clock",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai",
+        "ai model"
+      ],
+      "longevity_signals": [
+        "ageing",
+        "alzheimer",
+        "brain age",
+        "dementia"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain",
+        "healthcare"
       ]
     },
     {
@@ -184,6 +239,102 @@
       ]
     },
     {
+      "id": "4f1aa85b6195c1381672d2158d9e4bc0569f0f4c",
+      "canonical_key": "doi:10.21091/jah.2026.04087",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Allied Health Research, Education, and Practice.",
+      "title_zh": "辅助医疗研究、教育和实践。",
+      "title_en": "Allied Health Research, Education, and Practice.",
+      "url": "https://europepmc.org/article/MED/43111422",
+      "published_at": "2026-12-01T00:00:00Z",
+      "first_seen_at": "2026-12-01T19:19:34.903542Z",
+      "last_seen_at": "2026-12-01T19:19:34.903542Z",
+      "ai_is_related": true,
+      "ai_score": 0.65,
+      "longevity_is_related": true,
+      "longevity_score": 0.66,
+      "signal_score": 0.718,
+      "domain_score": 0.66,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "human",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "artificial intelligence"
+      ],
+      "longevity_signals": [
+        "frailty"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "clinical",
+        "frailty",
+        "health",
+        "human"
+      ]
+    },
+    {
+      "id": "56f8d733689e438b56bc8b37a0b4f6288bbce87d",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMimAFBVV95cUxQa1VFZ0FIcjBuV0NtX25HN3kzVTRJblZFcjhxYjFKWWtXM1I3X2Z2eFhscFNsQngtRmxGT3ZLbHZQVjJEWXA5MFY1bkFkLVZkT1dFaTlpWm9BRVo4WmtSQnRlZXQzMkZOTTVobWFzR3M4elluWUxhZkVSc0JqYTlFRDhjMVJqYnUzcEFiTzNPOE9UbVd6QmtBag?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Cold-sore virus linked to 44% higher odds of Alzheimer's in USC-led review - MLQ.ai",
+      "title_zh": "南加州大学牵头的综述研究表明，疱疹病毒与阿尔茨海默病发病风险高出44%有关 - MLQ.ai",
+      "title_en": "Cold-sore virus linked to 44% higher odds of Alzheimer's in USC-led review - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa1VFZ0FIcjBuV0NtX25HN3kzVTRJblZFcjhxYjFKWWtXM1I3X2Z2eFhscFNsQngtRmxGT3ZLbHZQVjJEWXA5MFY1bkFkLVZkT1dFaTlpWm9BRVo4WmtSQnRlZXQzMkZOTTVobWFzR3M4elluWUxhZkVSc0JqYTlFRDhjMVJqYnUzcEFiTzNPOE9UbVd6QmtBag?oc=5",
+      "published_at": "2026-12-01T14:19:33Z",
+      "first_seen_at": "2026-12-01T19:19:34.903542Z",
+      "last_seen_at": "2026-12-01T19:19:34.903542Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
       "id": "afdb08013170ba62b112c5d0ad075ae960335990",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS0g1TTNHX3JMT09VbXhKc2xzcklEYXRfdllSUUlpWk53UDYzb3FIeE9sR19DcjUxOThZM1FBNS1GTmUyMGw5dDNuMnZxaUduTVJxcVlfRWVRZEktYTYyZVVObzA0WWtsYllDRV9sM3NTU2lPSjdKLU1fMmZjUVh1MTl5cDdYVU5vMm0zb25jV3RPZWpMcXRuOGtuUTJrQzJROV9HTmNfZnZRMTQ5X2ZpQnJ4Q0tnblJzTFlveVo3cXNDNXpxQmhVcWFuY011azUt?oc=5",
       "site_id": "official_rss",
@@ -223,100 +374,6 @@
       ],
       "longevity_signals": [
         "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "51a1b7eefb85c73de4326c3fb8dfa3010a9f14d2",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMivwFBVV95cUxObnhEY3VHM0psZ3ZWQXBMS1Z2dllnU25UN3cwYVIwei1JUFRmQXZicEp3RWZjQWdKN1ByZW40Q3NzUldiT2ttcXdqZGVIdXc0ME5rajF6TnF3TUgwMnRjWXQ3R2luM3E4ZnF5bTgySVFsUFd2em14bmtJWWVUOFREQ21sQkEtTlpFamIzclkta1RGM2lndkUwUjh2VmFYOXFfNDcwVGhENGRYOVhrcGUzVVF4LXAwcFFtOUstVTRpRQ?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "Ohio State AI research: Meta models to aid Alzheimer’s, heart failure, X-rays - Cleveland.com",
-      "title_zh": "俄亥俄州立大学人工智能研究：元模型助力阿尔茨海默病、心力衰竭、X射线诊断 - Cleveland.com",
-      "title_en": "Ohio State AI research: Meta models to aid Alzheimer’s, heart failure, X-rays - Cleveland.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnhEY3VHM0psZ3ZWQXBMS1Z2dllnU25UN3cwYVIwei1JUFRmQXZicEp3RWZjQWdKN1ByZW40Q3NzUldiT2ttcXdqZGVIdXc0ME5rajF6TnF3TUgwMnRjWXQ3R2luM3E4ZnF5bTgySVFsUFd2em14bmtJWWVUOFREQ21sQkEtTlpFamIzclkta1RGM2lndkUwUjh2VmFYOXFfNDcwVGhENGRYOVhrcGUzVVF4LXAwcFFtOUstVTRpRQ?oc=5",
-      "published_at": "2026-11-30T17:17:00Z",
-      "first_seen_at": "2026-12-01T02:07:38.308288Z",
-      "last_seen_at": "2026-12-01T02:07:38.308288Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "alzheimer"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "9acdb9d38ec44317e225f22daa7761fa2636ff59",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWm1fOUdnVHFObVNKRWNlUzZxWlhaMEZVOFRVNFNMZXBHNlFfWWsxRzk3TEtJbkVpcUU3WS1vVGd0bE5BNmtobzhkSDVJaU1jQnlncVZ6eldzbFZ5WW1IdzJib2w2M2E1Mml1UWtvZVJuRHJHejFSRzFOWXlCZVRVRzBIMFNGdV9Q?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "NHS Bets £20m on AI to Clear Dementia Backlog - Distilled Post",
-      "title_zh": "英国国民保健制度（NHS）斥资2000万英镑押注人工智能，以解决失智症积压问题 - Distilled Post",
-      "title_en": "NHS Bets £20m on AI to Clear Dementia Backlog - Distilled Post",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWm1fOUdnVHFObVNKRWNlUzZxWlhaMEZVOFRVNFNMZXBHNlFfWWsxRzk3TEtJbkVpcUU3WS1vVGd0bE5BNmtobzhkSDVJaU1jQnlncVZ6eldzbFZ5WW1IdzJib2w2M2E1Mml1UWtvZVJuRHJHejFSRzFOWXlCZVRVRzBIMFNGdV9Q?oc=5",
-      "published_at": "2026-11-30T12:42:07Z",
-      "first_seen_at": "2026-12-01T02:07:38.308288Z",
-      "last_seen_at": "2026-12-01T02:07:38.308288Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "dementia"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
@@ -394,7 +451,7 @@
       "url": "https://europepmc.org/article/MED/43078670",
       "published_at": "2026-12-01T00:00:00Z",
       "first_seen_at": "2026-12-01T02:07:38.308288Z",
-      "last_seen_at": "2026-12-01T02:07:38.308288Z",
+      "last_seen_at": "2026-12-01T19:19:34.903542Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "longevity_is_related": true,
@@ -435,6 +492,61 @@
         "human",
         "metabolomic",
         "proteomic"
+      ]
+    },
+    {
+      "id": "42cd65eb8308f9ce8fe54c87c49b33fa7294e0ec",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZURiWUFTOU1fNDhURGFsLVk2c1FfTWRRWkhlUFR3eTVUeDdsalJxM0ZNd1B5MjNCTkNNbmxKYjB5cDVLdDl6NjRmeFhJZkVXZmRqVjdkN1Jxc3BZaC0xZnFkSENBUFFTYlk3YTZtNWdRNV9QNWpEMDR1Q3h6eTNrQTM2eG5RcnlVU2NtMHVDTkgyZVZzUGZzcHJmdGpWbG5rZWcwTFJXY01ZWkFfdlVucDEwOFlRUk1FUXFObWZveGY4dw?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Ajou University Hospital’s AI model links brain ageing to Alzheimer's, dementia - Healthcare Asia Magazine",
+      "title_zh": "亚州大学医院的AI模型将大脑衰老与阿尔茨海默病、失智症联系起来 - 《亚洲医疗保健》杂志",
+      "title_en": "Ajou University Hospital’s AI model links brain ageing to Alzheimer's, dementia - Healthcare Asia Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZURiWUFTOU1fNDhURGFsLVk2c1FfTWRRWkhlUFR3eTVUeDdsalJxM0ZNd1B5MjNCTkNNbmxKYjB5cDVLdDl6NjRmeFhJZkVXZmRqVjdkN1Jxc3BZaC0xZnFkSENBUFFTYlk3YTZtNWdRNV9QNWpEMDR1Q3h6eTNrQTM2eG5RcnlVU2NtMHVDTkgyZVZzUGZzcHJmdGpWbG5rZWcwTFJXY01ZWkFfdlVucDEwOFlRUk1FUXFObWZveGY4dw?oc=5",
+      "published_at": "2026-12-01T01:40:07Z",
+      "first_seen_at": "2026-12-01T19:19:34.903542Z",
+      "last_seen_at": "2026-12-01T19:19:34.903542Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "longevity_is_related": true,
+      "longevity_score": 0.9,
+      "signal_score": 0.724,
+      "domain_score": 0.9,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "aging_clock",
+        "neurodegeneration"
+      ],
+      "primary_topic": "aging_clock",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai",
+        "ai model"
+      ],
+      "longevity_signals": [
+        "ageing",
+        "alzheimer",
+        "brain age",
+        "dementia"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain",
+        "healthcare"
       ]
     },
     {
@@ -487,6 +599,102 @@
       ]
     },
     {
+      "id": "4f1aa85b6195c1381672d2158d9e4bc0569f0f4c",
+      "canonical_key": "doi:10.21091/jah.2026.04087",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Allied Health Research, Education, and Practice.",
+      "title_zh": "辅助医疗研究、教育和实践。",
+      "title_en": "Allied Health Research, Education, and Practice.",
+      "url": "https://europepmc.org/article/MED/43111422",
+      "published_at": "2026-12-01T00:00:00Z",
+      "first_seen_at": "2026-12-01T19:19:34.903542Z",
+      "last_seen_at": "2026-12-01T19:19:34.903542Z",
+      "ai_is_related": true,
+      "ai_score": 0.65,
+      "longevity_is_related": true,
+      "longevity_score": 0.66,
+      "signal_score": 0.718,
+      "domain_score": 0.66,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "human",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "artificial intelligence"
+      ],
+      "longevity_signals": [
+        "frailty"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "clinical",
+        "frailty",
+        "health",
+        "human"
+      ]
+    },
+    {
+      "id": "56f8d733689e438b56bc8b37a0b4f6288bbce87d",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMimAFBVV95cUxQa1VFZ0FIcjBuV0NtX25HN3kzVTRJblZFcjhxYjFKWWtXM1I3X2Z2eFhscFNsQngtRmxGT3ZLbHZQVjJEWXA5MFY1bkFkLVZkT1dFaTlpWm9BRVo4WmtSQnRlZXQzMkZOTTVobWFzR3M4elluWUxhZkVSc0JqYTlFRDhjMVJqYnUzcEFiTzNPOE9UbVd6QmtBag?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Cold-sore virus linked to 44% higher odds of Alzheimer's in USC-led review - MLQ.ai",
+      "title_zh": "南加州大学牵头的综述研究表明，疱疹病毒与阿尔茨海默病发病风险高出44%有关 - MLQ.ai",
+      "title_en": "Cold-sore virus linked to 44% higher odds of Alzheimer's in USC-led review - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa1VFZ0FIcjBuV0NtX25HN3kzVTRJblZFcjhxYjFKWWtXM1I3X2Z2eFhscFNsQngtRmxGT3ZLbHZQVjJEWXA5MFY1bkFkLVZkT1dFaTlpWm9BRVo4WmtSQnRlZXQzMkZOTTVobWFzR3M4elluWUxhZkVSc0JqYTlFRDhjMVJqYnUzcEFiTzNPOE9UbVd6QmtBag?oc=5",
+      "published_at": "2026-12-01T14:19:33Z",
+      "first_seen_at": "2026-12-01T19:19:34.903542Z",
+      "last_seen_at": "2026-12-01T19:19:34.903542Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
       "id": "afdb08013170ba62b112c5d0ad075ae960335990",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS0g1TTNHX3JMT09VbXhKc2xzcklEYXRfdllSUUlpWk53UDYzb3FIeE9sR19DcjUxOThZM1FBNS1GTmUyMGw5dDNuMnZxaUduTVJxcVlfRWVRZEktYTYyZVVObzA0WWtsYllDRV9sM3NTU2lPSjdKLU1fMmZjUVh1MTl5cDdYVU5vMm0zb25jV3RPZWpMcXRuOGtuUTJrQzJROV9HTmNfZnZRMTQ5X2ZpQnJ4Q0tnblJzTFlveVo3cXNDNXpxQmhVcWFuY011azUt?oc=5",
       "site_id": "official_rss",
@@ -526,100 +734,6 @@
       ],
       "longevity_signals": [
         "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "51a1b7eefb85c73de4326c3fb8dfa3010a9f14d2",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMivwFBVV95cUxObnhEY3VHM0psZ3ZWQXBMS1Z2dllnU25UN3cwYVIwei1JUFRmQXZicEp3RWZjQWdKN1ByZW40Q3NzUldiT2ttcXdqZGVIdXc0ME5rajF6TnF3TUgwMnRjWXQ3R2luM3E4ZnF5bTgySVFsUFd2em14bmtJWWVUOFREQ21sQkEtTlpFamIzclkta1RGM2lndkUwUjh2VmFYOXFfNDcwVGhENGRYOVhrcGUzVVF4LXAwcFFtOUstVTRpRQ?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "Ohio State AI research: Meta models to aid Alzheimer’s, heart failure, X-rays - Cleveland.com",
-      "title_zh": "俄亥俄州立大学人工智能研究：元模型助力阿尔茨海默病、心力衰竭、X射线诊断 - Cleveland.com",
-      "title_en": "Ohio State AI research: Meta models to aid Alzheimer’s, heart failure, X-rays - Cleveland.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnhEY3VHM0psZ3ZWQXBMS1Z2dllnU25UN3cwYVIwei1JUFRmQXZicEp3RWZjQWdKN1ByZW40Q3NzUldiT2ttcXdqZGVIdXc0ME5rajF6TnF3TUgwMnRjWXQ3R2luM3E4ZnF5bTgySVFsUFd2em14bmtJWWVUOFREQ21sQkEtTlpFamIzclkta1RGM2lndkUwUjh2VmFYOXFfNDcwVGhENGRYOVhrcGUzVVF4LXAwcFFtOUstVTRpRQ?oc=5",
-      "published_at": "2026-11-30T17:17:00Z",
-      "first_seen_at": "2026-12-01T02:07:38.308288Z",
-      "last_seen_at": "2026-12-01T02:07:38.308288Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "alzheimer"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "9acdb9d38ec44317e225f22daa7761fa2636ff59",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWm1fOUdnVHFObVNKRWNlUzZxWlhaMEZVOFRVNFNMZXBHNlFfWWsxRzk3TEtJbkVpcUU3WS1vVGd0bE5BNmtobzhkSDVJaU1jQnlncVZ6eldzbFZ5WW1IdzJib2w2M2E1Mml1UWtvZVJuRHJHejFSRzFOWXlCZVRVRzBIMFNGdV9Q?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "NHS Bets £20m on AI to Clear Dementia Backlog - Distilled Post",
-      "title_zh": "英国国民保健制度（NHS）斥资2000万英镑押注人工智能，以解决失智症积压问题 - Distilled Post",
-      "title_en": "NHS Bets £20m on AI to Clear Dementia Backlog - Distilled Post",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWm1fOUdnVHFObVNKRWNlUzZxWlhaMEZVOFRVNFNMZXBHNlFfWWsxRzk3TEtJbkVpcUU3WS1vVGd0bE5BNmtobzhkSDVJaU1jQnlncVZ6eldzbFZ5WW1IdzJib2w2M2E1Mml1UWtvZVJuRHJHejFSRzFOWXlCZVRVRzBIMFNGdV9Q?oc=5",
-      "published_at": "2026-11-30T12:42:07Z",
-      "first_seen_at": "2026-12-01T02:07:38.308288Z",
-      "last_seen_at": "2026-12-01T02:07:38.308288Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "dementia"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
