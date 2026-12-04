@@ -1,11 +1,11 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-04T09:42:34.540541Z",
+  "generated_at": "2026-12-04T19:05:15.048759Z",
   "window_hours": 24,
   "total_items": 5,
-  "total_items_raw": 29,
-  "total_items_all_mode": 29,
-  "archive_total": 3757,
+  "total_items_raw": 47,
+  "total_items_all_mode": 47,
+  "archive_total": 3530,
   "site_count": 2,
   "source_count": 2,
   "site_stats": [
@@ -13,7 +13,7 @@
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "count": 4,
-      "raw_count": 27
+      "raw_count": 31
     },
     {
       "site_id": "github_projects",
@@ -24,113 +24,19 @@
   ],
   "items": [
     {
-      "id": "17411cae5bd20dc019fc94ae6b8dc61d51e4c6c7",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNFg3TklDalNPZ2xUWHR3VFhvQWhnU3pLQ1Q0Nm1hWnc3VmM3RFM2bnZMNWVMX2xycm5HNE1lNlgzOWY3S3Q0QUF3azBLZkUzbkJUMGFmendHakllUm5OaXpITll0T1Bpa3NkSElKUGVyeW05Y2M5aS1CTXVXblFFWE40Z3Y1MVdDZ0FLTFVVR3Y2d2Vmd1ByQU80eFJkYjM3NFFnQzBBcDJFN1JjRFpoSVFKZzBPLUhtUjRPVG9XQ3oxWGFzaHQzNFFGR0J5Mm82bEVpa0dNRkxweF9WUUUwN2ExdHpDV3ZiT1QtY3dCY0FVRjMzN0Jfd19law?oc=5",
+      "id": "4179377b35136576dc0d0ddd966f7d1770c6e504",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMidEFVX3lxTE41WnAtblFyZTVVVW5aLWl0VUpUeVVsTVdBd2VWZThSVjBRdVU5WjhEckJLLVhOSml3MmxwS04taXdGMWVwTm91OWRrVEhRUGlrdjNjelhOT0lONGMyQlhDMGdIVEc1RWlzTWQ5S2JjdlpfV1pR?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "source": "Google News · AI Longevity",
       "source_type": "news",
-      "title": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence - Detroit Free Press",
-      "title_zh": "Matthew Eric完成了科幻恐怖片《阿尔茨海默博士》，探索人工智能的黑暗交汇点 - 底特律自由报",
-      "title_en": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence - Detroit Free Press",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNFg3TklDalNPZ2xUWHR3VFhvQWhnU3pLQ1Q0Nm1hWnc3VmM3RFM2bnZMNWVMX2xycm5HNE1lNlgzOWY3S3Q0QUF3azBLZkUzbkJUMGFmendHakllUm5OaXpITll0T1Bpa3NkSElKUGVyeW05Y2M5aS1CTXVXblFFWE40Z3Y1MVdDZ0FLTFVVR3Y2d2Vmd1ByQU80eFJkYjM3NFFnQzBBcDJFN1JjRFpoSVFKZzBPLUhtUjRPVG9XQ3oxWGFzaHQzNFFGR0J5Mm82bEVpa0dNRkxweF9WUUUwN2ExdHpDV3ZiT1QtY3dCY0FVRjMzN0Jfd19law?oc=5",
-      "published_at": "2026-12-03T22:58:14Z",
-      "first_seen_at": "2026-12-04T09:42:34.540541Z",
-      "last_seen_at": "2026-12-04T09:42:34.540541Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "artificial intelligence"
-      ],
-      "longevity_signals": [
-        "alzheimer"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "c206e51dab8f2b6232457439d880f8d0490ba0ac",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMieEFVX3lxTE11Vk9TbHpKa0taQnEwOS1uZjl0VERzMUhCdFhoQ3VxVUN1bG5JM2F3WGZMNWtCdWIyekQ1eHNWaXVoWHpjelRtR0RlcGJZdmFMWC1xUllfYk0wQmJ3RDVlWG1nbTNyQlVIWldkSnhfOWtqaFB1Zm1GQQ?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "How AI personalizes memory games for dementia care - EY",
-      "title_zh": "人工智能如何为痴呆症护理提供个性化记忆游戏 - EY",
-      "title_en": "How AI personalizes memory games for dementia care - EY",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11Vk9TbHpKa0taQnEwOS1uZjl0VERzMUhCdFhoQ3VxVUN1bG5JM2F3WGZMNWtCdWIyekQ1eHNWaXVoWHpjelRtR0RlcGJZdmFMWC1xUllfYk0wQmJ3RDVlWG1nbTNyQlVIWldkSnhfOWtqaFB1Zm1GQQ?oc=5",
-      "published_at": "2026-12-03T14:17:04Z",
-      "first_seen_at": "2026-12-03T18:11:13.131553Z",
-      "last_seen_at": "2026-12-04T09:42:34.540541Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "c7b5bc76f66484041e719895ff04ccbd654e2547",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLV9mWERzSDA5cVhHYnh2d1pobGxuMEFtOS0tcjZDczQxZ1duVmZaZ05PTXp2NjNCR2hTTzhWbVVLVm5RWHd4eUhiUDFHcFhmWG9fQUFlZFZhVEZfZWlhTTEtdVBLQ1FuWVRWOUo4Q2pjdXJDTTFnd3pOeTNnOUVtVXlXbGx0MUZkUUowZ2N2ei1qdmY1OS1DNXJ2Nk9DYWVxUTlxLUd3dUFxbGFEQThXUy1KeE5Vd0Q0d0w2N2x3d0VXMzZvcGQ3ZzRuOEUwaVRKQVE?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "Three quarters of billionaires plan to invest more in moonshots like AI and longevity, finds UBS survey - Dealroom",
-      "title_zh": "瑞银调查发现，四分之三的亿万富翁计划增加对人工智能和长寿等颠覆性项目的投资 - Dealroom",
-      "title_en": "Three quarters of billionaires plan to invest more in moonshots like AI and longevity, finds UBS survey - Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLV9mWERzSDA5cVhHYnh2d1pobGxuMEFtOS0tcjZDczQxZ1duVmZaZ05PTXp2NjNCR2hTTzhWbVVLVm5RWHd4eUhiUDFHcFhmWG9fQUFlZFZhVEZfZWlhTTEtdVBLQ1FuWVRWOUo4Q2pjdXJDTTFnd3pOeTNnOUVtVXlXbGx0MUZkUUowZ2N2ei1qdmY1OS1DNXJ2Nk9DYWVxUTlxLUd3dUFxbGFEQThXUy1KeE5Vd0Q0d0w2N2x3d0VXMzZvcGQ3ZzRuOEUwaVRKQVE?oc=5",
-      "published_at": "2026-12-03T11:19:17Z",
-      "first_seen_at": "2026-12-04T09:42:34.540541Z",
-      "last_seen_at": "2026-12-04T09:42:34.540541Z",
+      "title": "UBS identifies 440 ‘moonshot billionaires’ betting on longevity and AI - Crypto Briefing",
+      "title_zh": "瑞银(UBS)确定了440位“登月亿万富翁”，他们押注于长寿和人工智能 - Crypto Briefing",
+      "title_en": "UBS identifies 440 ‘moonshot billionaires’ betting on longevity and AI - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41WnAtblFyZTVVVW5aLWl0VUpUeVVsTVdBd2VWZThSVjBRdVU5WjhEckJLLVhOSml3MmxwS04taXdGMWVwTm91OWRrVEhRUGlrdjNjelhOT0lONGMyQlhDMGdIVEc1RWlzTWQ5S2JjdlpfV1pR?oc=5",
+      "published_at": "2026-12-04T18:35:16Z",
+      "first_seen_at": "2026-12-04T19:05:15.048759Z",
+      "last_seen_at": "2026-12-04T19:05:15.048759Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -165,19 +71,19 @@
       "biological_context_signals": []
     },
     {
-      "id": "de982b424e2ef4f12a2d989de0301b7e31928903",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMmlFXzFNWVl0SWVOTlFNWGFIOFlock4ycXBMSVdNMFRNcEdJY3haeEJ4cngxWGoyZ2tuTzNvem53TU1RTGRyWXBhbDJ5Nl80TXkxcGZzdkZuX2lXQXJHUlpEQnI0R3lEU0lZLXc5QXYzOUhGT3pNLVhwbnkybkYzYmxtaWlVamdMdlUxTGduMnR6YVNDYXB0dUZ1d1BnenJxLVU4ZnZKUXJKR1Z6UTFnX21vSEVzSGFOakdlbFNkV2hpV1YyVHhQMktBSkdhbjhn?oc=5",
+      "id": "3f7b46d5978a8d82bc0dfcdc8aec8f77121bfa2d",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMilgFBVV95cUxNYmEteHZDT24zTVAxdk1TeTdwdExJQzdWQ25aVGt5XzJiSHVsUFkyS0lLdHBtQWxmX3JPcFB1bUVoLXE4UllGQlJwT1c1WXV1TVRsTFdISk9BSktOWkp1RDZSUGxIb3VzQWZ1b2JYeVlfRzVuRmc1eWJHOGZ0c1VGTU5HcUU4am5VZlJmWk9jc09fWDE4Q3c?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "source": "Google News · AI Longevity",
       "source_type": "news",
-      "title": "ALZAI Health Corp. Expands AI Platform with New All-Cause Dementia Risk Identification Model - TMX Newsfile",
-      "title_zh": "ALZAI Health Corp. 通过新的全因痴呆风险识别模型扩展 AI 平台 - TMX Newsfile",
-      "title_en": "ALZAI Health Corp. Expands AI Platform with New All-Cause Dementia Risk Identification Model - TMX Newsfile",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMmlFXzFNWVl0SWVOTlFNWGFIOFlock4ycXBMSVdNMFRNcEdJY3haeEJ4cngxWGoyZ2tuTzNvem53TU1RTGRyWXBhbDJ5Nl80TXkxcGZzdkZuX2lXQXJHUlpEQnI0R3lEU0lZLXc5QXYzOUhGT3pNLVhwbnkybkYzYmxtaWlVamdMdlUxTGduMnR6YVNDYXB0dUZ1d1BnenJxLVU4ZnZKUXJKR1Z6UTFnX21vSEVzSGFOakdlbFNkV2hpV1YyVHhQMktBSkdhbjhn?oc=5",
-      "published_at": "2026-12-03T11:00:00Z",
-      "first_seen_at": "2026-12-03T18:11:13.131553Z",
-      "last_seen_at": "2026-12-04T09:42:34.540541Z",
+      "title": "Type 2 diabetes linked to 53% higher Alzheimer's risk in 40-study review - MLQ.ai",
+      "title_zh": "40项研究综述显示，2型糖尿病与阿尔茨海默病风险高53%相关 - MLQ.ai",
+      "title_en": "Type 2 diabetes linked to 53% higher Alzheimer's risk in 40-study review - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYmEteHZDT24zTVAxdk1TeTdwdExJQzdWQ25aVGt5XzJiSHVsUFkyS0lLdHBtQWxmX3JPcFB1bUVoLXE4UllGQlJwT1c1WXV1TVRsTFdISk9BSktOWkp1RDZSUGxIb3VzQWZ1b2JYeVlfRzVuRmc1eWJHOGZ0c1VGTU5HcUU4am5VZlJmWk9jc09fWDE4Q3c?oc=5",
+      "published_at": "2026-12-04T12:01:59Z",
+      "first_seen_at": "2026-12-04T19:05:15.048759Z",
+      "last_seen_at": "2026-12-04T19:05:15.048759Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -203,15 +109,107 @@
         "ai"
       ],
       "longevity_signals": [
-        "dementia"
+        "alzheimer"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
-      "biological_context_signals": [
-        "health"
-      ]
+      "biological_context_signals": []
+    },
+    {
+      "id": "4200d22744f776714ed6ff14c723b9c9bde1b684",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdS1xaF81T0dCMXNBOUlkemZyU3ppWFRmRVVHS3QwMHZ4WE00Z1FudUJJRU1ndnpnNXRCX211QWkxekpHZmFGYkdkX0VXRXpDWENmSHZKeXFNSDNqUkpjRDBqdEhGc2JVbjFJWGtpdk8tSHIyTEhlUFdiVFVDcmJ6YjhqaXN5b0J4NE9qX1NTc2xIMW9UYmxveHhJYzVaTWVRMkFMbFlhVHE?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "calf rearing LifeStart nutrition | Five Dairy Farming Opportunities for 2027 Spotlight Longevity, AI, and Calf Care - https://en.edairynews.com/",
+      "title_zh": "小牛饲养 LifeStart 营养 | 2027 年的五大奶牛养殖机遇聚焦于寿命、人工智能和小牛护理 - https://en.edairynews.com/",
+      "title_en": "calf rearing LifeStart nutrition | Five Dairy Farming Opportunities for 2027 Spotlight Longevity, AI, and Calf Care - https://en.edairynews.com/",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdS1xaF81T0dCMXNBOUlkemZyU3ppWFRmRVVHS3QwMHZ4WE00Z1FudUJJRU1ndnpnNXRCX211QWkxekpHZmFGYkdkX0VXRXpDWENmSHZKeXFNSDNqUkpjRDBqdEhGc2JVbjFJWGtpdk8tSHIyTEhlUFdiVFVDcmJ6YjhqaXN5b0J4NE9qX1NTc2xIMW9UYmxveHhJYzVaTWVRMkFMbFlhVHE?oc=5",
+      "published_at": "2026-12-04T10:38:58Z",
+      "first_seen_at": "2026-12-04T19:05:15.048759Z",
+      "last_seen_at": "2026-12-04T19:05:15.048759Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "longevity"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "17411cae5bd20dc019fc94ae6b8dc61d51e4c6c7",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNFg3TklDalNPZ2xUWHR3VFhvQWhnU3pLQ1Q0Nm1hWnc3VmM3RFM2bnZMNWVMX2xycm5HNE1lNlgzOWY3S3Q0QUF3azBLZkUzbkJUMGFmendHakllUm5OaXpITll0T1Bpa3NkSElKUGVyeW05Y2M5aS1CTXVXblFFWE40Z3Y1MVdDZ0FLTFVVR3Y2d2Vmd1ByQU80eFJkYjM3NFFnQzBBcDJFN1JjRFpoSVFKZzBPLUhtUjRPVG9XQ3oxWGFzaHQzNFFGR0J5Mm82bEVpa0dNRkxweF9WUUUwN2ExdHpDV3ZiT1QtY3dCY0FVRjMzN0Jfd19law?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence - Detroit Free Press",
+      "title_zh": "Matthew Eric完成了科幻恐怖片《阿尔茨海默博士》，探索人工智能的黑暗交汇点 - 底特律自由报",
+      "title_en": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence - Detroit Free Press",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNFg3TklDalNPZ2xUWHR3VFhvQWhnU3pLQ1Q0Nm1hWnc3VmM3RFM2bnZMNWVMX2xycm5HNE1lNlgzOWY3S3Q0QUF3azBLZkUzbkJUMGFmendHakllUm5OaXpITll0T1Bpa3NkSElKUGVyeW05Y2M5aS1CTXVXblFFWE40Z3Y1MVdDZ0FLTFVVR3Y2d2Vmd1ByQU80eFJkYjM3NFFnQzBBcDJFN1JjRFpoSVFKZzBPLUhtUjRPVG9XQ3oxWGFzaHQzNFFGR0J5Mm82bEVpa0dNRkxweF9WUUUwN2ExdHpDV3ZiT1QtY3dCY0FVRjMzN0Jfd19law?oc=5",
+      "published_at": "2026-12-03T22:58:14Z",
+      "first_seen_at": "2026-12-04T09:42:34.540541Z",
+      "last_seen_at": "2026-12-04T19:05:15.048759Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "artificial intelligence"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
     },
     {
       "id": "21fa130c12fccb7581434de0a5a48351ba7a76eb",
@@ -224,9 +222,9 @@
       "title_zh": "ismailtatli/BrainAge-XAI：可解释的多视图深度学习，用于基于结构 MRI 的大脑年龄估计、年龄偏差校正和个人研究报告。",
       "title_en": "ismailtatli/BrainAge-XAI: Explainable multi-view deep learning for structural MRI-based brain age estimation, age-bias correction, and individual research reporting.",
       "url": "https://github.com/ismailtatli/BrainAge-XAI",
-      "published_at": "2026-12-03T17:56:51Z",
+      "published_at": "2026-12-04T11:50:02Z",
       "first_seen_at": "2026-12-03T18:11:13.131553Z",
-      "last_seen_at": "2026-12-04T09:42:34.540541Z",
+      "last_seen_at": "2026-12-04T19:05:15.048759Z",
       "ai_is_related": true,
       "ai_score": 0.67,
       "longevity_is_related": true,
@@ -265,113 +263,19 @@
   ],
   "items_ai": [
     {
-      "id": "17411cae5bd20dc019fc94ae6b8dc61d51e4c6c7",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNFg3TklDalNPZ2xUWHR3VFhvQWhnU3pLQ1Q0Nm1hWnc3VmM3RFM2bnZMNWVMX2xycm5HNE1lNlgzOWY3S3Q0QUF3azBLZkUzbkJUMGFmendHakllUm5OaXpITll0T1Bpa3NkSElKUGVyeW05Y2M5aS1CTXVXblFFWE40Z3Y1MVdDZ0FLTFVVR3Y2d2Vmd1ByQU80eFJkYjM3NFFnQzBBcDJFN1JjRFpoSVFKZzBPLUhtUjRPVG9XQ3oxWGFzaHQzNFFGR0J5Mm82bEVpa0dNRkxweF9WUUUwN2ExdHpDV3ZiT1QtY3dCY0FVRjMzN0Jfd19law?oc=5",
+      "id": "4179377b35136576dc0d0ddd966f7d1770c6e504",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMidEFVX3lxTE41WnAtblFyZTVVVW5aLWl0VUpUeVVsTVdBd2VWZThSVjBRdVU5WjhEckJLLVhOSml3MmxwS04taXdGMWVwTm91OWRrVEhRUGlrdjNjelhOT0lONGMyQlhDMGdIVEc1RWlzTWQ5S2JjdlpfV1pR?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "source": "Google News · AI Longevity",
       "source_type": "news",
-      "title": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence - Detroit Free Press",
-      "title_zh": "Matthew Eric完成了科幻恐怖片《阿尔茨海默博士》，探索人工智能的黑暗交汇点 - 底特律自由报",
-      "title_en": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence - Detroit Free Press",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNFg3TklDalNPZ2xUWHR3VFhvQWhnU3pLQ1Q0Nm1hWnc3VmM3RFM2bnZMNWVMX2xycm5HNE1lNlgzOWY3S3Q0QUF3azBLZkUzbkJUMGFmendHakllUm5OaXpITll0T1Bpa3NkSElKUGVyeW05Y2M5aS1CTXVXblFFWE40Z3Y1MVdDZ0FLTFVVR3Y2d2Vmd1ByQU80eFJkYjM3NFFnQzBBcDJFN1JjRFpoSVFKZzBPLUhtUjRPVG9XQ3oxWGFzaHQzNFFGR0J5Mm82bEVpa0dNRkxweF9WUUUwN2ExdHpDV3ZiT1QtY3dCY0FVRjMzN0Jfd19law?oc=5",
-      "published_at": "2026-12-03T22:58:14Z",
-      "first_seen_at": "2026-12-04T09:42:34.540541Z",
-      "last_seen_at": "2026-12-04T09:42:34.540541Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "artificial intelligence"
-      ],
-      "longevity_signals": [
-        "alzheimer"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "c206e51dab8f2b6232457439d880f8d0490ba0ac",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMieEFVX3lxTE11Vk9TbHpKa0taQnEwOS1uZjl0VERzMUhCdFhoQ3VxVUN1bG5JM2F3WGZMNWtCdWIyekQ1eHNWaXVoWHpjelRtR0RlcGJZdmFMWC1xUllfYk0wQmJ3RDVlWG1nbTNyQlVIWldkSnhfOWtqaFB1Zm1GQQ?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "How AI personalizes memory games for dementia care - EY",
-      "title_zh": "人工智能如何为痴呆症护理提供个性化记忆游戏 - EY",
-      "title_en": "How AI personalizes memory games for dementia care - EY",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11Vk9TbHpKa0taQnEwOS1uZjl0VERzMUhCdFhoQ3VxVUN1bG5JM2F3WGZMNWtCdWIyekQ1eHNWaXVoWHpjelRtR0RlcGJZdmFMWC1xUllfYk0wQmJ3RDVlWG1nbTNyQlVIWldkSnhfOWtqaFB1Zm1GQQ?oc=5",
-      "published_at": "2026-12-03T14:17:04Z",
-      "first_seen_at": "2026-12-03T18:11:13.131553Z",
-      "last_seen_at": "2026-12-04T09:42:34.540541Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "c7b5bc76f66484041e719895ff04ccbd654e2547",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLV9mWERzSDA5cVhHYnh2d1pobGxuMEFtOS0tcjZDczQxZ1duVmZaZ05PTXp2NjNCR2hTTzhWbVVLVm5RWHd4eUhiUDFHcFhmWG9fQUFlZFZhVEZfZWlhTTEtdVBLQ1FuWVRWOUo4Q2pjdXJDTTFnd3pOeTNnOUVtVXlXbGx0MUZkUUowZ2N2ei1qdmY1OS1DNXJ2Nk9DYWVxUTlxLUd3dUFxbGFEQThXUy1KeE5Vd0Q0d0w2N2x3d0VXMzZvcGQ3ZzRuOEUwaVRKQVE?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "Three quarters of billionaires plan to invest more in moonshots like AI and longevity, finds UBS survey - Dealroom",
-      "title_zh": "瑞银调查发现，四分之三的亿万富翁计划增加对人工智能和长寿等颠覆性项目的投资 - Dealroom",
-      "title_en": "Three quarters of billionaires plan to invest more in moonshots like AI and longevity, finds UBS survey - Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLV9mWERzSDA5cVhHYnh2d1pobGxuMEFtOS0tcjZDczQxZ1duVmZaZ05PTXp2NjNCR2hTTzhWbVVLVm5RWHd4eUhiUDFHcFhmWG9fQUFlZFZhVEZfZWlhTTEtdVBLQ1FuWVRWOUo4Q2pjdXJDTTFnd3pOeTNnOUVtVXlXbGx0MUZkUUowZ2N2ei1qdmY1OS1DNXJ2Nk9DYWVxUTlxLUd3dUFxbGFEQThXUy1KeE5Vd0Q0d0w2N2x3d0VXMzZvcGQ3ZzRuOEUwaVRKQVE?oc=5",
-      "published_at": "2026-12-03T11:19:17Z",
-      "first_seen_at": "2026-12-04T09:42:34.540541Z",
-      "last_seen_at": "2026-12-04T09:42:34.540541Z",
+      "title": "UBS identifies 440 ‘moonshot billionaires’ betting on longevity and AI - Crypto Briefing",
+      "title_zh": "瑞银(UBS)确定了440位“登月亿万富翁”，他们押注于长寿和人工智能 - Crypto Briefing",
+      "title_en": "UBS identifies 440 ‘moonshot billionaires’ betting on longevity and AI - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41WnAtblFyZTVVVW5aLWl0VUpUeVVsTVdBd2VWZThSVjBRdVU5WjhEckJLLVhOSml3MmxwS04taXdGMWVwTm91OWRrVEhRUGlrdjNjelhOT0lONGMyQlhDMGdIVEc1RWlzTWQ5S2JjdlpfV1pR?oc=5",
+      "published_at": "2026-12-04T18:35:16Z",
+      "first_seen_at": "2026-12-04T19:05:15.048759Z",
+      "last_seen_at": "2026-12-04T19:05:15.048759Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -406,19 +310,19 @@
       "biological_context_signals": []
     },
     {
-      "id": "de982b424e2ef4f12a2d989de0301b7e31928903",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMmlFXzFNWVl0SWVOTlFNWGFIOFlock4ycXBMSVdNMFRNcEdJY3haeEJ4cngxWGoyZ2tuTzNvem53TU1RTGRyWXBhbDJ5Nl80TXkxcGZzdkZuX2lXQXJHUlpEQnI0R3lEU0lZLXc5QXYzOUhGT3pNLVhwbnkybkYzYmxtaWlVamdMdlUxTGduMnR6YVNDYXB0dUZ1d1BnenJxLVU4ZnZKUXJKR1Z6UTFnX21vSEVzSGFOakdlbFNkV2hpV1YyVHhQMktBSkdhbjhn?oc=5",
+      "id": "3f7b46d5978a8d82bc0dfcdc8aec8f77121bfa2d",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMilgFBVV95cUxNYmEteHZDT24zTVAxdk1TeTdwdExJQzdWQ25aVGt5XzJiSHVsUFkyS0lLdHBtQWxmX3JPcFB1bUVoLXE4UllGQlJwT1c1WXV1TVRsTFdISk9BSktOWkp1RDZSUGxIb3VzQWZ1b2JYeVlfRzVuRmc1eWJHOGZ0c1VGTU5HcUU4am5VZlJmWk9jc09fWDE4Q3c?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "source": "Google News · AI Longevity",
       "source_type": "news",
-      "title": "ALZAI Health Corp. Expands AI Platform with New All-Cause Dementia Risk Identification Model - TMX Newsfile",
-      "title_zh": "ALZAI Health Corp. 通过新的全因痴呆风险识别模型扩展 AI 平台 - TMX Newsfile",
-      "title_en": "ALZAI Health Corp. Expands AI Platform with New All-Cause Dementia Risk Identification Model - TMX Newsfile",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMmlFXzFNWVl0SWVOTlFNWGFIOFlock4ycXBMSVdNMFRNcEdJY3haeEJ4cngxWGoyZ2tuTzNvem53TU1RTGRyWXBhbDJ5Nl80TXkxcGZzdkZuX2lXQXJHUlpEQnI0R3lEU0lZLXc5QXYzOUhGT3pNLVhwbnkybkYzYmxtaWlVamdMdlUxTGduMnR6YVNDYXB0dUZ1d1BnenJxLVU4ZnZKUXJKR1Z6UTFnX21vSEVzSGFOakdlbFNkV2hpV1YyVHhQMktBSkdhbjhn?oc=5",
-      "published_at": "2026-12-03T11:00:00Z",
-      "first_seen_at": "2026-12-03T18:11:13.131553Z",
-      "last_seen_at": "2026-12-04T09:42:34.540541Z",
+      "title": "Type 2 diabetes linked to 53% higher Alzheimer's risk in 40-study review - MLQ.ai",
+      "title_zh": "40项研究综述显示，2型糖尿病与阿尔茨海默病风险高53%相关 - MLQ.ai",
+      "title_en": "Type 2 diabetes linked to 53% higher Alzheimer's risk in 40-study review - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYmEteHZDT24zTVAxdk1TeTdwdExJQzdWQ25aVGt5XzJiSHVsUFkyS0lLdHBtQWxmX3JPcFB1bUVoLXE4UllGQlJwT1c1WXV1TVRsTFdISk9BSktOWkp1RDZSUGxIb3VzQWZ1b2JYeVlfRzVuRmc1eWJHOGZ0c1VGTU5HcUU4am5VZlJmWk9jc09fWDE4Q3c?oc=5",
+      "published_at": "2026-12-04T12:01:59Z",
+      "first_seen_at": "2026-12-04T19:05:15.048759Z",
+      "last_seen_at": "2026-12-04T19:05:15.048759Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -444,15 +348,107 @@
         "ai"
       ],
       "longevity_signals": [
-        "dementia"
+        "alzheimer"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
-      "biological_context_signals": [
-        "health"
-      ]
+      "biological_context_signals": []
+    },
+    {
+      "id": "4200d22744f776714ed6ff14c723b9c9bde1b684",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdS1xaF81T0dCMXNBOUlkemZyU3ppWFRmRVVHS3QwMHZ4WE00Z1FudUJJRU1ndnpnNXRCX211QWkxekpHZmFGYkdkX0VXRXpDWENmSHZKeXFNSDNqUkpjRDBqdEhGc2JVbjFJWGtpdk8tSHIyTEhlUFdiVFVDcmJ6YjhqaXN5b0J4NE9qX1NTc2xIMW9UYmxveHhJYzVaTWVRMkFMbFlhVHE?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "calf rearing LifeStart nutrition | Five Dairy Farming Opportunities for 2027 Spotlight Longevity, AI, and Calf Care - https://en.edairynews.com/",
+      "title_zh": "小牛饲养 LifeStart 营养 | 2027 年的五大奶牛养殖机遇聚焦于寿命、人工智能和小牛护理 - https://en.edairynews.com/",
+      "title_en": "calf rearing LifeStart nutrition | Five Dairy Farming Opportunities for 2027 Spotlight Longevity, AI, and Calf Care - https://en.edairynews.com/",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdS1xaF81T0dCMXNBOUlkemZyU3ppWFRmRVVHS3QwMHZ4WE00Z1FudUJJRU1ndnpnNXRCX211QWkxekpHZmFGYkdkX0VXRXpDWENmSHZKeXFNSDNqUkpjRDBqdEhGc2JVbjFJWGtpdk8tSHIyTEhlUFdiVFVDcmJ6YjhqaXN5b0J4NE9qX1NTc2xIMW9UYmxveHhJYzVaTWVRMkFMbFlhVHE?oc=5",
+      "published_at": "2026-12-04T10:38:58Z",
+      "first_seen_at": "2026-12-04T19:05:15.048759Z",
+      "last_seen_at": "2026-12-04T19:05:15.048759Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "longevity"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "17411cae5bd20dc019fc94ae6b8dc61d51e4c6c7",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNFg3TklDalNPZ2xUWHR3VFhvQWhnU3pLQ1Q0Nm1hWnc3VmM3RFM2bnZMNWVMX2xycm5HNE1lNlgzOWY3S3Q0QUF3azBLZkUzbkJUMGFmendHakllUm5OaXpITll0T1Bpa3NkSElKUGVyeW05Y2M5aS1CTXVXblFFWE40Z3Y1MVdDZ0FLTFVVR3Y2d2Vmd1ByQU80eFJkYjM3NFFnQzBBcDJFN1JjRFpoSVFKZzBPLUhtUjRPVG9XQ3oxWGFzaHQzNFFGR0J5Mm82bEVpa0dNRkxweF9WUUUwN2ExdHpDV3ZiT1QtY3dCY0FVRjMzN0Jfd19law?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence - Detroit Free Press",
+      "title_zh": "Matthew Eric完成了科幻恐怖片《阿尔茨海默博士》，探索人工智能的黑暗交汇点 - 底特律自由报",
+      "title_en": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence - Detroit Free Press",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNFg3TklDalNPZ2xUWHR3VFhvQWhnU3pLQ1Q0Nm1hWnc3VmM3RFM2bnZMNWVMX2xycm5HNE1lNlgzOWY3S3Q0QUF3azBLZkUzbkJUMGFmendHakllUm5OaXpITll0T1Bpa3NkSElKUGVyeW05Y2M5aS1CTXVXblFFWE40Z3Y1MVdDZ0FLTFVVR3Y2d2Vmd1ByQU80eFJkYjM3NFFnQzBBcDJFN1JjRFpoSVFKZzBPLUhtUjRPVG9XQ3oxWGFzaHQzNFFGR0J5Mm82bEVpa0dNRkxweF9WUUUwN2ExdHpDV3ZiT1QtY3dCY0FVRjMzN0Jfd19law?oc=5",
+      "published_at": "2026-12-03T22:58:14Z",
+      "first_seen_at": "2026-12-04T09:42:34.540541Z",
+      "last_seen_at": "2026-12-04T19:05:15.048759Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "artificial intelligence"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
     },
     {
       "id": "21fa130c12fccb7581434de0a5a48351ba7a76eb",
@@ -465,9 +461,9 @@
       "title_zh": "ismailtatli/BrainAge-XAI：可解释的多视图深度学习，用于基于结构 MRI 的大脑年龄估计、年龄偏差校正和个人研究报告。",
       "title_en": "ismailtatli/BrainAge-XAI: Explainable multi-view deep learning for structural MRI-based brain age estimation, age-bias correction, and individual research reporting.",
       "url": "https://github.com/ismailtatli/BrainAge-XAI",
-      "published_at": "2026-12-03T17:56:51Z",
+      "published_at": "2026-12-04T11:50:02Z",
       "first_seen_at": "2026-12-03T18:11:13.131553Z",
-      "last_seen_at": "2026-12-04T09:42:34.540541Z",
+      "last_seen_at": "2026-12-04T19:05:15.048759Z",
       "ai_is_related": true,
       "ai_score": 0.67,
       "longevity_is_related": true,
