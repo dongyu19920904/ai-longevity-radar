@@ -1,19 +1,19 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-04T19:05:15.048759Z",
+  "generated_at": "2026-12-05T01:48:34.742065Z",
   "window_hours": 24,
-  "total_items": 5,
-  "total_items_raw": 47,
-  "total_items_all_mode": 47,
-  "archive_total": 3530,
+  "total_items": 4,
+  "total_items_raw": 40,
+  "total_items_all_mode": 40,
+  "archive_total": 3414,
   "site_count": 2,
   "source_count": 2,
   "site_stats": [
     {
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "count": 4,
-      "raw_count": 31
+      "count": 3,
+      "raw_count": 39
     },
     {
       "site_id": "github_projects",
@@ -36,7 +36,7 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41WnAtblFyZTVVVW5aLWl0VUpUeVVsTVdBd2VWZThSVjBRdVU5WjhEckJLLVhOSml3MmxwS04taXdGMWVwTm91OWRrVEhRUGlrdjNjelhOT0lONGMyQlhDMGdIVEc1RWlzTWQ5S2JjdlpfV1pR?oc=5",
       "published_at": "2026-12-04T18:35:16Z",
       "first_seen_at": "2026-12-04T19:05:15.048759Z",
-      "last_seen_at": "2026-12-04T19:05:15.048759Z",
+      "last_seen_at": "2026-12-05T01:48:34.742065Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -83,7 +83,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYmEteHZDT24zTVAxdk1TeTdwdExJQzdWQ25aVGt5XzJiSHVsUFkyS0lLdHBtQWxmX3JPcFB1bUVoLXE4UllGQlJwT1c1WXV1TVRsTFdISk9BSktOWkp1RDZSUGxIb3VzQWZ1b2JYeVlfRzVuRmc1eWJHOGZ0c1VGTU5HcUU4am5VZlJmWk9jc09fWDE4Q3c?oc=5",
       "published_at": "2026-12-04T12:01:59Z",
       "first_seen_at": "2026-12-04T19:05:15.048759Z",
-      "last_seen_at": "2026-12-04T19:05:15.048759Z",
+      "last_seen_at": "2026-12-05T01:48:34.742065Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -130,7 +130,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdS1xaF81T0dCMXNBOUlkemZyU3ppWFRmRVVHS3QwMHZ4WE00Z1FudUJJRU1ndnpnNXRCX211QWkxekpHZmFGYkdkX0VXRXpDWENmSHZKeXFNSDNqUkpjRDBqdEhGc2JVbjFJWGtpdk8tSHIyTEhlUFdiVFVDcmJ6YjhqaXN5b0J4NE9qX1NTc2xIMW9UYmxveHhJYzVaTWVRMkFMbFlhVHE?oc=5",
       "published_at": "2026-12-04T10:38:58Z",
       "first_seen_at": "2026-12-04T19:05:15.048759Z",
-      "last_seen_at": "2026-12-04T19:05:15.048759Z",
+      "last_seen_at": "2026-12-05T01:48:34.742065Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -165,53 +165,6 @@
       "biological_context_signals": []
     },
     {
-      "id": "17411cae5bd20dc019fc94ae6b8dc61d51e4c6c7",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNFg3TklDalNPZ2xUWHR3VFhvQWhnU3pLQ1Q0Nm1hWnc3VmM3RFM2bnZMNWVMX2xycm5HNE1lNlgzOWY3S3Q0QUF3azBLZkUzbkJUMGFmendHakllUm5OaXpITll0T1Bpa3NkSElKUGVyeW05Y2M5aS1CTXVXblFFWE40Z3Y1MVdDZ0FLTFVVR3Y2d2Vmd1ByQU80eFJkYjM3NFFnQzBBcDJFN1JjRFpoSVFKZzBPLUhtUjRPVG9XQ3oxWGFzaHQzNFFGR0J5Mm82bEVpa0dNRkxweF9WUUUwN2ExdHpDV3ZiT1QtY3dCY0FVRjMzN0Jfd19law?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence - Detroit Free Press",
-      "title_zh": "Matthew Eric完成了科幻恐怖片《阿尔茨海默博士》，探索人工智能的黑暗交汇点 - 底特律自由报",
-      "title_en": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence - Detroit Free Press",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNFg3TklDalNPZ2xUWHR3VFhvQWhnU3pLQ1Q0Nm1hWnc3VmM3RFM2bnZMNWVMX2xycm5HNE1lNlgzOWY3S3Q0QUF3azBLZkUzbkJUMGFmendHakllUm5OaXpITll0T1Bpa3NkSElKUGVyeW05Y2M5aS1CTXVXblFFWE40Z3Y1MVdDZ0FLTFVVR3Y2d2Vmd1ByQU80eFJkYjM3NFFnQzBBcDJFN1JjRFpoSVFKZzBPLUhtUjRPVG9XQ3oxWGFzaHQzNFFGR0J5Mm82bEVpa0dNRkxweF9WUUUwN2ExdHpDV3ZiT1QtY3dCY0FVRjMzN0Jfd19law?oc=5",
-      "published_at": "2026-12-03T22:58:14Z",
-      "first_seen_at": "2026-12-04T09:42:34.540541Z",
-      "last_seen_at": "2026-12-04T19:05:15.048759Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "artificial intelligence"
-      ],
-      "longevity_signals": [
-        "alzheimer"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
       "id": "21fa130c12fccb7581434de0a5a48351ba7a76eb",
       "canonical_key": "repo:ismailtatli/brainage-xai",
       "site_id": "github_projects",
@@ -224,7 +177,7 @@
       "url": "https://github.com/ismailtatli/BrainAge-XAI",
       "published_at": "2026-12-04T11:50:02Z",
       "first_seen_at": "2026-12-03T18:11:13.131553Z",
-      "last_seen_at": "2026-12-04T19:05:15.048759Z",
+      "last_seen_at": "2026-12-05T01:48:34.742065Z",
       "ai_is_related": true,
       "ai_score": 0.67,
       "longevity_is_related": true,
@@ -275,7 +228,7 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41WnAtblFyZTVVVW5aLWl0VUpUeVVsTVdBd2VWZThSVjBRdVU5WjhEckJLLVhOSml3MmxwS04taXdGMWVwTm91OWRrVEhRUGlrdjNjelhOT0lONGMyQlhDMGdIVEc1RWlzTWQ5S2JjdlpfV1pR?oc=5",
       "published_at": "2026-12-04T18:35:16Z",
       "first_seen_at": "2026-12-04T19:05:15.048759Z",
-      "last_seen_at": "2026-12-04T19:05:15.048759Z",
+      "last_seen_at": "2026-12-05T01:48:34.742065Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -322,7 +275,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYmEteHZDT24zTVAxdk1TeTdwdExJQzdWQ25aVGt5XzJiSHVsUFkyS0lLdHBtQWxmX3JPcFB1bUVoLXE4UllGQlJwT1c1WXV1TVRsTFdISk9BSktOWkp1RDZSUGxIb3VzQWZ1b2JYeVlfRzVuRmc1eWJHOGZ0c1VGTU5HcUU4am5VZlJmWk9jc09fWDE4Q3c?oc=5",
       "published_at": "2026-12-04T12:01:59Z",
       "first_seen_at": "2026-12-04T19:05:15.048759Z",
-      "last_seen_at": "2026-12-04T19:05:15.048759Z",
+      "last_seen_at": "2026-12-05T01:48:34.742065Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -369,7 +322,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdS1xaF81T0dCMXNBOUlkemZyU3ppWFRmRVVHS3QwMHZ4WE00Z1FudUJJRU1ndnpnNXRCX211QWkxekpHZmFGYkdkX0VXRXpDWENmSHZKeXFNSDNqUkpjRDBqdEhGc2JVbjFJWGtpdk8tSHIyTEhlUFdiVFVDcmJ6YjhqaXN5b0J4NE9qX1NTc2xIMW9UYmxveHhJYzVaTWVRMkFMbFlhVHE?oc=5",
       "published_at": "2026-12-04T10:38:58Z",
       "first_seen_at": "2026-12-04T19:05:15.048759Z",
-      "last_seen_at": "2026-12-04T19:05:15.048759Z",
+      "last_seen_at": "2026-12-05T01:48:34.742065Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -404,53 +357,6 @@
       "biological_context_signals": []
     },
     {
-      "id": "17411cae5bd20dc019fc94ae6b8dc61d51e4c6c7",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNFg3TklDalNPZ2xUWHR3VFhvQWhnU3pLQ1Q0Nm1hWnc3VmM3RFM2bnZMNWVMX2xycm5HNE1lNlgzOWY3S3Q0QUF3azBLZkUzbkJUMGFmendHakllUm5OaXpITll0T1Bpa3NkSElKUGVyeW05Y2M5aS1CTXVXblFFWE40Z3Y1MVdDZ0FLTFVVR3Y2d2Vmd1ByQU80eFJkYjM3NFFnQzBBcDJFN1JjRFpoSVFKZzBPLUhtUjRPVG9XQ3oxWGFzaHQzNFFGR0J5Mm82bEVpa0dNRkxweF9WUUUwN2ExdHpDV3ZiT1QtY3dCY0FVRjMzN0Jfd19law?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence - Detroit Free Press",
-      "title_zh": "Matthew Eric完成了科幻恐怖片《阿尔茨海默博士》，探索人工智能的黑暗交汇点 - 底特律自由报",
-      "title_en": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence - Detroit Free Press",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNFg3TklDalNPZ2xUWHR3VFhvQWhnU3pLQ1Q0Nm1hWnc3VmM3RFM2bnZMNWVMX2xycm5HNE1lNlgzOWY3S3Q0QUF3azBLZkUzbkJUMGFmendHakllUm5OaXpITll0T1Bpa3NkSElKUGVyeW05Y2M5aS1CTXVXblFFWE40Z3Y1MVdDZ0FLTFVVR3Y2d2Vmd1ByQU80eFJkYjM3NFFnQzBBcDJFN1JjRFpoSVFKZzBPLUhtUjRPVG9XQ3oxWGFzaHQzNFFGR0J5Mm82bEVpa0dNRkxweF9WUUUwN2ExdHpDV3ZiT1QtY3dCY0FVRjMzN0Jfd19law?oc=5",
-      "published_at": "2026-12-03T22:58:14Z",
-      "first_seen_at": "2026-12-04T09:42:34.540541Z",
-      "last_seen_at": "2026-12-04T19:05:15.048759Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "artificial intelligence"
-      ],
-      "longevity_signals": [
-        "alzheimer"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
       "id": "21fa130c12fccb7581434de0a5a48351ba7a76eb",
       "canonical_key": "repo:ismailtatli/brainage-xai",
       "site_id": "github_projects",
@@ -463,7 +369,7 @@
       "url": "https://github.com/ismailtatli/BrainAge-XAI",
       "published_at": "2026-12-04T11:50:02Z",
       "first_seen_at": "2026-12-03T18:11:13.131553Z",
-      "last_seen_at": "2026-12-04T19:05:15.048759Z",
+      "last_seen_at": "2026-12-05T01:48:34.742065Z",
       "ai_is_related": true,
       "ai_score": 0.67,
       "longevity_is_related": true,
