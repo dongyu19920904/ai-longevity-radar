@@ -1,16 +1,63 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-06T19:16:57.017413Z",
+  "generated_at": "2026-12-07T01:52:30.391687Z",
   "window_hours": 24,
-  "total_items_raw": 4,
-  "total_items_all_mode": 4,
+  "total_items_raw": 3,
+  "total_items_all_mode": 3,
   "items_all": [
+    {
+      "id": "86ee6642aefe819c33cb6ff8791796f9899c32d0",
+      "canonical_key": "url:https://www.news-medical.net/news/20261206/What-you-eat-may-change-the-way-your-brain-communicates.aspx",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "News-Medical Alzheimer",
+      "source_type": "news",
+      "title": "What you eat may change the way your brain communicates",
+      "title_en": "What you eat may change the way your brain communicates",
+      "url": "https://www.news-medical.net/news/20261206/What-you-eat-may-change-the-way-your-brain-communicates.aspx",
+      "published_at": "2026-12-06T23:25:00Z",
+      "first_seen_at": "2026-12-07T01:52:30.391687Z",
+      "last_seen_at": "2026-12-07T01:52:30.391687Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.46,
+      "domain_score": 0.6,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "human",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain",
+        "disease"
+      ]
+    },
     {
       "id": "d7f7eacff900ba8898450c1cd8b1fa21d64344c6",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVJwMHVidVJGM3BJcjUxbVVySkg3WmNxVzZaT04yQ2hJUXpEWVlIT3hhQVQyUVpEcjZaci01UXVfMThzNV8wcjZrWFF3ZnJsdkd1Wjh5di12R3ZwdTg0YlZtdnMyVnhsWkdvR0c3S3U1SWxkRDc3a2pkTTNoZU5Db0djVldVVTdzM1F0TFZjR1QwLTFmUm9GeTNqV28xdHhMV29GYjVNT0w?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
+      "source": "Google News · Brain Age",
       "source_type": "news",
       "title": "A kinder voice: the Cyprus team using AI to support those with dementia - Cyprus Mail",
       "title_zh": "更友善的声音：塞浦路斯团队利用人工智能为失智症患者提供支持 - 《塞浦路斯邮报》",
@@ -18,7 +65,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVJwMHVidVJGM3BJcjUxbVVySkg3WmNxVzZaT04yQ2hJUXpEWVlIT3hhQVQyUVpEcjZaci01UXVfMThzNV8wcjZrWFF3ZnJsdkd1Wjh5di12R3ZwdTg0YlZtdnMyVnhsWkdvR0c3S3U1SWxkRDc3a2pkTTNoZU5Db0djVldVVTdzM1F0TFZjR1QwLTFmUm9GeTNqV28xdHhMV29GYjVNT0w?oc=5",
       "published_at": "2026-12-06T15:01:21Z",
       "first_seen_at": "2026-12-06T19:16:57.017413Z",
-      "last_seen_at": "2026-12-06T19:16:57.017413Z",
+      "last_seen_at": "2026-12-07T01:52:30.391687Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -64,7 +111,7 @@
       "url": "https://www.fightaging.org/archives/2026/12/fight-aging-newsletter-december-7th-2026",
       "published_at": "2026-12-06T13:51:20Z",
       "first_seen_at": "2026-12-06T19:16:57.017413Z",
-      "last_seen_at": "2026-12-06T19:16:57.017413Z",
+      "last_seen_at": "2026-12-07T01:52:30.391687Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
@@ -104,106 +151,63 @@
         "disease",
         "medicine",
         "mice"
-      ]
-    },
-    {
-      "id": "8ef8e89afbdd63328be2ad5067c3d1d1c9a9dfe4",
-      "canonical_key": "url:https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "ScienceDaily Healthy Aging",
-      "source_type": "news",
-      "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
-      "title_en": "A hidden and potentially curable cause of high blood pressure may affect millions",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
-      "published_at": "2026-12-05T23:50:41Z",
-      "first_seen_at": "2026-12-06T19:16:57.017413Z",
-      "last_seen_at": "2026-12-06T19:16:57.017413Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": false,
-      "longevity_score": 0.16,
-      "signal_score": 0.11,
-      "domain_score": 0.16,
-      "relevance_tier": "all",
-      "relevance_path": "insufficient_domain_evidence",
-      "selection_reason": "仅保留在全部来源层",
-      "topics": [
-        "digital_biomarker"
-      ],
-      "primary_topic": "digital_biomarker",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [
-        "wearable"
-      ],
-      "biological_context_signals": [
-        "health"
-      ]
-    },
-    {
-      "id": "a270de59d9f4ef358d64fb4e62bcbfcc0637b6e6",
-      "canonical_key": "url:https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "ScienceDaily Healthy Aging",
-      "source_type": "news",
-      "title": "Scientists discover a hidden world of microbial activity on your skin",
-      "title_en": "Scientists discover a hidden world of microbial activity on your skin",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
-      "published_at": "2026-12-05T23:42:20Z",
-      "first_seen_at": "2026-12-06T19:16:57.017413Z",
-      "last_seen_at": "2026-12-06T19:16:57.017413Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": false,
-      "longevity_score": 0.16,
-      "signal_score": 0.11,
-      "domain_score": 0.16,
-      "relevance_tier": "all",
-      "relevance_path": "insufficient_domain_evidence",
-      "selection_reason": "仅保留在全部来源层",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "health"
       ]
     }
   ],
   "items_all_raw": [
     {
+      "id": "86ee6642aefe819c33cb6ff8791796f9899c32d0",
+      "canonical_key": "url:https://www.news-medical.net/news/20261206/What-you-eat-may-change-the-way-your-brain-communicates.aspx",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "News-Medical Alzheimer",
+      "source_type": "news",
+      "title": "What you eat may change the way your brain communicates",
+      "title_en": "What you eat may change the way your brain communicates",
+      "url": "https://www.news-medical.net/news/20261206/What-you-eat-may-change-the-way-your-brain-communicates.aspx",
+      "published_at": "2026-12-06T23:25:00Z",
+      "first_seen_at": "2026-12-07T01:52:30.391687Z",
+      "last_seen_at": "2026-12-07T01:52:30.391687Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.46,
+      "domain_score": 0.6,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "human",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain",
+        "disease"
+      ]
+    },
+    {
       "id": "d7f7eacff900ba8898450c1cd8b1fa21d64344c6",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVJwMHVidVJGM3BJcjUxbVVySkg3WmNxVzZaT04yQ2hJUXpEWVlIT3hhQVQyUVpEcjZaci01UXVfMThzNV8wcjZrWFF3ZnJsdkd1Wjh5di12R3ZwdTg0YlZtdnMyVnhsWkdvR0c3S3U1SWxkRDc3a2pkTTNoZU5Db0djVldVVTdzM1F0TFZjR1QwLTFmUm9GeTNqV28xdHhMV29GYjVNT0w?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
+      "source": "Google News · Brain Age",
       "source_type": "news",
       "title": "A kinder voice: the Cyprus team using AI to support those with dementia - Cyprus Mail",
       "title_zh": "更友善的声音：塞浦路斯团队利用人工智能为失智症患者提供支持 - 《塞浦路斯邮报》",
@@ -211,7 +215,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVJwMHVidVJGM3BJcjUxbVVySkg3WmNxVzZaT04yQ2hJUXpEWVlIT3hhQVQyUVpEcjZaci01UXVfMThzNV8wcjZrWFF3ZnJsdkd1Wjh5di12R3ZwdTg0YlZtdnMyVnhsWkdvR0c3S3U1SWxkRDc3a2pkTTNoZU5Db0djVldVVTdzM1F0TFZjR1QwLTFmUm9GeTNqV28xdHhMV29GYjVNT0w?oc=5",
       "published_at": "2026-12-06T15:01:21Z",
       "first_seen_at": "2026-12-06T19:16:57.017413Z",
-      "last_seen_at": "2026-12-06T19:16:57.017413Z",
+      "last_seen_at": "2026-12-07T01:52:30.391687Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -257,7 +261,7 @@
       "url": "https://www.fightaging.org/archives/2026/12/fight-aging-newsletter-december-7th-2026",
       "published_at": "2026-12-06T13:51:20Z",
       "first_seen_at": "2026-12-06T19:16:57.017413Z",
-      "last_seen_at": "2026-12-06T19:16:57.017413Z",
+      "last_seen_at": "2026-12-07T01:52:30.391687Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
@@ -297,96 +301,6 @@
         "disease",
         "medicine",
         "mice"
-      ]
-    },
-    {
-      "id": "8ef8e89afbdd63328be2ad5067c3d1d1c9a9dfe4",
-      "canonical_key": "url:https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "ScienceDaily Healthy Aging",
-      "source_type": "news",
-      "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
-      "title_en": "A hidden and potentially curable cause of high blood pressure may affect millions",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
-      "published_at": "2026-12-05T23:50:41Z",
-      "first_seen_at": "2026-12-06T19:16:57.017413Z",
-      "last_seen_at": "2026-12-06T19:16:57.017413Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": false,
-      "longevity_score": 0.16,
-      "signal_score": 0.11,
-      "domain_score": 0.16,
-      "relevance_tier": "all",
-      "relevance_path": "insufficient_domain_evidence",
-      "selection_reason": "仅保留在全部来源层",
-      "topics": [
-        "digital_biomarker"
-      ],
-      "primary_topic": "digital_biomarker",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [
-        "wearable"
-      ],
-      "biological_context_signals": [
-        "health"
-      ]
-    },
-    {
-      "id": "a270de59d9f4ef358d64fb4e62bcbfcc0637b6e6",
-      "canonical_key": "url:https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "ScienceDaily Healthy Aging",
-      "source_type": "news",
-      "title": "Scientists discover a hidden world of microbial activity on your skin",
-      "title_en": "Scientists discover a hidden world of microbial activity on your skin",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
-      "published_at": "2026-12-05T23:42:20Z",
-      "first_seen_at": "2026-12-06T19:16:57.017413Z",
-      "last_seen_at": "2026-12-06T19:16:57.017413Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": false,
-      "longevity_score": 0.16,
-      "signal_score": 0.11,
-      "domain_score": 0.16,
-      "relevance_tier": "all",
-      "relevance_path": "insufficient_domain_evidence",
-      "selection_reason": "仅保留在全部来源层",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "health"
       ]
     }
   ]
