@@ -1,23 +1,122 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-07T11:35:16.602825Z",
+  "generated_at": "2026-12-08T02:01:32.507670Z",
   "window_hours": 24,
-  "total_items": 2,
-  "total_items_raw": 9,
-  "total_items_all_mode": 9,
-  "archive_total": 2728,
+  "total_items": 3,
+  "total_items_raw": 21,
+  "total_items_all_mode": 21,
+  "archive_total": 2312,
   "site_count": 1,
-  "source_count": 2,
+  "source_count": 1,
   "site_stats": [
     {
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "count": 2,
-      "raw_count": 9
+      "count": 3,
+      "raw_count": 21
     }
   ],
   "items": [
     {
+      "id": "6c7db6cdbd5adc057a84897945f852054cc1eef2",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMixAFBVV95cUxOdHNRd3BzR2p0bF9FdnVscTBWWTZBMV94b2llX0hRRkFuRjA2WTk1b1lNZXA3RWVEZ3FiTm1hZXFvRTF4RTM2M251dFZ0Y3hFMHlrXzB2MUJLTFctbjEyZDBZWlUyYzJmcEhjV0h1R2trWmhmLWNsX3RhdmZuRjg4NzFmWW5PcHRBdW5rY0U2XzNGZU1DRTRHRVV1MVMzU0hnMGxxRlJWMmxmN3VfbjN2b0hQWXhDczZrT092cjZSaFpLLXMz?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Anti-aging pill moves closer as AI cuts 160 years of lab work to weeks: Harvard geneticist - Anadolu Ajansı",
+      "title_zh": "哈佛遗传学家：人工智能将160年的实验室工作缩短至数周，抗衰老药片研发更近一步 - 阿纳多卢通讯社",
+      "title_en": "Anti-aging pill moves closer as AI cuts 160 years of lab work to weeks: Harvard geneticist - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdHNRd3BzR2p0bF9FdnVscTBWWTZBMV94b2llX0hRRkFuRjA2WTk1b1lNZXA3RWVEZ3FiTm1hZXFvRTF4RTM2M251dFZ0Y3hFMHlrXzB2MUJLTFctbjEyZDBZWlUyYzJmcEhjV0h1R2trWmhmLWNsX3RhdmZuRjg4NzFmWW5PcHRBdW5rY0U2XzNGZU1DRTRHRVV1MVMzU0hnMGxxRlJWMmxmN3VfbjN2b0hQWXhDczZrT092cjZSaFpLLXMz?oc=5",
+      "published_at": "2026-12-07T12:13:11Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.605,
+      "domain_score": 0.7,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging",
+        "anti-aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "9d181d3f71f067581871c930ba9d6666cd9c2ae9",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDRKX1RDQWdfSktwYy1HMloyZk1PS3o4R3JiaXBUU1J1LVlZckZvVXd6UDJvYmU5RUJvaTZsMjJxMVBLTUJlalB5Z2R0SElFR1YzUDJWajZOUUthX0lZOXAxeDI2TGhpZi1SX1lyT2tIb08tZGo3Tlc5UWE0YVZtdkNYeVpkNkZoU25BNy1tTEJxYWk2VXp4Y2dGY2ppZkhoZGVQMVhMZVItLUE?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "AI Model Flags Alzheimer’s Risk From Routine Blood Tests and Medical Records - Clinical Lab Products",
+      "title_zh": "人工智能模型通过常规血液检查和病历标记阿尔茨海默病风险 - 临床实验室产品",
+      "title_en": "AI Model Flags Alzheimer’s Risk From Routine Blood Tests and Medical Records - Clinical Lab Products",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDRKX1RDQWdfSktwYy1HMloyZk1PS3o4R3JiaXBUU1J1LVlZckZvVXd6UDJvYmU5RUJvaTZsMjJxMVBLTUJlalB5Z2R0SElFR1YzUDJWajZOUUthX0lZOXAxeDI2TGhpZi1SX1lyT2tIb08tZGo3Tlc5UWE0YVZtdkNYeVpkNkZoU25BNy1tTEJxYWk2VXp4Y2dGY2ppZkhoZGVQMVhMZVItLUE?oc=5",
+      "published_at": "2026-12-07T18:30:05Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.595,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "human",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai",
+        "ai model"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "clinical",
+        "medical"
+      ]
+    },
+    {
       "id": "f03144af2d934c2570af3d82967ccbaa53957fea",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcUstbXlaSHlyeFZmSVZsVG5IeFZTOFJ4RGd6bWxXNTBkRDNiTzQ1LWRPRjF0R3B0bExtOTkxUEptcTZRVnF3UDRoUlNFUE5JZU1SRmVaMXBkQl9wMDdtbFJqd0lyZnlVUVppNmltWHZEWHpGQWxSZEJfcW4zeXhhUGVTUEpKdUxpU0U1ZFo5UWYwM1NHb3JseVFNMk1fSy0zM2MyVG9XS2JodnhoSzFLeFExQTd1OTZXZjBHZkJONGVyajhLSExucEhhQjRob0F6QmdzUDk0dEZZc1RMRDl2blc1ZjY?oc=5",
       "site_id": "official_rss",
@@ -30,7 +129,7 @@
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcUstbXlaSHlyeFZmSVZsVG5IeFZTOFJ4RGd6bWxXNTBkRDNiTzQ1LWRPRjF0R3B0bExtOTkxUEptcTZRVnF3UDRoUlNFUE5JZU1SRmVaMXBkQl9wMDdtbFJqd0lyZnlVUVppNmltWHZEWHpGQWxSZEJfcW4zeXhhUGVTUEpKdUxpU0U1ZFo5UWYwM1NHb3JseVFNMk1fSy0zM2MyVG9XS2JodnhoSzFLeFExQTd1OTZXZjBHZkJONGVyajhLSExucEhhQjRob0F6QmdzUDk0dEZZc1RMRDl2blc1ZjY?oc=5",
       "published_at": "2026-12-07T11:01:52Z",
       "first_seen_at": "2026-12-07T11:35:16.602825Z",
-      "last_seen_at": "2026-12-07T11:35:16.602825Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
@@ -66,57 +165,109 @@
       "biological_context_signals": [
         "healthcare"
       ]
-    },
-    {
-      "id": "d7f7eacff900ba8898450c1cd8b1fa21d64344c6",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVJwMHVidVJGM3BJcjUxbVVySkg3WmNxVzZaT04yQ2hJUXpEWVlIT3hhQVQyUVpEcjZaci01UXVfMThzNV8wcjZrWFF3ZnJsdkd1Wjh5di12R3ZwdTg0YlZtdnMyVnhsWkdvR0c3S3U1SWxkRDc3a2pkTTNoZU5Db0djVldVVTdzM1F0TFZjR1QwLTFmUm9GeTNqV28xdHhMV29GYjVNT0w?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · Brain Age",
-      "source_type": "news",
-      "title": "A kinder voice: the Cyprus team using AI to support those with dementia - Cyprus Mail",
-      "title_zh": "更友善的声音：塞浦路斯团队利用人工智能为失智症患者提供支持 - 《塞浦路斯邮报》",
-      "title_en": "A kinder voice: the Cyprus team using AI to support those with dementia - Cyprus Mail",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVJwMHVidVJGM3BJcjUxbVVySkg3WmNxVzZaT04yQ2hJUXpEWVlIT3hhQVQyUVpEcjZaci01UXVfMThzNV8wcjZrWFF3ZnJsdkd1Wjh5di12R3ZwdTg0YlZtdnMyVnhsWkdvR0c3S3U1SWxkRDc3a2pkTTNoZU5Db0djVldVVTdzM1F0TFZjR1QwLTFmUm9GeTNqV28xdHhMV29GYjVNT0w?oc=5",
-      "published_at": "2026-12-06T15:01:21Z",
-      "first_seen_at": "2026-12-06T19:16:57.017413Z",
-      "last_seen_at": "2026-12-07T01:52:30.391687Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
     }
   ],
   "items_ai": [
     {
+      "id": "6c7db6cdbd5adc057a84897945f852054cc1eef2",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMixAFBVV95cUxOdHNRd3BzR2p0bF9FdnVscTBWWTZBMV94b2llX0hRRkFuRjA2WTk1b1lNZXA3RWVEZ3FiTm1hZXFvRTF4RTM2M251dFZ0Y3hFMHlrXzB2MUJLTFctbjEyZDBZWlUyYzJmcEhjV0h1R2trWmhmLWNsX3RhdmZuRjg4NzFmWW5PcHRBdW5rY0U2XzNGZU1DRTRHRVV1MVMzU0hnMGxxRlJWMmxmN3VfbjN2b0hQWXhDczZrT092cjZSaFpLLXMz?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Anti-aging pill moves closer as AI cuts 160 years of lab work to weeks: Harvard geneticist - Anadolu Ajansı",
+      "title_zh": "哈佛遗传学家：人工智能将160年的实验室工作缩短至数周，抗衰老药片研发更近一步 - 阿纳多卢通讯社",
+      "title_en": "Anti-aging pill moves closer as AI cuts 160 years of lab work to weeks: Harvard geneticist - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdHNRd3BzR2p0bF9FdnVscTBWWTZBMV94b2llX0hRRkFuRjA2WTk1b1lNZXA3RWVEZ3FiTm1hZXFvRTF4RTM2M251dFZ0Y3hFMHlrXzB2MUJLTFctbjEyZDBZWlUyYzJmcEhjV0h1R2trWmhmLWNsX3RhdmZuRjg4NzFmWW5PcHRBdW5rY0U2XzNGZU1DRTRHRVV1MVMzU0hnMGxxRlJWMmxmN3VfbjN2b0hQWXhDczZrT092cjZSaFpLLXMz?oc=5",
+      "published_at": "2026-12-07T12:13:11Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.605,
+      "domain_score": 0.7,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging",
+        "anti-aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "9d181d3f71f067581871c930ba9d6666cd9c2ae9",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDRKX1RDQWdfSktwYy1HMloyZk1PS3o4R3JiaXBUU1J1LVlZckZvVXd6UDJvYmU5RUJvaTZsMjJxMVBLTUJlalB5Z2R0SElFR1YzUDJWajZOUUthX0lZOXAxeDI2TGhpZi1SX1lyT2tIb08tZGo3Tlc5UWE0YVZtdkNYeVpkNkZoU25BNy1tTEJxYWk2VXp4Y2dGY2ppZkhoZGVQMVhMZVItLUE?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "AI Model Flags Alzheimer’s Risk From Routine Blood Tests and Medical Records - Clinical Lab Products",
+      "title_zh": "人工智能模型通过常规血液检查和病历标记阿尔茨海默病风险 - 临床实验室产品",
+      "title_en": "AI Model Flags Alzheimer’s Risk From Routine Blood Tests and Medical Records - Clinical Lab Products",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDRKX1RDQWdfSktwYy1HMloyZk1PS3o4R3JiaXBUU1J1LVlZckZvVXd6UDJvYmU5RUJvaTZsMjJxMVBLTUJlalB5Z2R0SElFR1YzUDJWajZOUUthX0lZOXAxeDI2TGhpZi1SX1lyT2tIb08tZGo3Tlc5UWE0YVZtdkNYeVpkNkZoU25BNy1tTEJxYWk2VXp4Y2dGY2ppZkhoZGVQMVhMZVItLUE?oc=5",
+      "published_at": "2026-12-07T18:30:05Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.595,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "human",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai",
+        "ai model"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "clinical",
+        "medical"
+      ]
+    },
+    {
       "id": "f03144af2d934c2570af3d82967ccbaa53957fea",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcUstbXlaSHlyeFZmSVZsVG5IeFZTOFJ4RGd6bWxXNTBkRDNiTzQ1LWRPRjF0R3B0bExtOTkxUEptcTZRVnF3UDRoUlNFUE5JZU1SRmVaMXBkQl9wMDdtbFJqd0lyZnlVUVppNmltWHZEWHpGQWxSZEJfcW4zeXhhUGVTUEpKdUxpU0U1ZFo5UWYwM1NHb3JseVFNMk1fSy0zM2MyVG9XS2JodnhoSzFLeFExQTd1OTZXZjBHZkJONGVyajhLSExucEhhQjRob0F6QmdzUDk0dEZZc1RMRDl2blc1ZjY?oc=5",
       "site_id": "official_rss",
@@ -129,7 +280,7 @@
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcUstbXlaSHlyeFZmSVZsVG5IeFZTOFJ4RGd6bWxXNTBkRDNiTzQ1LWRPRjF0R3B0bExtOTkxUEptcTZRVnF3UDRoUlNFUE5JZU1SRmVaMXBkQl9wMDdtbFJqd0lyZnlVUVppNmltWHZEWHpGQWxSZEJfcW4zeXhhUGVTUEpKdUxpU0U1ZFo5UWYwM1NHb3JseVFNMk1fSy0zM2MyVG9XS2JodnhoSzFLeFExQTd1OTZXZjBHZkJONGVyajhLSExucEhhQjRob0F6QmdzUDk0dEZZc1RMRDl2blc1ZjY?oc=5",
       "published_at": "2026-12-07T11:01:52Z",
       "first_seen_at": "2026-12-07T11:35:16.602825Z",
-      "last_seen_at": "2026-12-07T11:35:16.602825Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
@@ -165,53 +316,6 @@
       "biological_context_signals": [
         "healthcare"
       ]
-    },
-    {
-      "id": "d7f7eacff900ba8898450c1cd8b1fa21d64344c6",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVJwMHVidVJGM3BJcjUxbVVySkg3WmNxVzZaT04yQ2hJUXpEWVlIT3hhQVQyUVpEcjZaci01UXVfMThzNV8wcjZrWFF3ZnJsdkd1Wjh5di12R3ZwdTg0YlZtdnMyVnhsWkdvR0c3S3U1SWxkRDc3a2pkTTNoZU5Db0djVldVVTdzM1F0TFZjR1QwLTFmUm9GeTNqV28xdHhMV29GYjVNT0w?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · Brain Age",
-      "source_type": "news",
-      "title": "A kinder voice: the Cyprus team using AI to support those with dementia - Cyprus Mail",
-      "title_zh": "更友善的声音：塞浦路斯团队利用人工智能为失智症患者提供支持 - 《塞浦路斯邮报》",
-      "title_en": "A kinder voice: the Cyprus team using AI to support those with dementia - Cyprus Mail",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVJwMHVidVJGM3BJcjUxbVVySkg3WmNxVzZaT04yQ2hJUXpEWVlIT3hhQVQyUVpEcjZaci01UXVfMThzNV8wcjZrWFF3ZnJsdkd1Wjh5di12R3ZwdTg0YlZtdnMyVnhsWkdvR0c3S3U1SWxkRDc3a2pkTTNoZU5Db0djVldVVTdzM1F0TFZjR1QwLTFmUm9GeTNqV28xdHhMV29GYjVNT0w?oc=5",
-      "published_at": "2026-12-06T15:01:21Z",
-      "first_seen_at": "2026-12-06T19:16:57.017413Z",
-      "last_seen_at": "2026-12-07T01:52:30.391687Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
     }
   ],
   "relevant_data_url": "data/latest-relevant.json",

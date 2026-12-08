@@ -1,10 +1,800 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-07T11:35:16.602825Z",
+  "generated_at": "2026-12-08T02:01:32.507670Z",
   "window_hours": 24,
-  "total_items_raw": 9,
-  "total_items_all_mode": 9,
+  "total_items_raw": 21,
+  "total_items_all_mode": 21,
   "items_all": [
+    {
+      "id": "42ee59f604f59a2fb87fe57089b602eb99378a90",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-air-affect-brain-health.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Can the air we breathe affect our brain health?",
+      "title_en": "Can the air we breathe affect our brain health?",
+      "url": "https://medicalxpress.com/news/2026-12-air-affect-brain-health.html",
+      "published_at": "2026-12-08T01:00:04Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain",
+        "health"
+      ]
+    },
+    {
+      "id": "683ac15ba5603d99a34b7bd89ea230de8e6ff535",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-toxic-metabolic-byproduct-mimics-aging.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "How a toxic metabolic byproduct mimics aging to undermine the kidney's filtration system",
+      "title_en": "How a toxic metabolic byproduct mimics aging to undermine the kidney's filtration system",
+      "url": "https://medicalxpress.com/news/2026-12-toxic-metabolic-byproduct-mimics-aging.html",
+      "published_at": "2026-12-08T00:00:01Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.46,
+      "domain_score": 0.6,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "disease"
+      ]
+    },
+    {
+      "id": "49ea6fb85e61cbcc934f6d5c1379dfe58e4ac5fe",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-women-hardest-million-people-worldwide.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Women hardest hit as 635 million people worldwide live with low back pain, the world's leading cause of disability",
+      "title_en": "Women hardest hit as 635 million people worldwide live with low back pain, the world's leading cause of disability",
+      "url": "https://medicalxpress.com/news/2026-12-women-hardest-million-people-worldwide.html",
+      "published_at": "2026-12-07T23:30:04Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "health"
+      ]
+    },
+    {
+      "id": "5ada506a83855c3d72edd26ef90b0d198d183072",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-immune-cells-possibilities-alzheimer-diseases.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Engineered immune cells open new possibilities for treating Alzheimer's and other diseases",
+      "title_en": "Engineered immune cells open new possibilities for treating Alzheimer's and other diseases",
+      "url": "https://medicalxpress.com/news/2026-12-immune-cells-possibilities-alzheimer-diseases.html",
+      "published_at": "2026-12-07T22:50:04Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.46,
+      "domain_score": 0.6,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain",
+        "disease",
+        "immune"
+      ]
+    },
+    {
+      "id": "7e4d542ba92af11463d5abeb59adfa68bebedf6a",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-reveal-higher-neurodegeneration-behavior-disorder.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Studies reveal nearly 10-fold higher neurodegeneration risk in sleep behavior disorder",
+      "title_en": "Studies reveal nearly 10-fold higher neurodegeneration risk in sleep behavior disorder",
+      "url": "https://medicalxpress.com/news/2026-12-reveal-higher-neurodegeneration-behavior-disorder.html",
+      "published_at": "2026-12-07T22:40:04Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.51,
+      "domain_score": 0.7,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "human",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "dementia",
+        "neurodegeneration"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "disease",
+        "medicine",
+        "patients"
+      ]
+    },
+    {
+      "id": "963ea6167f380cb436c08ffb4e523028d3c4219c",
+      "canonical_key": "url:https://www.news-medical.net/news/20261207/Eggs-were-once-considered-a-heart-health-risk-What-changed.aspx",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "News-Medical Alzheimer",
+      "source_type": "news",
+      "title": "Eggs were once considered a heart health risk. What changed?",
+      "title_en": "Eggs were once considered a heart health risk. What changed?",
+      "url": "https://www.news-medical.net/news/20261207/Eggs-were-once-considered-a-heart-health-risk-What-changed.aspx",
+      "published_at": "2026-12-07T22:22:00Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cognitive",
+        "health"
+      ]
+    },
+    {
+      "id": "6759c0293f473936cdc561e9bf62c25e22e575d7",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMijwFBVV95cUxQRDN3YXNMeGNjRHExWjlKMmxkWWEydjIxWGVYRzNELWd4S3VfR0N1S3ZXSEV2ZkE0UGpVTHBsUHpfOXJhUjNYZ1EzR0ljRS12b1BJZHdJLVJZaU41Y0tid1ZnME9hQndlRTdnMG50ZHRTWTZaOTQ1bE9VbFlndWZ6Zjg1aXR4emtPREVIbHpoOA?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Artificial Intelligence for Aging and Cancer Research - Temple Now",
+      "title_en": "Artificial Intelligence for Aging and Cancer Research - Temple Now",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRDN3YXNMeGNjRHExWjlKMmxkWWEydjIxWGVYRzNELWd4S3VfR0N1S3ZXSEV2ZkE0UGpVTHBsUHpfOXJhUjNYZ1EzR0ljRS12b1BJZHdJLVJZaU41Y0tid1ZnME9hQndlRTdnMG50ZHRTWTZaOTQ1bE9VbFlndWZ6Zjg1aXR4emtPREVIbHpoOA?oc=5",
+      "published_at": "2026-12-07T22:11:09Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": false,
+      "longevity_score": 0.0,
+      "signal_score": 0.137,
+      "domain_score": 0.0,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "weak_aging_without_biological_context",
+      "ai_signals": [
+        "artificial intelligence"
+      ],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "2a1c17b48f6b81d62c19ddb53f5d37376c21b3da",
+      "canonical_key": "url:https://lifespan.io/a-telomere-focused-approach-to-arthritis",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Lifespan.io",
+      "source_type": "news",
+      "title": "A Telomere-Focused Approach to Arthritis",
+      "title_en": "A Telomere-Focused Approach to Arthritis",
+      "url": "https://lifespan.io/a-telomere-focused-approach-to-arthritis",
+      "published_at": "2026-12-07T21:00:25Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "aging_mechanism"
+      ],
+      "primary_topic": "aging_mechanism",
+      "study_subject": "animal",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "animal_study",
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "mouse"
+      ]
+    },
+    {
+      "id": "c4e0297560b64607bcff9ad6e2f49511b5d3b7ea",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-benefits-brain-irisin.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Exercise benefits the brain not only through irisin but also through how it is transported, study finds",
+      "title_en": "Exercise benefits the brain not only through irisin but also through how it is transported, study finds",
+      "url": "https://medicalxpress.com/news/2026-12-benefits-brain-irisin.html",
+      "published_at": "2026-12-07T21:00:04Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.46,
+      "domain_score": 0.6,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain"
+      ]
+    },
+    {
+      "id": "fbf1c11ca4faf5907db85912f05a306b165b3770",
+      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/self-amplifying-neurodegeneration-a-triangular-relationship-between-pathologies",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Fight Aging!",
+      "source_type": "news",
+      "title": "Self-Amplifying Neurodegeneration, a Triangular Relationship Between Pathologies",
+      "title_en": "Self-Amplifying Neurodegeneration, a Triangular Relationship Between Pathologies",
+      "url": "https://www.fightaging.org/archives/2026/12/self-amplifying-neurodegeneration-a-triangular-relationship-between-pathologies",
+      "published_at": "2026-12-07T19:22:24Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.51,
+      "domain_score": 0.7,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "alzheimer",
+        "neurodegeneration"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "disease",
+        "immune"
+      ]
+    },
+    {
+      "id": "ba0b559595e4b6fe89c682a6520fb328d66f7b2a",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-cancer-linked-mutation-lengthen-short.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Cancer-linked mutation can lengthen short telomeres and rescue blood stem cells",
+      "title_en": "Cancer-linked mutation can lengthen short telomeres and rescue blood stem cells",
+      "url": "https://medicalxpress.com/news/2026-12-cancer-linked-mutation-lengthen-short.html",
+      "published_at": "2026-12-07T19:20:12Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "cell_or_organoid",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "cell_or_organoid_study",
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cell",
+        "medicine"
+      ]
+    },
+    {
+      "id": "9d181d3f71f067581871c930ba9d6666cd9c2ae9",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDRKX1RDQWdfSktwYy1HMloyZk1PS3o4R3JiaXBUU1J1LVlZckZvVXd6UDJvYmU5RUJvaTZsMjJxMVBLTUJlalB5Z2R0SElFR1YzUDJWajZOUUthX0lZOXAxeDI2TGhpZi1SX1lyT2tIb08tZGo3Tlc5UWE0YVZtdkNYeVpkNkZoU25BNy1tTEJxYWk2VXp4Y2dGY2ppZkhoZGVQMVhMZVItLUE?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "AI Model Flags Alzheimer’s Risk From Routine Blood Tests and Medical Records - Clinical Lab Products",
+      "title_zh": "人工智能模型通过常规血液检查和病历标记阿尔茨海默病风险 - 临床实验室产品",
+      "title_en": "AI Model Flags Alzheimer’s Risk From Routine Blood Tests and Medical Records - Clinical Lab Products",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDRKX1RDQWdfSktwYy1HMloyZk1PS3o4R3JiaXBUU1J1LVlZckZvVXd6UDJvYmU5RUJvaTZsMjJxMVBLTUJlalB5Z2R0SElFR1YzUDJWajZOUUthX0lZOXAxeDI2TGhpZi1SX1lyT2tIb08tZGo3Tlc5UWE0YVZtdkNYeVpkNkZoU25BNy1tTEJxYWk2VXp4Y2dGY2ppZkhoZGVQMVhMZVItLUE?oc=5",
+      "published_at": "2026-12-07T18:30:05Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.595,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "human",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai",
+        "ai model"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "clinical",
+        "medical"
+      ]
+    },
+    {
+      "id": "9aa1c31306bac6b35fa879c9e7a57ff8c09a2646",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-older-adults-poorly-dementia.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Older adults who move less and sleep poorly show nearly twice the dementia risk",
+      "title_en": "Older adults who move less and sleep poorly show nearly twice the dementia risk",
+      "url": "https://medicalxpress.com/news/2026-12-older-adults-poorly-dementia.html",
+      "published_at": "2026-12-07T17:20:02Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.46,
+      "domain_score": 0.6,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "dementia"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cellular",
+        "cognitive"
+      ]
+    },
+    {
+      "id": "4fed1a311c67371ecaa552b289d31c1dab6f1c61",
+      "canonical_key": "url:https://www.news-medical.net/news/20261207/New-AI-method-designs-custom-DNA-switches-for-specific-cells.aspx",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "News-Medical Aging",
+      "source_type": "news",
+      "title": "New AI method designs custom DNA switches for specific cells",
+      "title_en": "New AI method designs custom DNA switches for specific cells",
+      "url": "https://www.news-medical.net/news/20261207/New-AI-method-designs-custom-DNA-switches-for-specific-cells.aspx",
+      "published_at": "2026-12-07T16:52:19Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.168,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_longevity_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cell"
+      ]
+    },
+    {
+      "id": "44ed57efcd01c7d868601e97d561c8fb063023df",
+      "canonical_key": "url:https://www.news-medical.net/news/20261207/Lab-grown-brain-cells-repair-blood-brain-barrier-and-protect-neurons.aspx",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "News-Medical Alzheimer",
+      "source_type": "news",
+      "title": "Lab-grown brain cells repair blood-brain barrier and protect neurons",
+      "title_en": "Lab-grown brain cells repair blood-brain barrier and protect neurons",
+      "url": "https://www.news-medical.net/news/20261207/Lab-grown-brain-cells-repair-blood-brain-barrier-and-protect-neurons.aspx",
+      "published_at": "2026-12-07T16:48:51Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "human",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain",
+        "human",
+        "tissue"
+      ]
+    },
+    {
+      "id": "fbd1488dcd3b146fb92223c96b26f9f16e38f4b3",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-tool-medicare-advantage-nursing-homes.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "New tool for evaluating Medicare Advantage, nursing homes and home health care",
+      "title_en": "New tool for evaluating Medicare Advantage, nursing homes and home health care",
+      "url": "https://medicalxpress.com/news/2026-12-tool-medicare-advantage-nursing-homes.html",
+      "published_at": "2026-12-07T15:00:04Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "health"
+      ]
+    },
+    {
+      "id": "6c7db6cdbd5adc057a84897945f852054cc1eef2",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMixAFBVV95cUxOdHNRd3BzR2p0bF9FdnVscTBWWTZBMV94b2llX0hRRkFuRjA2WTk1b1lNZXA3RWVEZ3FiTm1hZXFvRTF4RTM2M251dFZ0Y3hFMHlrXzB2MUJLTFctbjEyZDBZWlUyYzJmcEhjV0h1R2trWmhmLWNsX3RhdmZuRjg4NzFmWW5PcHRBdW5rY0U2XzNGZU1DRTRHRVV1MVMzU0hnMGxxRlJWMmxmN3VfbjN2b0hQWXhDczZrT092cjZSaFpLLXMz?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Anti-aging pill moves closer as AI cuts 160 years of lab work to weeks: Harvard geneticist - Anadolu Ajansı",
+      "title_zh": "哈佛遗传学家：人工智能将160年的实验室工作缩短至数周，抗衰老药片研发更近一步 - 阿纳多卢通讯社",
+      "title_en": "Anti-aging pill moves closer as AI cuts 160 years of lab work to weeks: Harvard geneticist - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdHNRd3BzR2p0bF9FdnVscTBWWTZBMV94b2llX0hRRkFuRjA2WTk1b1lNZXA3RWVEZ3FiTm1hZXFvRTF4RTM2M251dFZ0Y3hFMHlrXzB2MUJLTFctbjEyZDBZWlUyYzJmcEhjV0h1R2trWmhmLWNsX3RhdmZuRjg4NzFmWW5PcHRBdW5rY0U2XzNGZU1DRTRHRVV1MVMzU0hnMGxxRlJWMmxmN3VfbjN2b0hQWXhDczZrT092cjZSaFpLLXMz?oc=5",
+      "published_at": "2026-12-07T12:13:11Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.605,
+      "domain_score": 0.7,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging",
+        "anti-aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
     {
       "id": "e98ef3e6ecce05e7f9f0541ba16a42c167840939",
       "canonical_key": "url:https://www.fightaging.org/archives/2026/12/a-review-of-what-is-known-and-unknown-in-the-relationship-between-physical-activity-and-aging",
@@ -17,7 +807,7 @@
       "url": "https://www.fightaging.org/archives/2026/12/a-review-of-what-is-known-and-unknown-in-the-relationship-between-physical-activity-and-aging",
       "published_at": "2026-12-07T11:22:47Z",
       "first_seen_at": "2026-12-07T11:35:16.602825Z",
-      "last_seen_at": "2026-12-07T11:35:16.602825Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
@@ -112,7 +902,7 @@
       "url": "https://www.fightaging.org/archives/2026/12/mechanosensing-by-bone-tissue-acts-to-slow-aging-in-mice",
       "published_at": "2026-12-07T11:11:28Z",
       "first_seen_at": "2026-12-07T11:35:16.602825Z",
-      "last_seen_at": "2026-12-07T11:35:16.602825Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
@@ -163,7 +953,7 @@
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcUstbXlaSHlyeFZmSVZsVG5IeFZTOFJ4RGd6bWxXNTBkRDNiTzQ1LWRPRjF0R3B0bExtOTkxUEptcTZRVnF3UDRoUlNFUE5JZU1SRmVaMXBkQl9wMDdtbFJqd0lyZnlVUVppNmltWHZEWHpGQWxSZEJfcW4zeXhhUGVTUEpKdUxpU0U1ZFo5UWYwM1NHb3JseVFNMk1fSy0zM2MyVG9XS2JodnhoSzFLeFExQTd1OTZXZjBHZkJONGVyajhLSExucEhhQjRob0F6QmdzUDk0dEZZc1RMRDl2blc1ZjY?oc=5",
       "published_at": "2026-12-07T11:01:52Z",
       "first_seen_at": "2026-12-07T11:35:16.602825Z",
-      "last_seen_at": "2026-12-07T11:35:16.602825Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
@@ -198,253 +988,801 @@
       "biomedical_signals": [],
       "biological_context_signals": [
         "healthcare"
-      ]
-    },
-    {
-      "id": "f4fa993d8a0cb3f9e40ce2b87f0af823cd38cb98",
-      "canonical_key": "url:https://www.nature.com/articles/s43587-026-01306-9",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Nature Aging",
-      "source_type": "news",
-      "title": "Generational gains in cognitive capacity and dementia incidence",
-      "title_en": "Generational gains in cognitive capacity and dementia incidence",
-      "url": "https://www.nature.com/articles/s43587-026-01306-9",
-      "published_at": "2026-12-07T00:00:00Z",
-      "first_seen_at": "2026-12-07T11:35:16.602825Z",
-      "last_seen_at": "2026-12-07T11:35:16.602825Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.46,
-      "domain_score": 0.6,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "cognitive"
-      ]
-    },
-    {
-      "id": "ce2d4ef93a1bceac1f81a53d0f483def00d16870",
-      "canonical_key": "url:https://www.nature.com/articles/s43587-026-01267-z",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Nature Aging",
-      "source_type": "news",
-      "title": "Cerebrospinal fluid and plasma proteomics identify molecular signatures of memory resilience trajectory in Alzheimer’s disease",
-      "title_en": "Cerebrospinal fluid and plasma proteomics identify molecular signatures of memory resilience trajectory in Alzheimer’s disease",
-      "url": "https://www.nature.com/articles/s43587-026-01267-z",
-      "published_at": "2026-12-07T00:00:00Z",
-      "first_seen_at": "2026-12-07T11:35:16.602825Z",
-      "last_seen_at": "2026-12-07T11:35:16.602825Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.46,
-      "domain_score": 0.6,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "alzheimer"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [
-        "proteomics"
-      ],
-      "biological_context_signals": [
-        "disease"
-      ]
-    },
-    {
-      "id": "86ee6642aefe819c33cb6ff8791796f9899c32d0",
-      "canonical_key": "url:https://www.news-medical.net/news/20261206/What-you-eat-may-change-the-way-your-brain-communicates.aspx",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "News-Medical Alzheimer",
-      "source_type": "news",
-      "title": "What you eat may change the way your brain communicates",
-      "title_en": "What you eat may change the way your brain communicates",
-      "url": "https://www.news-medical.net/news/20261206/What-you-eat-may-change-the-way-your-brain-communicates.aspx",
-      "published_at": "2026-12-06T23:25:00Z",
-      "first_seen_at": "2026-12-07T01:52:30.391687Z",
-      "last_seen_at": "2026-12-07T11:35:16.602825Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.46,
-      "domain_score": 0.6,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "human",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "alzheimer"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "brain",
-        "disease"
-      ]
-    },
-    {
-      "id": "d7f7eacff900ba8898450c1cd8b1fa21d64344c6",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVJwMHVidVJGM3BJcjUxbVVySkg3WmNxVzZaT04yQ2hJUXpEWVlIT3hhQVQyUVpEcjZaci01UXVfMThzNV8wcjZrWFF3ZnJsdkd1Wjh5di12R3ZwdTg0YlZtdnMyVnhsWkdvR0c3S3U1SWxkRDc3a2pkTTNoZU5Db0djVldVVTdzM1F0TFZjR1QwLTFmUm9GeTNqV28xdHhMV29GYjVNT0w?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · Brain Age",
-      "source_type": "news",
-      "title": "A kinder voice: the Cyprus team using AI to support those with dementia - Cyprus Mail",
-      "title_zh": "更友善的声音：塞浦路斯团队利用人工智能为失智症患者提供支持 - 《塞浦路斯邮报》",
-      "title_en": "A kinder voice: the Cyprus team using AI to support those with dementia - Cyprus Mail",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVJwMHVidVJGM3BJcjUxbVVySkg3WmNxVzZaT04yQ2hJUXpEWVlIT3hhQVQyUVpEcjZaci01UXVfMThzNV8wcjZrWFF3ZnJsdkd1Wjh5di12R3ZwdTg0YlZtdnMyVnhsWkdvR0c3S3U1SWxkRDc3a2pkTTNoZU5Db0djVldVVTdzM1F0TFZjR1QwLTFmUm9GeTNqV28xdHhMV29GYjVNT0w?oc=5",
-      "published_at": "2026-12-06T15:01:21Z",
-      "first_seen_at": "2026-12-06T19:16:57.017413Z",
-      "last_seen_at": "2026-12-07T01:52:30.391687Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "b6a2f83a3dae24436f25e66a8bb3dd1aa965b5f3",
-      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/fight-aging-newsletter-december-7th-2026",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Fight Aging!",
-      "source_type": "news",
-      "title": "Fight Aging! Newsletter, December 7th 2026",
-      "title_en": "Fight Aging! Newsletter, December 7th 2026",
-      "url": "https://www.fightaging.org/archives/2026/12/fight-aging-newsletter-december-7th-2026",
-      "published_at": "2026-12-06T13:51:20Z",
-      "first_seen_at": "2026-12-06T19:16:57.017413Z",
-      "last_seen_at": "2026-12-07T11:35:16.602825Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.8,
-      "signal_score": 0.56,
-      "domain_score": 0.8,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "clinical_trial"
-      ],
-      "primary_topic": "clinical_trial",
-      "study_subject": "animal",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "animal_study",
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "age-related",
-        "aging",
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [
-        "clinical trial"
-      ],
-      "biological_context_signals": [
-        "clinical",
-        "disease",
-        "medicine",
-        "mice"
       ]
     }
   ],
   "items_all_raw": [
     {
+      "id": "42ee59f604f59a2fb87fe57089b602eb99378a90",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-air-affect-brain-health.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Can the air we breathe affect our brain health?",
+      "title_en": "Can the air we breathe affect our brain health?",
+      "url": "https://medicalxpress.com/news/2026-12-air-affect-brain-health.html",
+      "published_at": "2026-12-08T01:00:04Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain",
+        "health"
+      ]
+    },
+    {
+      "id": "683ac15ba5603d99a34b7bd89ea230de8e6ff535",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-toxic-metabolic-byproduct-mimics-aging.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "How a toxic metabolic byproduct mimics aging to undermine the kidney's filtration system",
+      "title_en": "How a toxic metabolic byproduct mimics aging to undermine the kidney's filtration system",
+      "url": "https://medicalxpress.com/news/2026-12-toxic-metabolic-byproduct-mimics-aging.html",
+      "published_at": "2026-12-08T00:00:01Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.46,
+      "domain_score": 0.6,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "disease"
+      ]
+    },
+    {
+      "id": "49ea6fb85e61cbcc934f6d5c1379dfe58e4ac5fe",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-women-hardest-million-people-worldwide.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Women hardest hit as 635 million people worldwide live with low back pain, the world's leading cause of disability",
+      "title_en": "Women hardest hit as 635 million people worldwide live with low back pain, the world's leading cause of disability",
+      "url": "https://medicalxpress.com/news/2026-12-women-hardest-million-people-worldwide.html",
+      "published_at": "2026-12-07T23:30:04Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "health"
+      ]
+    },
+    {
+      "id": "5ada506a83855c3d72edd26ef90b0d198d183072",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-immune-cells-possibilities-alzheimer-diseases.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Engineered immune cells open new possibilities for treating Alzheimer's and other diseases",
+      "title_en": "Engineered immune cells open new possibilities for treating Alzheimer's and other diseases",
+      "url": "https://medicalxpress.com/news/2026-12-immune-cells-possibilities-alzheimer-diseases.html",
+      "published_at": "2026-12-07T22:50:04Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.46,
+      "domain_score": 0.6,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain",
+        "disease",
+        "immune"
+      ]
+    },
+    {
+      "id": "7e4d542ba92af11463d5abeb59adfa68bebedf6a",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-reveal-higher-neurodegeneration-behavior-disorder.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Studies reveal nearly 10-fold higher neurodegeneration risk in sleep behavior disorder",
+      "title_en": "Studies reveal nearly 10-fold higher neurodegeneration risk in sleep behavior disorder",
+      "url": "https://medicalxpress.com/news/2026-12-reveal-higher-neurodegeneration-behavior-disorder.html",
+      "published_at": "2026-12-07T22:40:04Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.51,
+      "domain_score": 0.7,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "human",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "dementia",
+        "neurodegeneration"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "disease",
+        "medicine",
+        "patients"
+      ]
+    },
+    {
+      "id": "963ea6167f380cb436c08ffb4e523028d3c4219c",
+      "canonical_key": "url:https://www.news-medical.net/news/20261207/Eggs-were-once-considered-a-heart-health-risk-What-changed.aspx",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "News-Medical Alzheimer",
+      "source_type": "news",
+      "title": "Eggs were once considered a heart health risk. What changed?",
+      "title_en": "Eggs were once considered a heart health risk. What changed?",
+      "url": "https://www.news-medical.net/news/20261207/Eggs-were-once-considered-a-heart-health-risk-What-changed.aspx",
+      "published_at": "2026-12-07T22:22:00Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cognitive",
+        "health"
+      ]
+    },
+    {
+      "id": "6759c0293f473936cdc561e9bf62c25e22e575d7",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMijwFBVV95cUxQRDN3YXNMeGNjRHExWjlKMmxkWWEydjIxWGVYRzNELWd4S3VfR0N1S3ZXSEV2ZkE0UGpVTHBsUHpfOXJhUjNYZ1EzR0ljRS12b1BJZHdJLVJZaU41Y0tid1ZnME9hQndlRTdnMG50ZHRTWTZaOTQ1bE9VbFlndWZ6Zjg1aXR4emtPREVIbHpoOA?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Artificial Intelligence for Aging and Cancer Research - Temple Now",
+      "title_en": "Artificial Intelligence for Aging and Cancer Research - Temple Now",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRDN3YXNMeGNjRHExWjlKMmxkWWEydjIxWGVYRzNELWd4S3VfR0N1S3ZXSEV2ZkE0UGpVTHBsUHpfOXJhUjNYZ1EzR0ljRS12b1BJZHdJLVJZaU41Y0tid1ZnME9hQndlRTdnMG50ZHRTWTZaOTQ1bE9VbFlndWZ6Zjg1aXR4emtPREVIbHpoOA?oc=5",
+      "published_at": "2026-12-07T22:11:09Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": false,
+      "longevity_score": 0.0,
+      "signal_score": 0.137,
+      "domain_score": 0.0,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "weak_aging_without_biological_context",
+      "ai_signals": [
+        "artificial intelligence"
+      ],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "2a1c17b48f6b81d62c19ddb53f5d37376c21b3da",
+      "canonical_key": "url:https://lifespan.io/a-telomere-focused-approach-to-arthritis",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Lifespan.io",
+      "source_type": "news",
+      "title": "A Telomere-Focused Approach to Arthritis",
+      "title_en": "A Telomere-Focused Approach to Arthritis",
+      "url": "https://lifespan.io/a-telomere-focused-approach-to-arthritis",
+      "published_at": "2026-12-07T21:00:25Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "aging_mechanism"
+      ],
+      "primary_topic": "aging_mechanism",
+      "study_subject": "animal",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "animal_study",
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "mouse"
+      ]
+    },
+    {
+      "id": "c4e0297560b64607bcff9ad6e2f49511b5d3b7ea",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-benefits-brain-irisin.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Exercise benefits the brain not only through irisin but also through how it is transported, study finds",
+      "title_en": "Exercise benefits the brain not only through irisin but also through how it is transported, study finds",
+      "url": "https://medicalxpress.com/news/2026-12-benefits-brain-irisin.html",
+      "published_at": "2026-12-07T21:00:04Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.46,
+      "domain_score": 0.6,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain"
+      ]
+    },
+    {
+      "id": "fbf1c11ca4faf5907db85912f05a306b165b3770",
+      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/self-amplifying-neurodegeneration-a-triangular-relationship-between-pathologies",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Fight Aging!",
+      "source_type": "news",
+      "title": "Self-Amplifying Neurodegeneration, a Triangular Relationship Between Pathologies",
+      "title_en": "Self-Amplifying Neurodegeneration, a Triangular Relationship Between Pathologies",
+      "url": "https://www.fightaging.org/archives/2026/12/self-amplifying-neurodegeneration-a-triangular-relationship-between-pathologies",
+      "published_at": "2026-12-07T19:22:24Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.51,
+      "domain_score": 0.7,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "alzheimer",
+        "neurodegeneration"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "disease",
+        "immune"
+      ]
+    },
+    {
+      "id": "ba0b559595e4b6fe89c682a6520fb328d66f7b2a",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-cancer-linked-mutation-lengthen-short.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Cancer-linked mutation can lengthen short telomeres and rescue blood stem cells",
+      "title_en": "Cancer-linked mutation can lengthen short telomeres and rescue blood stem cells",
+      "url": "https://medicalxpress.com/news/2026-12-cancer-linked-mutation-lengthen-short.html",
+      "published_at": "2026-12-07T19:20:12Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "cell_or_organoid",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "cell_or_organoid_study",
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cell",
+        "medicine"
+      ]
+    },
+    {
+      "id": "9d181d3f71f067581871c930ba9d6666cd9c2ae9",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDRKX1RDQWdfSktwYy1HMloyZk1PS3o4R3JiaXBUU1J1LVlZckZvVXd6UDJvYmU5RUJvaTZsMjJxMVBLTUJlalB5Z2R0SElFR1YzUDJWajZOUUthX0lZOXAxeDI2TGhpZi1SX1lyT2tIb08tZGo3Tlc5UWE0YVZtdkNYeVpkNkZoU25BNy1tTEJxYWk2VXp4Y2dGY2ppZkhoZGVQMVhMZVItLUE?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "AI Model Flags Alzheimer’s Risk From Routine Blood Tests and Medical Records - Clinical Lab Products",
+      "title_zh": "人工智能模型通过常规血液检查和病历标记阿尔茨海默病风险 - 临床实验室产品",
+      "title_en": "AI Model Flags Alzheimer’s Risk From Routine Blood Tests and Medical Records - Clinical Lab Products",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDRKX1RDQWdfSktwYy1HMloyZk1PS3o4R3JiaXBUU1J1LVlZckZvVXd6UDJvYmU5RUJvaTZsMjJxMVBLTUJlalB5Z2R0SElFR1YzUDJWajZOUUthX0lZOXAxeDI2TGhpZi1SX1lyT2tIb08tZGo3Tlc5UWE0YVZtdkNYeVpkNkZoU25BNy1tTEJxYWk2VXp4Y2dGY2ppZkhoZGVQMVhMZVItLUE?oc=5",
+      "published_at": "2026-12-07T18:30:05Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.595,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "human",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai",
+        "ai model"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "clinical",
+        "medical"
+      ]
+    },
+    {
+      "id": "9aa1c31306bac6b35fa879c9e7a57ff8c09a2646",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-older-adults-poorly-dementia.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Older adults who move less and sleep poorly show nearly twice the dementia risk",
+      "title_en": "Older adults who move less and sleep poorly show nearly twice the dementia risk",
+      "url": "https://medicalxpress.com/news/2026-12-older-adults-poorly-dementia.html",
+      "published_at": "2026-12-07T17:20:02Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.46,
+      "domain_score": 0.6,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "dementia"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cellular",
+        "cognitive"
+      ]
+    },
+    {
+      "id": "4fed1a311c67371ecaa552b289d31c1dab6f1c61",
+      "canonical_key": "url:https://www.news-medical.net/news/20261207/New-AI-method-designs-custom-DNA-switches-for-specific-cells.aspx",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "News-Medical Aging",
+      "source_type": "news",
+      "title": "New AI method designs custom DNA switches for specific cells",
+      "title_en": "New AI method designs custom DNA switches for specific cells",
+      "url": "https://www.news-medical.net/news/20261207/New-AI-method-designs-custom-DNA-switches-for-specific-cells.aspx",
+      "published_at": "2026-12-07T16:52:19Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.168,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_longevity_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cell"
+      ]
+    },
+    {
+      "id": "44ed57efcd01c7d868601e97d561c8fb063023df",
+      "canonical_key": "url:https://www.news-medical.net/news/20261207/Lab-grown-brain-cells-repair-blood-brain-barrier-and-protect-neurons.aspx",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "News-Medical Alzheimer",
+      "source_type": "news",
+      "title": "Lab-grown brain cells repair blood-brain barrier and protect neurons",
+      "title_en": "Lab-grown brain cells repair blood-brain barrier and protect neurons",
+      "url": "https://www.news-medical.net/news/20261207/Lab-grown-brain-cells-repair-blood-brain-barrier-and-protect-neurons.aspx",
+      "published_at": "2026-12-07T16:48:51Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "human",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain",
+        "human",
+        "tissue"
+      ]
+    },
+    {
+      "id": "fbd1488dcd3b146fb92223c96b26f9f16e38f4b3",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-tool-medicare-advantage-nursing-homes.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "New tool for evaluating Medicare Advantage, nursing homes and home health care",
+      "title_en": "New tool for evaluating Medicare Advantage, nursing homes and home health care",
+      "url": "https://medicalxpress.com/news/2026-12-tool-medicare-advantage-nursing-homes.html",
+      "published_at": "2026-12-07T15:00:04Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "health"
+      ]
+    },
+    {
+      "id": "6c7db6cdbd5adc057a84897945f852054cc1eef2",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMixAFBVV95cUxOdHNRd3BzR2p0bF9FdnVscTBWWTZBMV94b2llX0hRRkFuRjA2WTk1b1lNZXA3RWVEZ3FiTm1hZXFvRTF4RTM2M251dFZ0Y3hFMHlrXzB2MUJLTFctbjEyZDBZWlUyYzJmcEhjV0h1R2trWmhmLWNsX3RhdmZuRjg4NzFmWW5PcHRBdW5rY0U2XzNGZU1DRTRHRVV1MVMzU0hnMGxxRlJWMmxmN3VfbjN2b0hQWXhDczZrT092cjZSaFpLLXMz?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Anti-aging pill moves closer as AI cuts 160 years of lab work to weeks: Harvard geneticist - Anadolu Ajansı",
+      "title_zh": "哈佛遗传学家：人工智能将160年的实验室工作缩短至数周，抗衰老药片研发更近一步 - 阿纳多卢通讯社",
+      "title_en": "Anti-aging pill moves closer as AI cuts 160 years of lab work to weeks: Harvard geneticist - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdHNRd3BzR2p0bF9FdnVscTBWWTZBMV94b2llX0hRRkFuRjA2WTk1b1lNZXA3RWVEZ3FiTm1hZXFvRTF4RTM2M251dFZ0Y3hFMHlrXzB2MUJLTFctbjEyZDBZWlUyYzJmcEhjV0h1R2trWmhmLWNsX3RhdmZuRjg4NzFmWW5PcHRBdW5rY0U2XzNGZU1DRTRHRVV1MVMzU0hnMGxxRlJWMmxmN3VfbjN2b0hQWXhDczZrT092cjZSaFpLLXMz?oc=5",
+      "published_at": "2026-12-07T12:13:11Z",
+      "first_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.605,
+      "domain_score": 0.7,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging",
+        "anti-aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
       "id": "e98ef3e6ecce05e7f9f0541ba16a42c167840939",
       "canonical_key": "url:https://www.fightaging.org/archives/2026/12/a-review-of-what-is-known-and-unknown-in-the-relationship-between-physical-activity-and-aging",
       "site_id": "official_rss",
@@ -456,7 +1794,7 @@
       "url": "https://www.fightaging.org/archives/2026/12/a-review-of-what-is-known-and-unknown-in-the-relationship-between-physical-activity-and-aging",
       "published_at": "2026-12-07T11:22:47Z",
       "first_seen_at": "2026-12-07T11:35:16.602825Z",
-      "last_seen_at": "2026-12-07T11:35:16.602825Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
@@ -551,7 +1889,7 @@
       "url": "https://www.fightaging.org/archives/2026/12/mechanosensing-by-bone-tissue-acts-to-slow-aging-in-mice",
       "published_at": "2026-12-07T11:11:28Z",
       "first_seen_at": "2026-12-07T11:35:16.602825Z",
-      "last_seen_at": "2026-12-07T11:35:16.602825Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
@@ -602,7 +1940,7 @@
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcUstbXlaSHlyeFZmSVZsVG5IeFZTOFJ4RGd6bWxXNTBkRDNiTzQ1LWRPRjF0R3B0bExtOTkxUEptcTZRVnF3UDRoUlNFUE5JZU1SRmVaMXBkQl9wMDdtbFJqd0lyZnlVUVppNmltWHZEWHpGQWxSZEJfcW4zeXhhUGVTUEpKdUxpU0U1ZFo5UWYwM1NHb3JseVFNMk1fSy0zM2MyVG9XS2JodnhoSzFLeFExQTd1OTZXZjBHZkJONGVyajhLSExucEhhQjRob0F6QmdzUDk0dEZZc1RMRDl2blc1ZjY?oc=5",
       "published_at": "2026-12-07T11:01:52Z",
       "first_seen_at": "2026-12-07T11:35:16.602825Z",
-      "last_seen_at": "2026-12-07T11:35:16.602825Z",
+      "last_seen_at": "2026-12-08T02:01:32.507670Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
@@ -637,248 +1975,6 @@
       "biomedical_signals": [],
       "biological_context_signals": [
         "healthcare"
-      ]
-    },
-    {
-      "id": "f4fa993d8a0cb3f9e40ce2b87f0af823cd38cb98",
-      "canonical_key": "url:https://www.nature.com/articles/s43587-026-01306-9",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Nature Aging",
-      "source_type": "news",
-      "title": "Generational gains in cognitive capacity and dementia incidence",
-      "title_en": "Generational gains in cognitive capacity and dementia incidence",
-      "url": "https://www.nature.com/articles/s43587-026-01306-9",
-      "published_at": "2026-12-07T00:00:00Z",
-      "first_seen_at": "2026-12-07T11:35:16.602825Z",
-      "last_seen_at": "2026-12-07T11:35:16.602825Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.46,
-      "domain_score": 0.6,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "cognitive"
-      ]
-    },
-    {
-      "id": "ce2d4ef93a1bceac1f81a53d0f483def00d16870",
-      "canonical_key": "url:https://www.nature.com/articles/s43587-026-01267-z",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Nature Aging",
-      "source_type": "news",
-      "title": "Cerebrospinal fluid and plasma proteomics identify molecular signatures of memory resilience trajectory in Alzheimer’s disease",
-      "title_en": "Cerebrospinal fluid and plasma proteomics identify molecular signatures of memory resilience trajectory in Alzheimer’s disease",
-      "url": "https://www.nature.com/articles/s43587-026-01267-z",
-      "published_at": "2026-12-07T00:00:00Z",
-      "first_seen_at": "2026-12-07T11:35:16.602825Z",
-      "last_seen_at": "2026-12-07T11:35:16.602825Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.46,
-      "domain_score": 0.6,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "alzheimer"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [
-        "proteomics"
-      ],
-      "biological_context_signals": [
-        "disease"
-      ]
-    },
-    {
-      "id": "86ee6642aefe819c33cb6ff8791796f9899c32d0",
-      "canonical_key": "url:https://www.news-medical.net/news/20261206/What-you-eat-may-change-the-way-your-brain-communicates.aspx",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "News-Medical Alzheimer",
-      "source_type": "news",
-      "title": "What you eat may change the way your brain communicates",
-      "title_en": "What you eat may change the way your brain communicates",
-      "url": "https://www.news-medical.net/news/20261206/What-you-eat-may-change-the-way-your-brain-communicates.aspx",
-      "published_at": "2026-12-06T23:25:00Z",
-      "first_seen_at": "2026-12-07T01:52:30.391687Z",
-      "last_seen_at": "2026-12-07T11:35:16.602825Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.46,
-      "domain_score": 0.6,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "human",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "alzheimer"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "brain",
-        "disease"
-      ]
-    },
-    {
-      "id": "d7f7eacff900ba8898450c1cd8b1fa21d64344c6",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVJwMHVidVJGM3BJcjUxbVVySkg3WmNxVzZaT04yQ2hJUXpEWVlIT3hhQVQyUVpEcjZaci01UXVfMThzNV8wcjZrWFF3ZnJsdkd1Wjh5di12R3ZwdTg0YlZtdnMyVnhsWkdvR0c3S3U1SWxkRDc3a2pkTTNoZU5Db0djVldVVTdzM1F0TFZjR1QwLTFmUm9GeTNqV28xdHhMV29GYjVNT0w?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · Brain Age",
-      "source_type": "news",
-      "title": "A kinder voice: the Cyprus team using AI to support those with dementia - Cyprus Mail",
-      "title_zh": "更友善的声音：塞浦路斯团队利用人工智能为失智症患者提供支持 - 《塞浦路斯邮报》",
-      "title_en": "A kinder voice: the Cyprus team using AI to support those with dementia - Cyprus Mail",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVJwMHVidVJGM3BJcjUxbVVySkg3WmNxVzZaT04yQ2hJUXpEWVlIT3hhQVQyUVpEcjZaci01UXVfMThzNV8wcjZrWFF3ZnJsdkd1Wjh5di12R3ZwdTg0YlZtdnMyVnhsWkdvR0c3S3U1SWxkRDc3a2pkTTNoZU5Db0djVldVVTdzM1F0TFZjR1QwLTFmUm9GeTNqV28xdHhMV29GYjVNT0w?oc=5",
-      "published_at": "2026-12-06T15:01:21Z",
-      "first_seen_at": "2026-12-06T19:16:57.017413Z",
-      "last_seen_at": "2026-12-07T01:52:30.391687Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "b6a2f83a3dae24436f25e66a8bb3dd1aa965b5f3",
-      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/fight-aging-newsletter-december-7th-2026",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Fight Aging!",
-      "source_type": "news",
-      "title": "Fight Aging! Newsletter, December 7th 2026",
-      "title_en": "Fight Aging! Newsletter, December 7th 2026",
-      "url": "https://www.fightaging.org/archives/2026/12/fight-aging-newsletter-december-7th-2026",
-      "published_at": "2026-12-06T13:51:20Z",
-      "first_seen_at": "2026-12-06T19:16:57.017413Z",
-      "last_seen_at": "2026-12-07T11:35:16.602825Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.8,
-      "signal_score": 0.56,
-      "domain_score": 0.8,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "clinical_trial"
-      ],
-      "primary_topic": "clinical_trial",
-      "study_subject": "animal",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "animal_study",
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "age-related",
-        "aging",
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [
-        "clinical trial"
-      ],
-      "biological_context_signals": [
-        "clinical",
-        "disease",
-        "medicine",
-        "mice"
       ]
     }
   ]
