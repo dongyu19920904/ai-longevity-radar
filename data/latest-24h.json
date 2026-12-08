@@ -1,36 +1,42 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-08T02:01:32.507670Z",
+  "generated_at": "2026-12-08T13:14:48.314349Z",
   "window_hours": 24,
-  "total_items": 3,
-  "total_items_raw": 21,
-  "total_items_all_mode": 21,
-  "archive_total": 2312,
-  "site_count": 1,
-  "source_count": 1,
+  "total_items": 4,
+  "total_items_raw": 44,
+  "total_items_all_mode": 44,
+  "archive_total": 2198,
+  "site_count": 2,
+  "source_count": 2,
   "site_stats": [
     {
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "count": 3,
-      "raw_count": 21
+      "raw_count": 36
+    },
+    {
+      "site_id": "github_projects",
+      "site_name": "GitHub 研究项目",
+      "count": 1,
+      "raw_count": 1
     }
   ],
   "items": [
     {
-      "id": "6c7db6cdbd5adc057a84897945f852054cc1eef2",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMixAFBVV95cUxOdHNRd3BzR2p0bF9FdnVscTBWWTZBMV94b2llX0hRRkFuRjA2WTk1b1lNZXA3RWVEZ3FiTm1hZXFvRTF4RTM2M251dFZ0Y3hFMHlrXzB2MUJLTFctbjEyZDBZWlUyYzJmcEhjV0h1R2trWmhmLWNsX3RhdmZuRjg4NzFmWW5PcHRBdW5rY0U2XzNGZU1DRTRHRVV1MVMzU0hnMGxxRlJWMmxmN3VfbjN2b0hQWXhDczZrT092cjZSaFpLLXMz?oc=5",
+      "id": "43130e2b7794355d13f4d61cf67601e19d51e7e9",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMixAFBVV95cUxOcEZnX0hHcWRPanNfM1ExYzZtTDZMcU9rcXp3NHRqRzVabUctdjFmTzlPOWRpdlk5ZDBlWW9BbEkxa2F1REZNMHNUS2R3bFdEM2x0LUZBS1N3Y3h3aXZ5QkFaT00tZ19RVzBma0lHb1JKWXA3dzNMUnBuT0VSeVliRVdVUGtHVzBBUmtuZ2dBNzJuZFJmeGVoSXZlemliekluRWp4SzJTSEJvZGJ5WGdvdS04V3FQckxnMnA1R3RobHJ0R05v?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "source": "Google News · AI Longevity",
       "source_type": "news",
-      "title": "Anti-aging pill moves closer as AI cuts 160 years of lab work to weeks: Harvard geneticist - Anadolu Ajansı",
-      "title_zh": "哈佛遗传学家：人工智能将160年的实验室工作缩短至数周，抗衰老药片研发更近一步 - 阿纳多卢通讯社",
-      "title_en": "Anti-aging pill moves closer as AI cuts 160 years of lab work to weeks: Harvard geneticist - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdHNRd3BzR2p0bF9FdnVscTBWWTZBMV94b2llX0hRRkFuRjA2WTk1b1lNZXA3RWVEZ3FiTm1hZXFvRTF4RTM2M251dFZ0Y3hFMHlrXzB2MUJLTFctbjEyZDBZWlUyYzJmcEhjV0h1R2trWmhmLWNsX3RhdmZuRjg4NzFmWW5PcHRBdW5rY0U2XzNGZU1DRTRHRVV1MVMzU0hnMGxxRlJWMmxmN3VfbjN2b0hQWXhDczZrT092cjZSaFpLLXMz?oc=5",
-      "published_at": "2026-12-07T12:13:11Z",
-      "first_seen_at": "2026-12-08T02:01:32.507670Z",
-      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive - the-decoder.com",
+      "title_zh": "人工智能正在将抗衰老药丸的研发转变为一场更快、更廉价的竞赛，尽管证据仍然难以捉摸 - the-decoder.com",
+      "title_en": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive - the-decoder.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcEZnX0hHcWRPanNfM1ExYzZtTDZMcU9rcXp3NHRqRzVabUctdjFmTzlPOWRpdlk5ZDBlWW9BbEkxa2F1REZNMHNUS2R3bFdEM2x0LUZBS1N3Y3h3aXZ5QkFaT00tZ19RVzBma0lHb1JKWXA3dzNMUnBuT0VSeVliRVdVUGtHVzBBUmtuZ2dBNzJuZFJmeGVoSXZlemliekluRWp4SzJTSEJvZGJ5WGdvdS04V3FQckxnMnA1R3RobHJ0R05v?oc=5",
+      "published_at": "2026-12-08T12:59:58Z",
+      "first_seen_at": "2026-12-08T13:14:48.314349Z",
+      "last_seen_at": "2026-12-08T13:14:48.314349Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -78,7 +84,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDRKX1RDQWdfSktwYy1HMloyZk1PS3o4R3JiaXBUU1J1LVlZckZvVXd6UDJvYmU5RUJvaTZsMjJxMVBLTUJlalB5Z2R0SElFR1YzUDJWajZOUUthX0lZOXAxeDI2TGhpZi1SX1lyT2tIb08tZGo3Tlc5UWE0YVZtdkNYeVpkNkZoU25BNy1tTEJxYWk2VXp4Y2dGY2ppZkhoZGVQMVhMZVItLUE?oc=5",
       "published_at": "2026-12-07T18:30:05Z",
       "first_seen_at": "2026-12-08T02:01:32.507670Z",
-      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T13:14:48.314349Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
@@ -117,32 +123,32 @@
       ]
     },
     {
-      "id": "f03144af2d934c2570af3d82967ccbaa53957fea",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcUstbXlaSHlyeFZmSVZsVG5IeFZTOFJ4RGd6bWxXNTBkRDNiTzQ1LWRPRjF0R3B0bExtOTkxUEptcTZRVnF3UDRoUlNFUE5JZU1SRmVaMXBkQl9wMDdtbFJqd0lyZnlVUVppNmltWHZEWHpGQWxSZEJfcW4zeXhhUGVTUEpKdUxpU0U1ZFo5UWYwM1NHb3JseVFNMk1fSy0zM2MyVG9XS2JodnhoSzFLeFExQTd1OTZXZjBHZkJONGVyajhLSExucEhhQjRob0F6QmdzUDk0dEZZc1RMRDl2blc1ZjY?oc=5",
+      "id": "701f908158b46b2c0e40359fb1c69caabffec641",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nMGlFczhReUp3MUxzNEJrMF9qYXNpX2EwSVktMGczaVptdUFmOERISHVWS1ZVWmZMRFdyRXFnV01KMVlRczRQY1hwTTNZeHBfcVk3a08zT1g0VmNjQ1dqQkx0SQ?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "source": "Google News · AI Longevity",
       "source_type": "news",
-      "title": "AI and digital twins could unlock a new era of personalised healthcare, Dubai longevity expert says - Arabian Business",
-      "title_zh": "迪拜长寿专家表示，人工智能和数字孪生有望开启个性化医疗保健的新时代 - Arabian Business",
-      "title_en": "AI and digital twins could unlock a new era of personalised healthcare, Dubai longevity expert says - Arabian Business",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcUstbXlaSHlyeFZmSVZsVG5IeFZTOFJ4RGd6bWxXNTBkRDNiTzQ1LWRPRjF0R3B0bExtOTkxUEptcTZRVnF3UDRoUlNFUE5JZU1SRmVaMXBkQl9wMDdtbFJqd0lyZnlVUVppNmltWHZEWHpGQWxSZEJfcW4zeXhhUGVTUEpKdUxpU0U1ZFo5UWYwM1NHb3JseVFNMk1fSy0zM2MyVG9XS2JodnhoSzFLeFExQTd1OTZXZjBHZkJONGVyajhLSExucEhhQjRob0F6QmdzUDk0dEZZc1RMRDl2blc1ZjY?oc=5",
-      "published_at": "2026-12-07T11:01:52Z",
-      "first_seen_at": "2026-12-07T11:35:16.602825Z",
-      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "title": "Thailand’s Former Deputy PM ‘Surakiart Sathirathai’ Sees AI, Longevity and Green Investment Driving Growth - kaohoon international",
+      "title_zh": "泰国前副总理素拉杰·沙田泰认为人工智能、长寿和绿色投资将推动经济增长 - kaohoon international",
+      "title_en": "Thailand’s Former Deputy PM ‘Surakiart Sathirathai’ Sees AI, Longevity and Green Investment Driving Growth - kaohoon international",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nMGlFczhReUp3MUxzNEJrMF9qYXNpX2EwSVktMGczaVptdUFmOERISHVWS1ZVWmZMRFdyRXFnV01KMVlRczRQY1hwTTNZeHBfcVk3a08zT1g0VmNjQ1dqQkx0SQ?oc=5",
+      "published_at": "2026-12-08T09:21:05Z",
+      "first_seen_at": "2026-12-08T13:14:48.314349Z",
+      "last_seen_at": "2026-12-08T13:14:48.314349Z",
       "ai_is_related": true,
-      "ai_score": 0.7,
+      "ai_score": 0.59,
       "longevity_is_related": true,
       "longevity_score": 0.6,
-      "signal_score": 0.595,
+      "signal_score": 0.562,
       "domain_score": 0.6,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
       "topics": [
-        "ai_longevity"
+        "industry"
       ],
-      "primary_topic": "ai_longevity",
+      "primary_topic": "industry",
       "study_subject": "unknown",
       "publication_stage": "secondary_report",
       "evidence_type": "news",
@@ -152,8 +158,7 @@
       ],
       "relevance_reason": "matched_ai_and_longevity_signals",
       "ai_signals": [
-        "ai",
-        "digital twin"
+        "ai"
       ],
       "longevity_signals": [
         "longevity"
@@ -162,26 +167,77 @@
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "912ea97e29cbe1dd4a852a88a6e1284575fbb9b1",
+      "canonical_key": "repo:majidiitk-git/alzheimers-transcriptomic-ml-gse84422",
+      "site_id": "github_projects",
+      "site_name": "GitHub 研究项目",
+      "source": "majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422",
+      "source_type": "project",
+      "title": "majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422: Integrated Transcriptomics and Machine-Learning Approach Identifies Biomarker Genes and Drug Repurposing Candidates in Alzheimer’s Disease",
+      "title_zh": "majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422：综合转录组学和机器学习方法识别阿尔茨海默病中的生物标志物基因和药物再利用候选物",
+      "title_en": "majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422: Integrated Transcriptomics and Machine-Learning Approach Identifies Biomarker Genes and Drug Repurposing Candidates in Alzheimer’s Disease",
+      "url": "https://github.com/majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422",
+      "published_at": "2026-12-08T03:55:05Z",
+      "first_seen_at": "2026-12-08T13:14:48.314349Z",
+      "last_seen_at": "2026-12-08T13:14:48.314349Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "longevity_is_related": true,
+      "longevity_score": 0.57,
+      "signal_score": 0.524,
+      "domain_score": 0.57,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration",
+        "multi_omics",
+        "research_tool"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "software_project",
+      "evidence_type": "project",
+      "risk_flags": [],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ml"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "biomarker",
+        "transcriptomic",
+        "transcriptomics"
+      ],
       "biological_context_signals": [
-        "healthcare"
+        "biomarker",
+        "disease"
       ]
     }
   ],
   "items_ai": [
     {
-      "id": "6c7db6cdbd5adc057a84897945f852054cc1eef2",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMixAFBVV95cUxOdHNRd3BzR2p0bF9FdnVscTBWWTZBMV94b2llX0hRRkFuRjA2WTk1b1lNZXA3RWVEZ3FiTm1hZXFvRTF4RTM2M251dFZ0Y3hFMHlrXzB2MUJLTFctbjEyZDBZWlUyYzJmcEhjV0h1R2trWmhmLWNsX3RhdmZuRjg4NzFmWW5PcHRBdW5rY0U2XzNGZU1DRTRHRVV1MVMzU0hnMGxxRlJWMmxmN3VfbjN2b0hQWXhDczZrT092cjZSaFpLLXMz?oc=5",
+      "id": "43130e2b7794355d13f4d61cf67601e19d51e7e9",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMixAFBVV95cUxOcEZnX0hHcWRPanNfM1ExYzZtTDZMcU9rcXp3NHRqRzVabUctdjFmTzlPOWRpdlk5ZDBlWW9BbEkxa2F1REZNMHNUS2R3bFdEM2x0LUZBS1N3Y3h3aXZ5QkFaT00tZ19RVzBma0lHb1JKWXA3dzNMUnBuT0VSeVliRVdVUGtHVzBBUmtuZ2dBNzJuZFJmeGVoSXZlemliekluRWp4SzJTSEJvZGJ5WGdvdS04V3FQckxnMnA1R3RobHJ0R05v?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "source": "Google News · AI Longevity",
       "source_type": "news",
-      "title": "Anti-aging pill moves closer as AI cuts 160 years of lab work to weeks: Harvard geneticist - Anadolu Ajansı",
-      "title_zh": "哈佛遗传学家：人工智能将160年的实验室工作缩短至数周，抗衰老药片研发更近一步 - 阿纳多卢通讯社",
-      "title_en": "Anti-aging pill moves closer as AI cuts 160 years of lab work to weeks: Harvard geneticist - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdHNRd3BzR2p0bF9FdnVscTBWWTZBMV94b2llX0hRRkFuRjA2WTk1b1lNZXA3RWVEZ3FiTm1hZXFvRTF4RTM2M251dFZ0Y3hFMHlrXzB2MUJLTFctbjEyZDBZWlUyYzJmcEhjV0h1R2trWmhmLWNsX3RhdmZuRjg4NzFmWW5PcHRBdW5rY0U2XzNGZU1DRTRHRVV1MVMzU0hnMGxxRlJWMmxmN3VfbjN2b0hQWXhDczZrT092cjZSaFpLLXMz?oc=5",
-      "published_at": "2026-12-07T12:13:11Z",
-      "first_seen_at": "2026-12-08T02:01:32.507670Z",
-      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive - the-decoder.com",
+      "title_zh": "人工智能正在将抗衰老药丸的研发转变为一场更快、更廉价的竞赛，尽管证据仍然难以捉摸 - the-decoder.com",
+      "title_en": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive - the-decoder.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcEZnX0hHcWRPanNfM1ExYzZtTDZMcU9rcXp3NHRqRzVabUctdjFmTzlPOWRpdlk5ZDBlWW9BbEkxa2F1REZNMHNUS2R3bFdEM2x0LUZBS1N3Y3h3aXZ5QkFaT00tZ19RVzBma0lHb1JKWXA3dzNMUnBuT0VSeVliRVdVUGtHVzBBUmtuZ2dBNzJuZFJmeGVoSXZlemliekluRWp4SzJTSEJvZGJ5WGdvdS04V3FQckxnMnA1R3RobHJ0R05v?oc=5",
+      "published_at": "2026-12-08T12:59:58Z",
+      "first_seen_at": "2026-12-08T13:14:48.314349Z",
+      "last_seen_at": "2026-12-08T13:14:48.314349Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -229,7 +285,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDRKX1RDQWdfSktwYy1HMloyZk1PS3o4R3JiaXBUU1J1LVlZckZvVXd6UDJvYmU5RUJvaTZsMjJxMVBLTUJlalB5Z2R0SElFR1YzUDJWajZOUUthX0lZOXAxeDI2TGhpZi1SX1lyT2tIb08tZGo3Tlc5UWE0YVZtdkNYeVpkNkZoU25BNy1tTEJxYWk2VXp4Y2dGY2ppZkhoZGVQMVhMZVItLUE?oc=5",
       "published_at": "2026-12-07T18:30:05Z",
       "first_seen_at": "2026-12-08T02:01:32.507670Z",
-      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "last_seen_at": "2026-12-08T13:14:48.314349Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
@@ -268,32 +324,32 @@
       ]
     },
     {
-      "id": "f03144af2d934c2570af3d82967ccbaa53957fea",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcUstbXlaSHlyeFZmSVZsVG5IeFZTOFJ4RGd6bWxXNTBkRDNiTzQ1LWRPRjF0R3B0bExtOTkxUEptcTZRVnF3UDRoUlNFUE5JZU1SRmVaMXBkQl9wMDdtbFJqd0lyZnlVUVppNmltWHZEWHpGQWxSZEJfcW4zeXhhUGVTUEpKdUxpU0U1ZFo5UWYwM1NHb3JseVFNMk1fSy0zM2MyVG9XS2JodnhoSzFLeFExQTd1OTZXZjBHZkJONGVyajhLSExucEhhQjRob0F6QmdzUDk0dEZZc1RMRDl2blc1ZjY?oc=5",
+      "id": "701f908158b46b2c0e40359fb1c69caabffec641",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nMGlFczhReUp3MUxzNEJrMF9qYXNpX2EwSVktMGczaVptdUFmOERISHVWS1ZVWmZMRFdyRXFnV01KMVlRczRQY1hwTTNZeHBfcVk3a08zT1g0VmNjQ1dqQkx0SQ?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "source": "Google News · AI Longevity",
       "source_type": "news",
-      "title": "AI and digital twins could unlock a new era of personalised healthcare, Dubai longevity expert says - Arabian Business",
-      "title_zh": "迪拜长寿专家表示，人工智能和数字孪生有望开启个性化医疗保健的新时代 - Arabian Business",
-      "title_en": "AI and digital twins could unlock a new era of personalised healthcare, Dubai longevity expert says - Arabian Business",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcUstbXlaSHlyeFZmSVZsVG5IeFZTOFJ4RGd6bWxXNTBkRDNiTzQ1LWRPRjF0R3B0bExtOTkxUEptcTZRVnF3UDRoUlNFUE5JZU1SRmVaMXBkQl9wMDdtbFJqd0lyZnlVUVppNmltWHZEWHpGQWxSZEJfcW4zeXhhUGVTUEpKdUxpU0U1ZFo5UWYwM1NHb3JseVFNMk1fSy0zM2MyVG9XS2JodnhoSzFLeFExQTd1OTZXZjBHZkJONGVyajhLSExucEhhQjRob0F6QmdzUDk0dEZZc1RMRDl2blc1ZjY?oc=5",
-      "published_at": "2026-12-07T11:01:52Z",
-      "first_seen_at": "2026-12-07T11:35:16.602825Z",
-      "last_seen_at": "2026-12-08T02:01:32.507670Z",
+      "title": "Thailand’s Former Deputy PM ‘Surakiart Sathirathai’ Sees AI, Longevity and Green Investment Driving Growth - kaohoon international",
+      "title_zh": "泰国前副总理素拉杰·沙田泰认为人工智能、长寿和绿色投资将推动经济增长 - kaohoon international",
+      "title_en": "Thailand’s Former Deputy PM ‘Surakiart Sathirathai’ Sees AI, Longevity and Green Investment Driving Growth - kaohoon international",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nMGlFczhReUp3MUxzNEJrMF9qYXNpX2EwSVktMGczaVptdUFmOERISHVWS1ZVWmZMRFdyRXFnV01KMVlRczRQY1hwTTNZeHBfcVk3a08zT1g0VmNjQ1dqQkx0SQ?oc=5",
+      "published_at": "2026-12-08T09:21:05Z",
+      "first_seen_at": "2026-12-08T13:14:48.314349Z",
+      "last_seen_at": "2026-12-08T13:14:48.314349Z",
       "ai_is_related": true,
-      "ai_score": 0.7,
+      "ai_score": 0.59,
       "longevity_is_related": true,
       "longevity_score": 0.6,
-      "signal_score": 0.595,
+      "signal_score": 0.562,
       "domain_score": 0.6,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
       "topics": [
-        "ai_longevity"
+        "industry"
       ],
-      "primary_topic": "ai_longevity",
+      "primary_topic": "industry",
       "study_subject": "unknown",
       "publication_stage": "secondary_report",
       "evidence_type": "news",
@@ -303,8 +359,7 @@
       ],
       "relevance_reason": "matched_ai_and_longevity_signals",
       "ai_signals": [
-        "ai",
-        "digital twin"
+        "ai"
       ],
       "longevity_signals": [
         "longevity"
@@ -313,8 +368,59 @@
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "912ea97e29cbe1dd4a852a88a6e1284575fbb9b1",
+      "canonical_key": "repo:majidiitk-git/alzheimers-transcriptomic-ml-gse84422",
+      "site_id": "github_projects",
+      "site_name": "GitHub 研究项目",
+      "source": "majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422",
+      "source_type": "project",
+      "title": "majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422: Integrated Transcriptomics and Machine-Learning Approach Identifies Biomarker Genes and Drug Repurposing Candidates in Alzheimer’s Disease",
+      "title_zh": "majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422：综合转录组学和机器学习方法识别阿尔茨海默病中的生物标志物基因和药物再利用候选物",
+      "title_en": "majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422: Integrated Transcriptomics and Machine-Learning Approach Identifies Biomarker Genes and Drug Repurposing Candidates in Alzheimer’s Disease",
+      "url": "https://github.com/majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422",
+      "published_at": "2026-12-08T03:55:05Z",
+      "first_seen_at": "2026-12-08T13:14:48.314349Z",
+      "last_seen_at": "2026-12-08T13:14:48.314349Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "longevity_is_related": true,
+      "longevity_score": 0.57,
+      "signal_score": 0.524,
+      "domain_score": 0.57,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration",
+        "multi_omics",
+        "research_tool"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "software_project",
+      "evidence_type": "project",
+      "risk_flags": [],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ml"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "biomarker",
+        "transcriptomic",
+        "transcriptomics"
+      ],
       "biological_context_signals": [
-        "healthcare"
+        "biomarker",
+        "disease"
       ]
     }
   ],
