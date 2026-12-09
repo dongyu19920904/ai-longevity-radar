@@ -1,10 +1,527 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-09T00:09:53.036645Z",
+  "generated_at": "2026-12-09T11:26:40.045665Z",
   "window_hours": 24,
-  "total_items_raw": 30,
-  "total_items_all_mode": 30,
+  "total_items_raw": 35,
+  "total_items_all_mode": 35,
   "items_all": [
+    {
+      "id": "0effb9dd7d2aec21318495528539d1e4ea7c5e3e",
+      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/reprogramming-of-aged-cells-fails-to-remove-retrovirus-expression",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Fight Aging!",
+      "source_type": "news",
+      "title": "Reprogramming of Aged Cells Fails to Remove Retrovirus Expression",
+      "title_en": "Reprogramming of Aged Cells Fails to Remove Retrovirus Expression",
+      "url": "https://www.fightaging.org/archives/2026/12/reprogramming-of-aged-cells-fails-to-remove-retrovirus-expression",
+      "published_at": "2026-12-09T11:11:40Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.51,
+      "domain_score": 0.7,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "cell_or_organoid",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "cell_or_organoid_study",
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "age-related",
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cell"
+      ]
+    },
+    {
+      "id": "3a2655891e82395cf79a1e5144c9e5d03522160c",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-short-incidental-vigorous-physical-substantially.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Short bursts of incidental vigorous physical activity may substantially lower dementia risk",
+      "title_en": "Short bursts of incidental vigorous physical activity may substantially lower dementia risk",
+      "url": "https://medicalxpress.com/news/2026-12-short-incidental-vigorous-physical-substantially.html",
+      "published_at": "2026-12-09T10:16:19Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.46,
+      "domain_score": 0.6,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "dementia"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "medicine"
+      ]
+    },
+    {
+      "id": "44b1d127cb624f3a077d7cd2180f7ffa5aa030e6",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMi8wFBVV95cUxQN1RYOHV3aXRNcWdlWkJCcUV2MC02dldfN014ZnkwVGZfYnBqTTlyVFBiZGJkSzh6UUFqQzk2UHFJQl9FVnhydVhGNHczZ0lBUWpMNWFVY1pGUTg2R3B0clBGUnJCWU1DZmFpRGtfd3JtbkNpSEhkVFNaWFdxcGVtSVJUd3pzT2JGdDhfQlNIcDlzamFnLXNURXJsVDhKLWJJcEQtUDJOaDJfSWtmLXNLd3NDVDFFT2M5emRjTVhGanVycV9lYkQtWjA0X28zVHNSek9IMWE3c2dNX2RhMU5NVEFBS1N4Q1pZTGFySkhDN2trTWc?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "When the fix becomes the failure, Part 1: Aging systems, AI-generated code and the forgotten discipline of software testing - CIO",
+      "title_en": "When the fix becomes the failure, Part 1: Aging systems, AI-generated code and the forgotten discipline of software testing - CIO",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQN1RYOHV3aXRNcWdlWkJCcUV2MC02dldfN014ZnkwVGZfYnBqTTlyVFBiZGJkSzh6UUFqQzk2UHFJQl9FVnhydVhGNHczZ0lBUWpMNWFVY1pGUTg2R3B0clBGUnJCWU1DZmFpRGtfd3JtbkNpSEhkVFNaWFdxcGVtSVJUd3pzT2JGdDhfQlNIcDlzamFnLXNURXJsVDhKLWJJcEQtUDJOaDJfSWtmLXNLd3NDVDFFT2M5emRjTVhGanVycV9lYkQtWjA0X28zVHNSek9IMWE3c2dNX2RhMU5NVEFBS1N4Q1pZTGFySkhDN2trTWc?oc=5",
+      "published_at": "2026-12-09T10:06:55Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": false,
+      "longevity_score": 0.0,
+      "signal_score": 0.137,
+      "domain_score": 0.0,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "research_tool"
+      ],
+      "primary_topic": "research_tool",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "weak_aging_without_biological_context",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "9040f194dbe87954ceb3a541a8d266ad5aff8cfa",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdk9CSnhpY0M1X2FjS01SSWYydk83cGc5YlZmN2V4UTE5M294MUFNX09qaVZ0MzNaOXVLY3hRR3JLMnNoMGFFZU1GbDNoRllIck5ETENnQXhnQUtiMEpvbS1zYk1vODhIWGFWbDlHc0FRSVE0WlJnR0lXOUgzNElsUVNlSHd1dEQySHFhYXUyUHA0WTBHdFVpb0JLSzI2T0V5bVFJM1RnSlEtenR3cHFBaHpmQnZWWEFwRVRGOFhoT2xJY1dZazE3Skl4ejZ2cnhleDdZeWEzZ2JrTkRSMWJF?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "From AI skin insights to cellular science: AEON Clinic unveils its longevity experience at LIVX Dubai - Gulf Today",
+      "title_zh": "从人工智能皮肤洞察到细胞科学：AEON Clinic在LIVX迪拜展上展示其长寿体验 - 《海湾今日报》",
+      "title_en": "From AI skin insights to cellular science: AEON Clinic unveils its longevity experience at LIVX Dubai - Gulf Today",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdk9CSnhpY0M1X2FjS01SSWYydk83cGc5YlZmN2V4UTE5M294MUFNX09qaVZ0MzNaOXVLY3hRR3JLMnNoMGFFZU1GbDNoRllIck5ETENnQXhnQUtiMEpvbS1zYk1vODhIWGFWbDlHc0FRSVE0WlJnR0lXOUgzNElsUVNlSHd1dEQySHFhYXUyUHA0WTBHdFVpb0JLSzI2T0V5bVFJM1RnSlEtenR3cHFBaHpmQnZWWEFwRVRGOFhoT2xJY1dZazE3Skl4ejZ2cnhleDdZeWEzZ2JrTkRSMWJF?oc=5",
+      "published_at": "2026-12-09T09:53:47Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "longevity"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cellular"
+      ]
+    },
+    {
+      "id": "c666a0b04cec870424f3f3e66aa7e821d113249d",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMi6gFBVV95cUxNT3l0dzJEQzllQ19IaUlWcDMweVBoWmZLU1pqN0wzaXFDdmZEaGV5RHRvS1VfR09yVVhoVEN0OVA5bldLdmh2ZXlsUHJTVG5RQndpZ3RzdXNrLTllT3pvQVB2QTNpaDMycGZrUFBQUHcxYmNFN3hvZV9BRWFXcld5OTlqZW1hT3owTkZ5SGhoQkdVekNWdjBGTW5RSjFCRXN5bGV5b01yRC1oQV9lQlBNMll1Y3c4dE9GZDZhQkhxTHJzOUhXMTRkRC03LUR6S2gtYlVNTmJKM0FvMXRYU0NSVWVhbVYwRzVCWEE?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "AI Skin Diagnostics to Cellular Science: AEON Clinic Brings Longevity to LIVX Dubai - GlobeNewswire",
+      "title_zh": "从人工智能皮肤诊断到细胞科学：AEON Clinic将长寿带到LIVX Dubai - GlobeNewswire",
+      "title_en": "AI Skin Diagnostics to Cellular Science: AEON Clinic Brings Longevity to LIVX Dubai - GlobeNewswire",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNT3l0dzJEQzllQ19IaUlWcDMweVBoWmZLU1pqN0wzaXFDdmZEaGV5RHRvS1VfR09yVVhoVEN0OVA5bldLdmh2ZXlsUHJTVG5RQndpZ3RzdXNrLTllT3pvQVB2QTNpaDMycGZrUFBQUHcxYmNFN3hvZV9BRWFXcld5OTlqZW1hT3owTkZ5SGhoQkdVekNWdjBGTW5RSjFCRXN5bGV5b01yRC1oQV9lQlBNMll1Y3c4dE9GZDZhQkhxTHJzOUhXMTRkRC03LUR6S2gtYlVNTmJKM0FvMXRYU0NSVWVhbVYwRzVCWEE?oc=5",
+      "published_at": "2026-12-09T07:14:59Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "longevity"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cellular"
+      ]
+    },
+    {
+      "id": "2c8df609f79eaa320ffea035fbcc147264b9485e",
+      "canonical_key": "url:https://www.news-medical.net/news/20261209/Early-menopause-symptoms-may-show-up-before-cycle-changes-appear.aspx",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "News-Medical Aging",
+      "source_type": "news",
+      "title": "Early menopause symptoms may show up before cycle changes appear",
+      "title_en": "Early menopause symptoms may show up before cycle changes appear",
+      "url": "https://www.news-medical.net/news/20261209/Early-menopause-symptoms-may-show-up-before-cycle-changes-appear.aspx",
+      "published_at": "2026-12-09T06:55:58Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "b8037180682d2590c91b965d9c206eec55ebb8d0",
+      "canonical_key": "url:https://www.news-medical.net/news/20261209/Precious3GPT-brings-multi-omics-aging-modeling-to-drug-discovery.aspx",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "News-Medical Aging",
+      "source_type": "news",
+      "title": "Precious3GPT brings multi-omics aging modeling to drug discovery",
+      "title_en": "Precious3GPT brings multi-omics aging modeling to drug discovery",
+      "url": "https://www.news-medical.net/news/20261209/Precious3GPT-brings-multi-omics-aging-modeling-to-drug-discovery.aspx",
+      "published_at": "2026-12-09T05:54:55Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.51,
+      "domain_score": 0.7,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "drug_discovery",
+        "multi_omics"
+      ],
+      "primary_topic": "drug_discovery",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging",
+        "multi-omics aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "drug discovery",
+        "multi-omics"
+      ],
+      "biological_context_signals": []
+    },
+    {
+      "id": "e9362b4cf956f3746661bbbb6106eb572edc1177",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMisgFBVV95cUxNbXlOa2pqX0h0dFVabEVkWjFCbHM4RWNKWExTSGh4VGp2WnN3X0JYMTFGTUFVdzBwa2lnRkQzcUYxYWdqTjJmNnJNOWxOQ3lneVkwLUl0a21RQkpUeFhqMlE0RXBKanR4QUlfVmY1SnIxVm5xX1VNNUphb3k3RzZ3bzNPc3YyT29PVFlodWpCMG5mN1BNZ3lHal9xMHl4YVhiZlpSWVowX0dBcmp5ZmdYUDFn?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Precious3GPT brings multi-omics aging modeling to drug discovery - News-Medical",
+      "title_en": "Precious3GPT brings multi-omics aging modeling to drug discovery - News-Medical",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbXlOa2pqX0h0dFVabEVkWjFCbHM4RWNKWExTSGh4VGp2WnN3X0JYMTFGTUFVdzBwa2lnRkQzcUYxYWdqTjJmNnJNOWxOQ3lneVkwLUl0a21RQkpUeFhqMlE0RXBKanR4QUlfVmY1SnIxVm5xX1VNNUphb3k3RzZ3bzNPc3YyT29PVFlodWpCMG5mN1BNZ3lHal9xMHl4YVhiZlpSWVowX0dBcmp5ZmdYUDFn?oc=5",
+      "published_at": "2026-12-09T05:54:00Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.51,
+      "domain_score": 0.7,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "drug_discovery",
+        "multi_omics"
+      ],
+      "primary_topic": "drug_discovery",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging",
+        "multi-omics aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "drug discovery",
+        "multi-omics"
+      ],
+      "biological_context_signals": [
+        "medical"
+      ]
+    },
+    {
+      "id": "18dd2268fa1b5a2ff99750ed4fa48e817e53e8a2",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-food-insecurity-linked-dementia-older.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Food insecurity linked to increased dementia risk in older Australians",
+      "title_en": "Food insecurity linked to increased dementia risk in older Australians",
+      "url": "https://medicalxpress.com/news/2026-12-food-insecurity-linked-dementia-older.html",
+      "published_at": "2026-12-09T04:40:01Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.51,
+      "domain_score": 0.7,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging",
+        "dementia"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain",
+        "health"
+      ]
+    },
+    {
+      "id": "4dc9cc6990dfb48ebf2859bfed8379ddc5031f73",
+      "canonical_key": "url:https://www.news-medical.net/news/20261208/Gute28093brain-communication-may-hold-clues-to-neurological-disorders.aspx",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "News-Medical Alzheimer",
+      "source_type": "news",
+      "title": "Gut–brain communication may hold clues to neurological disorders",
+      "title_en": "Gut–brain communication may hold clues to neurological disorders",
+      "url": "https://www.news-medical.net/news/20261208/Gute28093brain-communication-may-hold-clues-to-neurological-disorders.aspx",
+      "published_at": "2026-12-09T03:12:00Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain"
+      ]
+    },
+    {
+      "id": "01ce4a4977b41a4762a20b587d6991d00d5d4b6f",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13836484",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Machine learning-based prediction of functional deficit from anthropometric and cardiometabolic biomarkers in older Mexican adults",
+      "title_en": "Machine learning-based prediction of functional deficit from anthropometric and cardiometabolic biomarkers in older Mexican adults",
+      "url": "https://europepmc.org/article/MED/PMC13836484",
+      "published_at": "2026-12-09T00:00:00Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": true,
+      "ai_score": 0.65,
+      "longevity_is_related": false,
+      "longevity_score": 0.22,
+      "signal_score": 0.238,
+      "domain_score": 0.22,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_longevity_signal",
+      "ai_signals": [
+        "machine learning"
+      ],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "biomarkers"
+      ],
+      "biological_context_signals": []
+    },
     {
       "id": "7ae961f0d4cd6c298a410d2252010171b467bdac",
       "canonical_key": "url:https://medicalxpress.com/news/2026-12-guardian-jaw-receptor-temporomandibular-joint.html",
@@ -17,7 +534,7 @@
       "url": "https://medicalxpress.com/news/2026-12-guardian-jaw-receptor-temporomandibular-joint.html",
       "published_at": "2026-12-08T23:00:01Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": false,
@@ -61,7 +578,7 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVXhKbUtCZnU0WTRWTTBXOGdrc3ZlOWVkNGlXekktc0g0c2V6M0VHa05peWZWazhXa0NLV280MVpzdE1ZOXpSdzJZYThLUFZBbFowT1NlSFZDYlBCQl9TdHNQZDFIOU14aDZwVlBncW1qVUNxUGdtZmdYZndab1JwcjhxS3NKc3BLTFNBX2RvNGcwMkdEMjM4RDdHaWxUeUh5YzVjVF92dEJPd0JMc1JIb01jNDZKbWNHWm9MOFNkaGdnQjRwMlAycUhVQVF2UDc4b3Yzelo4M3lXNk5Hc3pnSw?oc=5",
       "published_at": "2026-12-08T21:59:00Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": false,
@@ -152,7 +669,7 @@
       "url": "https://www.news-medical.net/news/20261208/Wildfire-smoke-and-flames-threaten-millions-in-American-nursing-homes.aspx",
       "published_at": "2026-12-08T20:18:15Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": false,
@@ -198,7 +715,7 @@
       "url": "https://www.news-medical.net/news/20261208/Doctors-increasingly-order-simple-blood-tests-to-detect-Alzheimers-disease.aspx",
       "published_at": "2026-12-08T20:13:25Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
@@ -295,7 +812,7 @@
       "url": "https://www.news-medical.net/news/20261208/Label-free-imaging-uncovers-biological-steps-linking-HSV-1-to-neurodegeneration.aspx",
       "published_at": "2026-12-08T19:57:11Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
@@ -342,7 +859,7 @@
       "url": "https://www.fightaging.org/archives/2026/12/an-example-of-intensive-lipid-lowering-therapy-producing-atherosclerotic-plaque-regression",
       "published_at": "2026-12-08T19:13:40Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": false,
@@ -387,7 +904,7 @@
       "url": "https://medicalxpress.com/news/2026-12-brain-health-hacks-pinky-finger.html",
       "published_at": "2026-12-08T19:00:14Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": false,
@@ -422,6 +939,57 @@
       ]
     },
     {
+      "id": "e3701b0183ecea8c48aebec4f9e454b9e01aae66",
+      "canonical_key": "url:https://papers.cool/arxiv/2612.13658",
+      "site_id": "papers_cool",
+      "site_name": "Papers.cool 论文精选",
+      "source": "Papers.cool q-bio",
+      "source_type": "paper",
+      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "title_zh": "用于白质束文献自动荟萃分析的标准化方案",
+      "title_en": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "url": "https://papers.cool/arxiv/2612.13658",
+      "published_at": "2026-12-08T18:40:24Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": true,
+      "ai_score": 0.61,
+      "longevity_is_related": true,
+      "longevity_score": 0.72,
+      "signal_score": 0.711,
+      "domain_score": 0.72,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "human",
+      "publication_stage": "preprint",
+      "evidence_type": "preprint",
+      "risk_flags": [
+        "preprint_not_peer_reviewed"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "llm"
+      ],
+      "longevity_signals": [
+        "aging",
+        "dementia"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain",
+        "disease",
+        "human"
+      ]
+    },
+    {
       "id": "fc0fc3992bf7806c2c230ebb4437b36f8c18955e",
       "canonical_key": "url:https://medicalxpress.com/news/2026-12-weight-50s-heart-health-years.html",
       "site_id": "official_rss",
@@ -433,7 +1001,7 @@
       "url": "https://medicalxpress.com/news/2026-12-weight-50s-heart-health-years.html",
       "published_at": "2026-12-08T18:40:04Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.08,
       "longevity_is_related": false,
@@ -468,6 +1036,47 @@
       ]
     },
     {
+      "id": "5eb15dfb77e056b86d1fb1c14c8ad3c4e9b396eb",
+      "canonical_key": "url:https://papers.cool/arxiv/2612.13591",
+      "site_id": "papers_cool",
+      "site_name": "Papers.cool 论文精选",
+      "source": "Papers.cool q-bio",
+      "source_type": "paper",
+      "title": "Percolation and contact correlations in fractal polymer networks",
+      "title_en": "Percolation and contact correlations in fractal polymer networks",
+      "url": "https://papers.cool/arxiv/2612.13591",
+      "published_at": "2026-12-08T17:49:10Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.18,
+      "longevity_is_related": false,
+      "longevity_score": 0.18,
+      "signal_score": 0.157,
+      "domain_score": 0.18,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "clinical_trial"
+      ],
+      "primary_topic": "clinical_trial",
+      "study_subject": "human",
+      "publication_stage": "preprint",
+      "evidence_type": "preprint",
+      "risk_flags": [
+        "preprint_not_peer_reviewed"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
       "id": "1f749cb0d4ecc67a1669434e82911e29147b5090",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMipAJBVV95cUxQcFFVcnNiZUFhY1diUUFjWWFDVGN4UWtLTnpIa1hmaWtrcXo4LWhoZEJ0OENXZjhRWDRtRFBmajRTV3lkdm1nX2s3NnRtajJXcmx1OXpDd0hIbWY3TFlmU0M4WEVXLVRBNzNMaER4V2hpNHh3NUFoZWZBR1h2djRVTzUweGs1UjVBX2Zub0F6UVdqOXVmUmZJY21QYlBCMUhNNEZOeEIzOXg2NGU5TDVqd3NrUkpuRk1IeUprX2JDT0MtaXNnZlliSjZHaldTRHJydFF6YXl1a0JvY3RXM1hTTS1LdkgtT2FKTnZIdmJuMFAydWpHQzBTcmdYa19FVUNoMDJ6d09KWU5wcmoyY3VLekNmNi1ObThvazJLU3lKTEwwUjEz?oc=5",
       "site_id": "official_rss",
@@ -479,7 +1088,7 @@
       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQcFFVcnNiZUFhY1diUUFjWWFDVGN4UWtLTnpIa1hmaWtrcXo4LWhoZEJ0OENXZjhRWDRtRFBmajRTV3lkdm1nX2s3NnRtajJXcmx1OXpDd0hIbWY3TFlmU0M4WEVXLVRBNzNMaER4V2hpNHh3NUFoZWZBR1h2djRVTzUweGs1UjVBX2Zub0F6UVdqOXVmUmZJY21QYlBCMUhNNEZOeEIzOXg2NGU5TDVqd3NrUkpuRk1IeUprX2JDT0MtaXNnZlliSjZHaldTRHJydFF6YXl1a0JvY3RXM1hTTS1LdkgtT2FKTnZIdmJuMFAydWpHQzBTcmdYa19FVUNoMDJ6d09KWU5wcmoyY3VLekNmNi1ObThvazJLU3lKTEwwUjEz?oc=5",
       "published_at": "2026-12-08T17:32:00Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
@@ -523,7 +1132,7 @@
       "url": "https://medicalxpress.com/news/2026-12-volunteering-boost-heart-health-uninsured.html",
       "published_at": "2026-12-08T17:20:09Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": false,
@@ -567,13 +1176,13 @@
       "url": "https://lifespan.io/matt-kaeberlein-on-dog-health-right-to-try-and-strategies",
       "published_at": "2026-12-08T17:00:52Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
-      "longevity_score": 0.8,
-      "signal_score": 0.56,
-      "domain_score": 0.8,
+      "longevity_score": 0.7,
+      "signal_score": 0.51,
+      "domain_score": 0.7,
       "relevance_tier": "related",
       "relevance_path": "longevity_background",
       "selection_reason": "生命延续背景研究",
@@ -592,8 +1201,7 @@
       "ai_signals": [],
       "longevity_signals": [
         "aging",
-        "geroscience",
-        "longevity"
+        "geroscience"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
@@ -601,6 +1209,147 @@
       "biomedical_signals": [],
       "biological_context_signals": [
         "health"
+      ]
+    },
+    {
+      "id": "fcef9b776c6c5e96760e1b09b3f091501aa8bde0",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3dRZjM1cS1WOHVVZC1EY1RVSk5NbUpVbEM2b2lTYUFqTVF0Y3BabXBLNFQ2dFZTN2h1NU5XLU1tRndnX01vMzhpUGczVmVwQmxhd2JaTUpidjF4X2RpRjZpSkhveXRENnBDOVptXzZPOUJXR3N5bVFuZ2VpeElOY2hvZWlSbEdJOVFEUVVFcUNzS2lHaDRZSkRpOHMyemhKVk9PamFaTHVHZ05DN01n?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Aging Population Set to Deepen Global Debt Squeeze, IIF Says - Bloomberg.com",
+      "title_en": "Aging Population Set to Deepen Global Debt Squeeze, IIF Says - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3dRZjM1cS1WOHVVZC1EY1RVSk5NbUpVbEM2b2lTYUFqTVF0Y3BabXBLNFQ2dFZTN2h1NU5XLU1tRndnX01vMzhpUGczVmVwQmxhd2JaTUpidjF4X2RpRjZpSkhveXRENnBDOVptXzZPOUJXR3N5bVFuZ2VpeElOY2hvZWlSbEdJOVFEUVVFcUNzS2lHaDRZSkRpOHMyemhKVk9PamFaTHVHZ05DN01n?oc=5",
+      "published_at": "2026-12-08T15:30:00Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.0,
+      "signal_score": 0.079,
+      "domain_score": 0.0,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [
+        "aging population"
+      ],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "91f88fc12e64a48282caf272ffc12040ad98a7d9",
+      "canonical_key": "url:https://papers.cool/arxiv/2612.13346",
+      "site_id": "papers_cool",
+      "site_name": "Papers.cool 论文精选",
+      "source": "Papers.cool q-bio",
+      "source_type": "paper",
+      "title": "Sensitivity of Expression-Derived Domains to Analysis Choices in Three Visium Sections",
+      "title_en": "Sensitivity of Expression-Derived Domains to Analysis Choices in Three Visium Sections",
+      "url": "https://papers.cool/arxiv/2612.13346",
+      "published_at": "2026-12-08T15:12:09Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.18,
+      "longevity_is_related": false,
+      "longevity_score": 0.18,
+      "signal_score": 0.157,
+      "domain_score": 0.18,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "animal",
+      "publication_stage": "preprint",
+      "evidence_type": "preprint",
+      "risk_flags": [
+        "preprint_not_peer_reviewed",
+        "animal_study"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "spatial transcriptomics",
+        "transcriptomics"
+      ],
+      "biological_context_signals": [
+        "brain",
+        "mouse"
+      ]
+    },
+    {
+      "id": "b5d5761d4bb031de6eacdf34c3a69e2b7bb2b2cf",
+      "canonical_key": "url:https://papers.cool/arxiv/2612.13289",
+      "site_id": "papers_cool",
+      "site_name": "Papers.cool 论文精选",
+      "source": "Papers.cool q-bio",
+      "source_type": "paper",
+      "title": "Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients",
+      "title_en": "Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients",
+      "url": "https://papers.cool/arxiv/2612.13289",
+      "published_at": "2026-12-08T14:37:37Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": true,
+      "ai_score": 0.72,
+      "longevity_is_related": false,
+      "longevity_score": 0.18,
+      "signal_score": 0.23,
+      "domain_score": 0.18,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "preprint",
+      "evidence_type": "preprint",
+      "risk_flags": [
+        "preprint_not_peer_reviewed",
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_longevity_signal",
+      "ai_signals": [
+        "ml",
+        "neural network"
+      ],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain"
       ]
     },
     {
@@ -660,7 +1409,7 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcEZnX0hHcWRPanNfM1ExYzZtTDZMcU9rcXp3NHRqRzVabUctdjFmTzlPOWRpdlk5ZDBlWW9BbEkxa2F1REZNMHNUS2R3bFdEM2x0LUZBS1N3Y3h3aXZ5QkFaT00tZ19RVzBma0lHb1JKWXA3dzNMUnBuT0VSeVliRVdVUGtHVzBBUmtuZ2dBNzJuZFJmeGVoSXZlemliekluRWp4SzJTSEJvZGJ5WGdvdS04V3FQckxnMnA1R3RobHJ0R05v?oc=5",
       "published_at": "2026-12-08T12:59:58Z",
       "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -707,7 +1456,7 @@
       "url": "https://www.news-medical.net/news/20261208/Managing-the-hidden-stress-of-family-caregiving-during-holidays.aspx",
       "published_at": "2026-12-08T12:29:38Z",
       "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": false,
@@ -751,7 +1500,7 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkQUw5cERoazBZZkNmcHdXaW1vN1JNZVMzOVRVSEc4VW1SUFF4R2twUEhJYS1rdVlnRFZEMDlacWY1OEQ4dXpPekN1SHdUMEZPaFpxWWlZei1GRTlCalBSWVBuaVJQZlhIblhjTGxBdTFMRElMc3hVWg?oc=5",
       "published_at": "2026-12-08T12:02:02Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": false,
@@ -878,520 +1627,528 @@
       ],
       "biological_context_signals": [
         "brain"
-      ]
-    },
-    {
-      "id": "4b68e28855d54140f5a7b14fce906c0de3d6b330",
-      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/evidence-for-long-term-hyperbaric-oxygen-therapy-to-modestly-improve-physical-fitness",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Fight Aging!",
-      "source_type": "news",
-      "title": "Evidence for Long Term Hyperbaric Oxygen Therapy to Modestly Improve Physical Fitness",
-      "title_en": "Evidence for Long Term Hyperbaric Oxygen Therapy to Modestly Improve Physical Fitness",
-      "url": "https://www.fightaging.org/archives/2026/12/evidence-for-long-term-hyperbaric-oxygen-therapy-to-modestly-improve-physical-fitness",
-      "published_at": "2026-12-08T11:22:46Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.7,
-      "signal_score": 0.51,
-      "domain_score": 0.7,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "clinical_trial"
-      ],
-      "primary_topic": "clinical_trial",
-      "study_subject": "human",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "age-related",
-        "aging"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [
-        "clinical trial"
-      ],
-      "biological_context_signals": [
-        "clinical"
-      ]
-    },
-    {
-      "id": "451d0aaa0f31b02a08015e572d8c83e58aa6cf8b",
-      "canonical_key": "url:https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "ScienceDaily Healthy Aging",
-      "source_type": "news",
-      "title": "Scientists discover the body’s hidden “off switch” for inflammation",
-      "title_en": "Scientists discover the body’s hidden “off switch” for inflammation",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
-      "published_at": "2026-12-08T11:16:57Z",
-      "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": false,
-      "longevity_score": 0.16,
-      "signal_score": 0.11,
-      "domain_score": 0.16,
-      "relevance_tier": "all",
-      "relevance_path": "insufficient_domain_evidence",
-      "selection_reason": "仅保留在全部来源层",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "disease",
-        "immune",
-        "tissue"
-      ]
-    },
-    {
-      "id": "e53d88ad5301a003d5dcbd124c15b14214eeba50",
-      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/aged-peripheral-neurons-exhibit-impaired-axonal-translation",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Fight Aging!",
-      "source_type": "news",
-      "title": "Aged Peripheral Neurons Exhibit Impaired Axonal Translation",
-      "title_en": "Aged Peripheral Neurons Exhibit Impaired Axonal Translation",
-      "url": "https://www.fightaging.org/archives/2026/12/aged-peripheral-neurons-exhibit-impaired-axonal-translation",
-      "published_at": "2026-12-08T11:11:40Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.46,
-      "domain_score": 0.6,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "aging"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "cell"
-      ]
-    },
-    {
-      "id": "00cf5dbe6d3695cc008215d58ffe857d93640755",
-      "canonical_key": "url:https://www.sciencedaily.com/releases/2026/12/261202080925.htm",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "ScienceDaily Healthy Aging",
-      "source_type": "news",
-      "title": "People with dementia who carry extra weight may live longer",
-      "title_en": "People with dementia who carry extra weight may live longer",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080925.htm",
-      "published_at": "2026-12-08T10:33:33Z",
-      "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.46,
-      "domain_score": 0.6,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "701f908158b46b2c0e40359fb1c69caabffec641",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nMGlFczhReUp3MUxzNEJrMF9qYXNpX2EwSVktMGczaVptdUFmOERISHVWS1ZVWmZMRFdyRXFnV01KMVlRczRQY1hwTTNZeHBfcVk3a08zT1g0VmNjQ1dqQkx0SQ?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "Thailand’s Former Deputy PM ‘Surakiart Sathirathai’ Sees AI, Longevity and Green Investment Driving Growth - kaohoon international",
-      "title_zh": "泰国前副总理素拉杰·沙田泰认为人工智能、长寿和绿色投资将推动经济增长 - kaohoon international",
-      "title_en": "Thailand’s Former Deputy PM ‘Surakiart Sathirathai’ Sees AI, Longevity and Green Investment Driving Growth - kaohoon international",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nMGlFczhReUp3MUxzNEJrMF9qYXNpX2EwSVktMGczaVptdUFmOERISHVWS1ZVWmZMRFdyRXFnV01KMVlRczRQY1hwTTNZeHBfcVk3a08zT1g0VmNjQ1dqQkx0SQ?oc=5",
-      "published_at": "2026-12-08T09:21:05Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "industry"
-      ],
-      "primary_topic": "industry",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "a1868ebce0ad7f122c14951daa755a935f0a0fcc",
-      "canonical_key": "url:https://www.news-medical.net/news/20261208/Physically-demanding-jobs-chip-away-at-workers-health-over-time.aspx",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "News-Medical Aging",
-      "source_type": "news",
-      "title": "Physically demanding jobs chip away at workers' health over time",
-      "title_en": "Physically demanding jobs chip away at workers' health over time",
-      "url": "https://www.news-medical.net/news/20261208/Physically-demanding-jobs-chip-away-at-workers-health-over-time.aspx",
-      "published_at": "2026-12-08T07:25:12Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": false,
-      "longevity_score": 0.16,
-      "signal_score": 0.11,
-      "domain_score": 0.16,
-      "relevance_tier": "all",
-      "relevance_path": "insufficient_domain_evidence",
-      "selection_reason": "仅保留在全部来源层",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "health"
-      ]
-    },
-    {
-      "id": "ce532540fd0be91f709479e16e197c27775c3135",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMic0FVX3lxTE9IWEt2cWEyMmFmQU1JZ2pDSlY5TVhQb3JsTWs1QTI4Wk9OYm1DTTY4eFltOXNsclpKX0NPNzJUYXBpcExqaUFSQjlLd19KNG5qdGJnWm45T2xnMUxLdTlJaFFBTEw0UTROQ3pVSFVVTFhybEk?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "FAA Outage Renews Scrutiny of Aging Air Traffic Systems as AI Moves Into Cockpits and Control Towers - Avi-Go",
-      "title_en": "FAA Outage Renews Scrutiny of Aging Air Traffic Systems as AI Moves Into Cockpits and Control Towers - Avi-Go",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IWEt2cWEyMmFmQU1JZ2pDSlY5TVhQb3JsTWs1QTI4Wk9OYm1DTTY4eFltOXNsclpKX0NPNzJUYXBpcExqaUFSQjlLd19KNG5qdGJnWm45T2xnMUxLdTlJaFFBTEw0UTROQ3pVSFVVTFhybEk?oc=5",
-      "published_at": "2026-12-08T06:54:13Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": false,
-      "longevity_score": 0.0,
-      "signal_score": 0.137,
-      "domain_score": 0.0,
-      "relevance_tier": "all",
-      "relevance_path": "generic_ai_only",
-      "selection_reason": "仅保留在全部来源层",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "weak_aging_without_biological_context",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "aging"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "912ea97e29cbe1dd4a852a88a6e1284575fbb9b1",
-      "canonical_key": "repo:majidiitk-git/alzheimers-transcriptomic-ml-gse84422",
-      "site_id": "github_projects",
-      "site_name": "GitHub 研究项目",
-      "source": "majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422",
-      "source_type": "project",
-      "title": "majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422: Integrated Transcriptomics and Machine-Learning Approach Identifies Biomarker Genes and Drug Repurposing Candidates in Alzheimer’s Disease",
-      "title_zh": "majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422：综合转录组学和机器学习方法识别阿尔茨海默病中的生物标志物基因和药物再利用候选物",
-      "title_en": "majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422: Integrated Transcriptomics and Machine-Learning Approach Identifies Biomarker Genes and Drug Repurposing Candidates in Alzheimer’s Disease",
-      "url": "https://github.com/majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422",
-      "published_at": "2026-12-08T03:55:05Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "longevity_is_related": true,
-      "longevity_score": 0.57,
-      "signal_score": 0.524,
-      "domain_score": 0.57,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration",
-        "multi_omics",
-        "research_tool"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "software_project",
-      "evidence_type": "project",
-      "risk_flags": [],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ml"
-      ],
-      "longevity_signals": [
-        "alzheimer"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [
-        "biomarker",
-        "transcriptomic",
-        "transcriptomics"
-      ],
-      "biological_context_signals": [
-        "biomarker",
-        "disease"
-      ]
-    },
-    {
-      "id": "bf63f65957ec34321817a14289fef6e750ba19dd",
-      "canonical_key": "url:https://www.news-medical.net/news/20261207/Brain-penetrating-CAR-T-cells-clear-amyloid-plaques-in-mice.aspx",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "News-Medical Alzheimer",
-      "source_type": "news",
-      "title": "Brain-penetrating CAR T cells clear amyloid plaques in mice",
-      "title_en": "Brain-penetrating CAR T cells clear amyloid plaques in mice",
-      "url": "https://www.news-medical.net/news/20261207/Brain-penetrating-CAR-T-cells-clear-amyloid-plaques-in-mice.aspx",
-      "published_at": "2026-12-08T03:14:00Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": false,
-      "longevity_score": 0.16,
-      "signal_score": 0.11,
-      "domain_score": 0.16,
-      "relevance_tier": "all",
-      "relevance_path": "insufficient_domain_evidence",
-      "selection_reason": "仅保留在全部来源层",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "animal",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "animal_study",
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "brain",
-        "immune",
-        "mice"
-      ]
-    },
-    {
-      "id": "3e4238d56bb2f2fb7e4cc2c62da2c9d8a53d5102",
-      "canonical_key": "url:https://www.news-medical.net/news/20261207/Women-bear-higher-global-burden-of-low-back-pain-study-finds.aspx",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "News-Medical Aging",
-      "source_type": "news",
-      "title": "Women bear higher global burden of low back pain, study finds",
-      "title_en": "Women bear higher global burden of low back pain, study finds",
-      "url": "https://www.news-medical.net/news/20261207/Women-bear-higher-global-burden-of-low-back-pain-study-finds.aspx",
-      "published_at": "2026-12-08T03:06:10Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": false,
-      "longevity_score": 0.16,
-      "signal_score": 0.11,
-      "domain_score": 0.16,
-      "relevance_tier": "all",
-      "relevance_path": "insufficient_domain_evidence",
-      "selection_reason": "仅保留在全部来源层",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "42ee59f604f59a2fb87fe57089b602eb99378a90",
-      "canonical_key": "url:https://medicalxpress.com/news/2026-12-air-affect-brain-health.html",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "MedicalXpress Healthy Aging",
-      "source_type": "news",
-      "title": "Can the air we breathe affect our brain health?",
-      "title_en": "Can the air we breathe affect our brain health?",
-      "url": "https://medicalxpress.com/news/2026-12-air-affect-brain-health.html",
-      "published_at": "2026-12-08T01:00:04Z",
-      "first_seen_at": "2026-12-08T02:01:32.507670Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": false,
-      "longevity_score": 0.16,
-      "signal_score": 0.11,
-      "domain_score": 0.16,
-      "relevance_tier": "all",
-      "relevance_path": "insufficient_domain_evidence",
-      "selection_reason": "仅保留在全部来源层",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "brain",
-        "health"
       ]
     }
   ],
   "items_all_raw": [
     {
+      "id": "0effb9dd7d2aec21318495528539d1e4ea7c5e3e",
+      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/reprogramming-of-aged-cells-fails-to-remove-retrovirus-expression",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Fight Aging!",
+      "source_type": "news",
+      "title": "Reprogramming of Aged Cells Fails to Remove Retrovirus Expression",
+      "title_en": "Reprogramming of Aged Cells Fails to Remove Retrovirus Expression",
+      "url": "https://www.fightaging.org/archives/2026/12/reprogramming-of-aged-cells-fails-to-remove-retrovirus-expression",
+      "published_at": "2026-12-09T11:11:40Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.51,
+      "domain_score": 0.7,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "cell_or_organoid",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "cell_or_organoid_study",
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "age-related",
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cell"
+      ]
+    },
+    {
+      "id": "3a2655891e82395cf79a1e5144c9e5d03522160c",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-short-incidental-vigorous-physical-substantially.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Short bursts of incidental vigorous physical activity may substantially lower dementia risk",
+      "title_en": "Short bursts of incidental vigorous physical activity may substantially lower dementia risk",
+      "url": "https://medicalxpress.com/news/2026-12-short-incidental-vigorous-physical-substantially.html",
+      "published_at": "2026-12-09T10:16:19Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.46,
+      "domain_score": 0.6,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "dementia"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "medicine"
+      ]
+    },
+    {
+      "id": "44b1d127cb624f3a077d7cd2180f7ffa5aa030e6",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMi8wFBVV95cUxQN1RYOHV3aXRNcWdlWkJCcUV2MC02dldfN014ZnkwVGZfYnBqTTlyVFBiZGJkSzh6UUFqQzk2UHFJQl9FVnhydVhGNHczZ0lBUWpMNWFVY1pGUTg2R3B0clBGUnJCWU1DZmFpRGtfd3JtbkNpSEhkVFNaWFdxcGVtSVJUd3pzT2JGdDhfQlNIcDlzamFnLXNURXJsVDhKLWJJcEQtUDJOaDJfSWtmLXNLd3NDVDFFT2M5emRjTVhGanVycV9lYkQtWjA0X28zVHNSek9IMWE3c2dNX2RhMU5NVEFBS1N4Q1pZTGFySkhDN2trTWc?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "When the fix becomes the failure, Part 1: Aging systems, AI-generated code and the forgotten discipline of software testing - CIO",
+      "title_en": "When the fix becomes the failure, Part 1: Aging systems, AI-generated code and the forgotten discipline of software testing - CIO",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQN1RYOHV3aXRNcWdlWkJCcUV2MC02dldfN014ZnkwVGZfYnBqTTlyVFBiZGJkSzh6UUFqQzk2UHFJQl9FVnhydVhGNHczZ0lBUWpMNWFVY1pGUTg2R3B0clBGUnJCWU1DZmFpRGtfd3JtbkNpSEhkVFNaWFdxcGVtSVJUd3pzT2JGdDhfQlNIcDlzamFnLXNURXJsVDhKLWJJcEQtUDJOaDJfSWtmLXNLd3NDVDFFT2M5emRjTVhGanVycV9lYkQtWjA0X28zVHNSek9IMWE3c2dNX2RhMU5NVEFBS1N4Q1pZTGFySkhDN2trTWc?oc=5",
+      "published_at": "2026-12-09T10:06:55Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": false,
+      "longevity_score": 0.0,
+      "signal_score": 0.137,
+      "domain_score": 0.0,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "research_tool"
+      ],
+      "primary_topic": "research_tool",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "weak_aging_without_biological_context",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "9040f194dbe87954ceb3a541a8d266ad5aff8cfa",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdk9CSnhpY0M1X2FjS01SSWYydk83cGc5YlZmN2V4UTE5M294MUFNX09qaVZ0MzNaOXVLY3hRR3JLMnNoMGFFZU1GbDNoRllIck5ETENnQXhnQUtiMEpvbS1zYk1vODhIWGFWbDlHc0FRSVE0WlJnR0lXOUgzNElsUVNlSHd1dEQySHFhYXUyUHA0WTBHdFVpb0JLSzI2T0V5bVFJM1RnSlEtenR3cHFBaHpmQnZWWEFwRVRGOFhoT2xJY1dZazE3Skl4ejZ2cnhleDdZeWEzZ2JrTkRSMWJF?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "From AI skin insights to cellular science: AEON Clinic unveils its longevity experience at LIVX Dubai - Gulf Today",
+      "title_zh": "从人工智能皮肤洞察到细胞科学：AEON Clinic在LIVX迪拜展上展示其长寿体验 - 《海湾今日报》",
+      "title_en": "From AI skin insights to cellular science: AEON Clinic unveils its longevity experience at LIVX Dubai - Gulf Today",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdk9CSnhpY0M1X2FjS01SSWYydk83cGc5YlZmN2V4UTE5M294MUFNX09qaVZ0MzNaOXVLY3hRR3JLMnNoMGFFZU1GbDNoRllIck5ETENnQXhnQUtiMEpvbS1zYk1vODhIWGFWbDlHc0FRSVE0WlJnR0lXOUgzNElsUVNlSHd1dEQySHFhYXUyUHA0WTBHdFVpb0JLSzI2T0V5bVFJM1RnSlEtenR3cHFBaHpmQnZWWEFwRVRGOFhoT2xJY1dZazE3Skl4ejZ2cnhleDdZeWEzZ2JrTkRSMWJF?oc=5",
+      "published_at": "2026-12-09T09:53:47Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "longevity"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cellular"
+      ]
+    },
+    {
+      "id": "c666a0b04cec870424f3f3e66aa7e821d113249d",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMi6gFBVV95cUxNT3l0dzJEQzllQ19IaUlWcDMweVBoWmZLU1pqN0wzaXFDdmZEaGV5RHRvS1VfR09yVVhoVEN0OVA5bldLdmh2ZXlsUHJTVG5RQndpZ3RzdXNrLTllT3pvQVB2QTNpaDMycGZrUFBQUHcxYmNFN3hvZV9BRWFXcld5OTlqZW1hT3owTkZ5SGhoQkdVekNWdjBGTW5RSjFCRXN5bGV5b01yRC1oQV9lQlBNMll1Y3c4dE9GZDZhQkhxTHJzOUhXMTRkRC03LUR6S2gtYlVNTmJKM0FvMXRYU0NSVWVhbVYwRzVCWEE?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "AI Skin Diagnostics to Cellular Science: AEON Clinic Brings Longevity to LIVX Dubai - GlobeNewswire",
+      "title_zh": "从人工智能皮肤诊断到细胞科学：AEON Clinic将长寿带到LIVX Dubai - GlobeNewswire",
+      "title_en": "AI Skin Diagnostics to Cellular Science: AEON Clinic Brings Longevity to LIVX Dubai - GlobeNewswire",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNT3l0dzJEQzllQ19IaUlWcDMweVBoWmZLU1pqN0wzaXFDdmZEaGV5RHRvS1VfR09yVVhoVEN0OVA5bldLdmh2ZXlsUHJTVG5RQndpZ3RzdXNrLTllT3pvQVB2QTNpaDMycGZrUFBQUHcxYmNFN3hvZV9BRWFXcld5OTlqZW1hT3owTkZ5SGhoQkdVekNWdjBGTW5RSjFCRXN5bGV5b01yRC1oQV9lQlBNMll1Y3c4dE9GZDZhQkhxTHJzOUhXMTRkRC03LUR6S2gtYlVNTmJKM0FvMXRYU0NSVWVhbVYwRzVCWEE?oc=5",
+      "published_at": "2026-12-09T07:14:59Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "longevity"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cellular"
+      ]
+    },
+    {
+      "id": "2c8df609f79eaa320ffea035fbcc147264b9485e",
+      "canonical_key": "url:https://www.news-medical.net/news/20261209/Early-menopause-symptoms-may-show-up-before-cycle-changes-appear.aspx",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "News-Medical Aging",
+      "source_type": "news",
+      "title": "Early menopause symptoms may show up before cycle changes appear",
+      "title_en": "Early menopause symptoms may show up before cycle changes appear",
+      "url": "https://www.news-medical.net/news/20261209/Early-menopause-symptoms-may-show-up-before-cycle-changes-appear.aspx",
+      "published_at": "2026-12-09T06:55:58Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "b8037180682d2590c91b965d9c206eec55ebb8d0",
+      "canonical_key": "url:https://www.news-medical.net/news/20261209/Precious3GPT-brings-multi-omics-aging-modeling-to-drug-discovery.aspx",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "News-Medical Aging",
+      "source_type": "news",
+      "title": "Precious3GPT brings multi-omics aging modeling to drug discovery",
+      "title_en": "Precious3GPT brings multi-omics aging modeling to drug discovery",
+      "url": "https://www.news-medical.net/news/20261209/Precious3GPT-brings-multi-omics-aging-modeling-to-drug-discovery.aspx",
+      "published_at": "2026-12-09T05:54:55Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.51,
+      "domain_score": 0.7,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "drug_discovery",
+        "multi_omics"
+      ],
+      "primary_topic": "drug_discovery",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging",
+        "multi-omics aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "drug discovery",
+        "multi-omics"
+      ],
+      "biological_context_signals": []
+    },
+    {
+      "id": "e9362b4cf956f3746661bbbb6106eb572edc1177",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMisgFBVV95cUxNbXlOa2pqX0h0dFVabEVkWjFCbHM4RWNKWExTSGh4VGp2WnN3X0JYMTFGTUFVdzBwa2lnRkQzcUYxYWdqTjJmNnJNOWxOQ3lneVkwLUl0a21RQkpUeFhqMlE0RXBKanR4QUlfVmY1SnIxVm5xX1VNNUphb3k3RzZ3bzNPc3YyT29PVFlodWpCMG5mN1BNZ3lHal9xMHl4YVhiZlpSWVowX0dBcmp5ZmdYUDFn?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Precious3GPT brings multi-omics aging modeling to drug discovery - News-Medical",
+      "title_en": "Precious3GPT brings multi-omics aging modeling to drug discovery - News-Medical",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbXlOa2pqX0h0dFVabEVkWjFCbHM4RWNKWExTSGh4VGp2WnN3X0JYMTFGTUFVdzBwa2lnRkQzcUYxYWdqTjJmNnJNOWxOQ3lneVkwLUl0a21RQkpUeFhqMlE0RXBKanR4QUlfVmY1SnIxVm5xX1VNNUphb3k3RzZ3bzNPc3YyT29PVFlodWpCMG5mN1BNZ3lHal9xMHl4YVhiZlpSWVowX0dBcmp5ZmdYUDFn?oc=5",
+      "published_at": "2026-12-09T05:54:00Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.51,
+      "domain_score": 0.7,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "drug_discovery",
+        "multi_omics"
+      ],
+      "primary_topic": "drug_discovery",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging",
+        "multi-omics aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "drug discovery",
+        "multi-omics"
+      ],
+      "biological_context_signals": [
+        "medical"
+      ]
+    },
+    {
+      "id": "18dd2268fa1b5a2ff99750ed4fa48e817e53e8a2",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-food-insecurity-linked-dementia-older.html",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "MedicalXpress Healthy Aging",
+      "source_type": "news",
+      "title": "Food insecurity linked to increased dementia risk in older Australians",
+      "title_en": "Food insecurity linked to increased dementia risk in older Australians",
+      "url": "https://medicalxpress.com/news/2026-12-food-insecurity-linked-dementia-older.html",
+      "published_at": "2026-12-09T04:40:01Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.51,
+      "domain_score": 0.7,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging",
+        "dementia"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain",
+        "health"
+      ]
+    },
+    {
+      "id": "4dc9cc6990dfb48ebf2859bfed8379ddc5031f73",
+      "canonical_key": "url:https://www.news-medical.net/news/20261208/Gute28093brain-communication-may-hold-clues-to-neurological-disorders.aspx",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "News-Medical Alzheimer",
+      "source_type": "news",
+      "title": "Gut–brain communication may hold clues to neurological disorders",
+      "title_en": "Gut–brain communication may hold clues to neurological disorders",
+      "url": "https://www.news-medical.net/news/20261208/Gute28093brain-communication-may-hold-clues-to-neurological-disorders.aspx",
+      "published_at": "2026-12-09T03:12:00Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.16,
+      "signal_score": 0.11,
+      "domain_score": 0.16,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain"
+      ]
+    },
+    {
+      "id": "01ce4a4977b41a4762a20b587d6991d00d5d4b6f",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13836484",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Machine learning-based prediction of functional deficit from anthropometric and cardiometabolic biomarkers in older Mexican adults",
+      "title_en": "Machine learning-based prediction of functional deficit from anthropometric and cardiometabolic biomarkers in older Mexican adults",
+      "url": "https://europepmc.org/article/MED/PMC13836484",
+      "published_at": "2026-12-09T00:00:00Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": true,
+      "ai_score": 0.65,
+      "longevity_is_related": false,
+      "longevity_score": 0.22,
+      "signal_score": 0.238,
+      "domain_score": 0.22,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_longevity_signal",
+      "ai_signals": [
+        "machine learning"
+      ],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "biomarkers"
+      ],
+      "biological_context_signals": []
+    },
+    {
       "id": "7ae961f0d4cd6c298a410d2252010171b467bdac",
       "canonical_key": "url:https://medicalxpress.com/news/2026-12-guardian-jaw-receptor-temporomandibular-joint.html",
       "site_id": "official_rss",
@@ -1403,7 +2160,7 @@
       "url": "https://medicalxpress.com/news/2026-12-guardian-jaw-receptor-temporomandibular-joint.html",
       "published_at": "2026-12-08T23:00:01Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": false,
@@ -1447,7 +2204,7 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVXhKbUtCZnU0WTRWTTBXOGdrc3ZlOWVkNGlXekktc0g0c2V6M0VHa05peWZWazhXa0NLV280MVpzdE1ZOXpSdzJZYThLUFZBbFowT1NlSFZDYlBCQl9TdHNQZDFIOU14aDZwVlBncW1qVUNxUGdtZmdYZndab1JwcjhxS3NKc3BLTFNBX2RvNGcwMkdEMjM4RDdHaWxUeUh5YzVjVF92dEJPd0JMc1JIb01jNDZKbWNHWm9MOFNkaGdnQjRwMlAycUhVQVF2UDc4b3Yzelo4M3lXNk5Hc3pnSw?oc=5",
       "published_at": "2026-12-08T21:59:00Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": false,
@@ -1538,7 +2295,7 @@
       "url": "https://www.news-medical.net/news/20261208/Wildfire-smoke-and-flames-threaten-millions-in-American-nursing-homes.aspx",
       "published_at": "2026-12-08T20:18:15Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": false,
@@ -1584,7 +2341,7 @@
       "url": "https://www.news-medical.net/news/20261208/Doctors-increasingly-order-simple-blood-tests-to-detect-Alzheimers-disease.aspx",
       "published_at": "2026-12-08T20:13:25Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
@@ -1681,7 +2438,7 @@
       "url": "https://www.news-medical.net/news/20261208/Label-free-imaging-uncovers-biological-steps-linking-HSV-1-to-neurodegeneration.aspx",
       "published_at": "2026-12-08T19:57:11Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
@@ -1728,7 +2485,7 @@
       "url": "https://www.fightaging.org/archives/2026/12/an-example-of-intensive-lipid-lowering-therapy-producing-atherosclerotic-plaque-regression",
       "published_at": "2026-12-08T19:13:40Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": false,
@@ -1773,7 +2530,7 @@
       "url": "https://medicalxpress.com/news/2026-12-brain-health-hacks-pinky-finger.html",
       "published_at": "2026-12-08T19:00:14Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": false,
@@ -1808,6 +2565,57 @@
       ]
     },
     {
+      "id": "e3701b0183ecea8c48aebec4f9e454b9e01aae66",
+      "canonical_key": "url:https://papers.cool/arxiv/2612.13658",
+      "site_id": "papers_cool",
+      "site_name": "Papers.cool 论文精选",
+      "source": "Papers.cool q-bio",
+      "source_type": "paper",
+      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "title_zh": "用于白质束文献自动荟萃分析的标准化方案",
+      "title_en": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "url": "https://papers.cool/arxiv/2612.13658",
+      "published_at": "2026-12-08T18:40:24Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": true,
+      "ai_score": 0.61,
+      "longevity_is_related": true,
+      "longevity_score": 0.72,
+      "signal_score": 0.711,
+      "domain_score": 0.72,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "human",
+      "publication_stage": "preprint",
+      "evidence_type": "preprint",
+      "risk_flags": [
+        "preprint_not_peer_reviewed"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "llm"
+      ],
+      "longevity_signals": [
+        "aging",
+        "dementia"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain",
+        "disease",
+        "human"
+      ]
+    },
+    {
       "id": "fc0fc3992bf7806c2c230ebb4437b36f8c18955e",
       "canonical_key": "url:https://medicalxpress.com/news/2026-12-weight-50s-heart-health-years.html",
       "site_id": "official_rss",
@@ -1819,7 +2627,7 @@
       "url": "https://medicalxpress.com/news/2026-12-weight-50s-heart-health-years.html",
       "published_at": "2026-12-08T18:40:04Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.08,
       "longevity_is_related": false,
@@ -1854,6 +2662,47 @@
       ]
     },
     {
+      "id": "5eb15dfb77e056b86d1fb1c14c8ad3c4e9b396eb",
+      "canonical_key": "url:https://papers.cool/arxiv/2612.13591",
+      "site_id": "papers_cool",
+      "site_name": "Papers.cool 论文精选",
+      "source": "Papers.cool q-bio",
+      "source_type": "paper",
+      "title": "Percolation and contact correlations in fractal polymer networks",
+      "title_en": "Percolation and contact correlations in fractal polymer networks",
+      "url": "https://papers.cool/arxiv/2612.13591",
+      "published_at": "2026-12-08T17:49:10Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.18,
+      "longevity_is_related": false,
+      "longevity_score": 0.18,
+      "signal_score": 0.157,
+      "domain_score": 0.18,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "clinical_trial"
+      ],
+      "primary_topic": "clinical_trial",
+      "study_subject": "human",
+      "publication_stage": "preprint",
+      "evidence_type": "preprint",
+      "risk_flags": [
+        "preprint_not_peer_reviewed"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
       "id": "1f749cb0d4ecc67a1669434e82911e29147b5090",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMipAJBVV95cUxQcFFVcnNiZUFhY1diUUFjWWFDVGN4UWtLTnpIa1hmaWtrcXo4LWhoZEJ0OENXZjhRWDRtRFBmajRTV3lkdm1nX2s3NnRtajJXcmx1OXpDd0hIbWY3TFlmU0M4WEVXLVRBNzNMaER4V2hpNHh3NUFoZWZBR1h2djRVTzUweGs1UjVBX2Zub0F6UVdqOXVmUmZJY21QYlBCMUhNNEZOeEIzOXg2NGU5TDVqd3NrUkpuRk1IeUprX2JDT0MtaXNnZlliSjZHaldTRHJydFF6YXl1a0JvY3RXM1hTTS1LdkgtT2FKTnZIdmJuMFAydWpHQzBTcmdYa19FVUNoMDJ6d09KWU5wcmoyY3VLekNmNi1ObThvazJLU3lKTEwwUjEz?oc=5",
       "site_id": "official_rss",
@@ -1865,7 +2714,7 @@
       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQcFFVcnNiZUFhY1diUUFjWWFDVGN4UWtLTnpIa1hmaWtrcXo4LWhoZEJ0OENXZjhRWDRtRFBmajRTV3lkdm1nX2s3NnRtajJXcmx1OXpDd0hIbWY3TFlmU0M4WEVXLVRBNzNMaER4V2hpNHh3NUFoZWZBR1h2djRVTzUweGs1UjVBX2Zub0F6UVdqOXVmUmZJY21QYlBCMUhNNEZOeEIzOXg2NGU5TDVqd3NrUkpuRk1IeUprX2JDT0MtaXNnZlliSjZHaldTRHJydFF6YXl1a0JvY3RXM1hTTS1LdkgtT2FKTnZIdmJuMFAydWpHQzBTcmdYa19FVUNoMDJ6d09KWU5wcmoyY3VLekNmNi1ObThvazJLU3lKTEwwUjEz?oc=5",
       "published_at": "2026-12-08T17:32:00Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
@@ -1909,7 +2758,7 @@
       "url": "https://medicalxpress.com/news/2026-12-volunteering-boost-heart-health-uninsured.html",
       "published_at": "2026-12-08T17:20:09Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": false,
@@ -1953,13 +2802,13 @@
       "url": "https://lifespan.io/matt-kaeberlein-on-dog-health-right-to-try-and-strategies",
       "published_at": "2026-12-08T17:00:52Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
-      "longevity_score": 0.8,
-      "signal_score": 0.56,
-      "domain_score": 0.8,
+      "longevity_score": 0.7,
+      "signal_score": 0.51,
+      "domain_score": 0.7,
       "relevance_tier": "related",
       "relevance_path": "longevity_background",
       "selection_reason": "生命延续背景研究",
@@ -1978,8 +2827,7 @@
       "ai_signals": [],
       "longevity_signals": [
         "aging",
-        "geroscience",
-        "longevity"
+        "geroscience"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
@@ -1987,6 +2835,147 @@
       "biomedical_signals": [],
       "biological_context_signals": [
         "health"
+      ]
+    },
+    {
+      "id": "fcef9b776c6c5e96760e1b09b3f091501aa8bde0",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3dRZjM1cS1WOHVVZC1EY1RVSk5NbUpVbEM2b2lTYUFqTVF0Y3BabXBLNFQ2dFZTN2h1NU5XLU1tRndnX01vMzhpUGczVmVwQmxhd2JaTUpidjF4X2RpRjZpSkhveXRENnBDOVptXzZPOUJXR3N5bVFuZ2VpeElOY2hvZWlSbEdJOVFEUVVFcUNzS2lHaDRZSkRpOHMyemhKVk9PamFaTHVHZ05DN01n?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Aging Population Set to Deepen Global Debt Squeeze, IIF Says - Bloomberg.com",
+      "title_en": "Aging Population Set to Deepen Global Debt Squeeze, IIF Says - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3dRZjM1cS1WOHVVZC1EY1RVSk5NbUpVbEM2b2lTYUFqTVF0Y3BabXBLNFQ2dFZTN2h1NU5XLU1tRndnX01vMzhpUGczVmVwQmxhd2JaTUpidjF4X2RpRjZpSkhveXRENnBDOVptXzZPOUJXR3N5bVFuZ2VpeElOY2hvZWlSbEdJOVFEUVVFcUNzS2lHaDRZSkRpOHMyemhKVk9PamFaTHVHZ05DN01n?oc=5",
+      "published_at": "2026-12-08T15:30:00Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.16,
+      "longevity_is_related": false,
+      "longevity_score": 0.0,
+      "signal_score": 0.079,
+      "domain_score": 0.0,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [
+        "aging population"
+      ],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "91f88fc12e64a48282caf272ffc12040ad98a7d9",
+      "canonical_key": "url:https://papers.cool/arxiv/2612.13346",
+      "site_id": "papers_cool",
+      "site_name": "Papers.cool 论文精选",
+      "source": "Papers.cool q-bio",
+      "source_type": "paper",
+      "title": "Sensitivity of Expression-Derived Domains to Analysis Choices in Three Visium Sections",
+      "title_en": "Sensitivity of Expression-Derived Domains to Analysis Choices in Three Visium Sections",
+      "url": "https://papers.cool/arxiv/2612.13346",
+      "published_at": "2026-12-08T15:12:09Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": false,
+      "ai_score": 0.18,
+      "longevity_is_related": false,
+      "longevity_score": 0.18,
+      "signal_score": 0.157,
+      "domain_score": 0.18,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "animal",
+      "publication_stage": "preprint",
+      "evidence_type": "preprint",
+      "risk_flags": [
+        "preprint_not_peer_reviewed",
+        "animal_study"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "spatial transcriptomics",
+        "transcriptomics"
+      ],
+      "biological_context_signals": [
+        "brain",
+        "mouse"
+      ]
+    },
+    {
+      "id": "b5d5761d4bb031de6eacdf34c3a69e2b7bb2b2cf",
+      "canonical_key": "url:https://papers.cool/arxiv/2612.13289",
+      "site_id": "papers_cool",
+      "site_name": "Papers.cool 论文精选",
+      "source": "Papers.cool q-bio",
+      "source_type": "paper",
+      "title": "Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients",
+      "title_en": "Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients",
+      "url": "https://papers.cool/arxiv/2612.13289",
+      "published_at": "2026-12-08T14:37:37Z",
+      "first_seen_at": "2026-12-09T11:26:40.045665Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "ai_is_related": true,
+      "ai_score": 0.72,
+      "longevity_is_related": false,
+      "longevity_score": 0.18,
+      "signal_score": 0.23,
+      "domain_score": 0.18,
+      "relevance_tier": "all",
+      "relevance_path": "generic_ai_only",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "preprint",
+      "evidence_type": "preprint",
+      "risk_flags": [
+        "preprint_not_peer_reviewed",
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_longevity_signal",
+      "ai_signals": [
+        "ml",
+        "neural network"
+      ],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain"
       ]
     },
     {
@@ -2046,7 +3035,7 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcEZnX0hHcWRPanNfM1ExYzZtTDZMcU9rcXp3NHRqRzVabUctdjFmTzlPOWRpdlk5ZDBlWW9BbEkxa2F1REZNMHNUS2R3bFdEM2x0LUZBS1N3Y3h3aXZ5QkFaT00tZ19RVzBma0lHb1JKWXA3dzNMUnBuT0VSeVliRVdVUGtHVzBBUmtuZ2dBNzJuZFJmeGVoSXZlemliekluRWp4SzJTSEJvZGJ5WGdvdS04V3FQckxnMnA1R3RobHJ0R05v?oc=5",
       "published_at": "2026-12-08T12:59:58Z",
       "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -2093,7 +3082,7 @@
       "url": "https://www.news-medical.net/news/20261208/Managing-the-hidden-stress-of-family-caregiving-during-holidays.aspx",
       "published_at": "2026-12-08T12:29:38Z",
       "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": false,
@@ -2137,7 +3126,7 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkQUw5cERoazBZZkNmcHdXaW1vN1JNZVMzOVRVSEc4VW1SUFF4R2twUEhJYS1rdVlnRFZEMDlacWY1OEQ4dXpPekN1SHdUMEZPaFpxWWlZei1GRTlCalBSWVBuaVJQZlhIblhjTGxBdTFMRElMc3hVWg?oc=5",
       "published_at": "2026-12-08T12:02:02Z",
       "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
+      "last_seen_at": "2026-12-09T11:26:40.045665Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": false,
@@ -2264,515 +3253,6 @@
       ],
       "biological_context_signals": [
         "brain"
-      ]
-    },
-    {
-      "id": "4b68e28855d54140f5a7b14fce906c0de3d6b330",
-      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/evidence-for-long-term-hyperbaric-oxygen-therapy-to-modestly-improve-physical-fitness",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Fight Aging!",
-      "source_type": "news",
-      "title": "Evidence for Long Term Hyperbaric Oxygen Therapy to Modestly Improve Physical Fitness",
-      "title_en": "Evidence for Long Term Hyperbaric Oxygen Therapy to Modestly Improve Physical Fitness",
-      "url": "https://www.fightaging.org/archives/2026/12/evidence-for-long-term-hyperbaric-oxygen-therapy-to-modestly-improve-physical-fitness",
-      "published_at": "2026-12-08T11:22:46Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.7,
-      "signal_score": 0.51,
-      "domain_score": 0.7,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "clinical_trial"
-      ],
-      "primary_topic": "clinical_trial",
-      "study_subject": "human",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "age-related",
-        "aging"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [
-        "clinical trial"
-      ],
-      "biological_context_signals": [
-        "clinical"
-      ]
-    },
-    {
-      "id": "451d0aaa0f31b02a08015e572d8c83e58aa6cf8b",
-      "canonical_key": "url:https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "ScienceDaily Healthy Aging",
-      "source_type": "news",
-      "title": "Scientists discover the body’s hidden “off switch” for inflammation",
-      "title_en": "Scientists discover the body’s hidden “off switch” for inflammation",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
-      "published_at": "2026-12-08T11:16:57Z",
-      "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": false,
-      "longevity_score": 0.16,
-      "signal_score": 0.11,
-      "domain_score": 0.16,
-      "relevance_tier": "all",
-      "relevance_path": "insufficient_domain_evidence",
-      "selection_reason": "仅保留在全部来源层",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "disease",
-        "immune",
-        "tissue"
-      ]
-    },
-    {
-      "id": "e53d88ad5301a003d5dcbd124c15b14214eeba50",
-      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/aged-peripheral-neurons-exhibit-impaired-axonal-translation",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Fight Aging!",
-      "source_type": "news",
-      "title": "Aged Peripheral Neurons Exhibit Impaired Axonal Translation",
-      "title_en": "Aged Peripheral Neurons Exhibit Impaired Axonal Translation",
-      "url": "https://www.fightaging.org/archives/2026/12/aged-peripheral-neurons-exhibit-impaired-axonal-translation",
-      "published_at": "2026-12-08T11:11:40Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.46,
-      "domain_score": 0.6,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "aging"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "cell"
-      ]
-    },
-    {
-      "id": "00cf5dbe6d3695cc008215d58ffe857d93640755",
-      "canonical_key": "url:https://www.sciencedaily.com/releases/2026/12/261202080925.htm",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "ScienceDaily Healthy Aging",
-      "source_type": "news",
-      "title": "People with dementia who carry extra weight may live longer",
-      "title_en": "People with dementia who carry extra weight may live longer",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080925.htm",
-      "published_at": "2026-12-08T10:33:33Z",
-      "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.46,
-      "domain_score": 0.6,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "701f908158b46b2c0e40359fb1c69caabffec641",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nMGlFczhReUp3MUxzNEJrMF9qYXNpX2EwSVktMGczaVptdUFmOERISHVWS1ZVWmZMRFdyRXFnV01KMVlRczRQY1hwTTNZeHBfcVk3a08zT1g0VmNjQ1dqQkx0SQ?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "Thailand’s Former Deputy PM ‘Surakiart Sathirathai’ Sees AI, Longevity and Green Investment Driving Growth - kaohoon international",
-      "title_zh": "泰国前副总理素拉杰·沙田泰认为人工智能、长寿和绿色投资将推动经济增长 - kaohoon international",
-      "title_en": "Thailand’s Former Deputy PM ‘Surakiart Sathirathai’ Sees AI, Longevity and Green Investment Driving Growth - kaohoon international",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nMGlFczhReUp3MUxzNEJrMF9qYXNpX2EwSVktMGczaVptdUFmOERISHVWS1ZVWmZMRFdyRXFnV01KMVlRczRQY1hwTTNZeHBfcVk3a08zT1g0VmNjQ1dqQkx0SQ?oc=5",
-      "published_at": "2026-12-08T09:21:05Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "industry"
-      ],
-      "primary_topic": "industry",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "a1868ebce0ad7f122c14951daa755a935f0a0fcc",
-      "canonical_key": "url:https://www.news-medical.net/news/20261208/Physically-demanding-jobs-chip-away-at-workers-health-over-time.aspx",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "News-Medical Aging",
-      "source_type": "news",
-      "title": "Physically demanding jobs chip away at workers' health over time",
-      "title_en": "Physically demanding jobs chip away at workers' health over time",
-      "url": "https://www.news-medical.net/news/20261208/Physically-demanding-jobs-chip-away-at-workers-health-over-time.aspx",
-      "published_at": "2026-12-08T07:25:12Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": false,
-      "longevity_score": 0.16,
-      "signal_score": 0.11,
-      "domain_score": 0.16,
-      "relevance_tier": "all",
-      "relevance_path": "insufficient_domain_evidence",
-      "selection_reason": "仅保留在全部来源层",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "health"
-      ]
-    },
-    {
-      "id": "ce532540fd0be91f709479e16e197c27775c3135",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMic0FVX3lxTE9IWEt2cWEyMmFmQU1JZ2pDSlY5TVhQb3JsTWs1QTI4Wk9OYm1DTTY4eFltOXNsclpKX0NPNzJUYXBpcExqaUFSQjlLd19KNG5qdGJnWm45T2xnMUxLdTlJaFFBTEw0UTROQ3pVSFVVTFhybEk?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "FAA Outage Renews Scrutiny of Aging Air Traffic Systems as AI Moves Into Cockpits and Control Towers - Avi-Go",
-      "title_en": "FAA Outage Renews Scrutiny of Aging Air Traffic Systems as AI Moves Into Cockpits and Control Towers - Avi-Go",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IWEt2cWEyMmFmQU1JZ2pDSlY5TVhQb3JsTWs1QTI4Wk9OYm1DTTY4eFltOXNsclpKX0NPNzJUYXBpcExqaUFSQjlLd19KNG5qdGJnWm45T2xnMUxLdTlJaFFBTEw0UTROQ3pVSFVVTFhybEk?oc=5",
-      "published_at": "2026-12-08T06:54:13Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": false,
-      "longevity_score": 0.0,
-      "signal_score": 0.137,
-      "domain_score": 0.0,
-      "relevance_tier": "all",
-      "relevance_path": "generic_ai_only",
-      "selection_reason": "仅保留在全部来源层",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "weak_aging_without_biological_context",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "aging"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "912ea97e29cbe1dd4a852a88a6e1284575fbb9b1",
-      "canonical_key": "repo:majidiitk-git/alzheimers-transcriptomic-ml-gse84422",
-      "site_id": "github_projects",
-      "site_name": "GitHub 研究项目",
-      "source": "majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422",
-      "source_type": "project",
-      "title": "majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422: Integrated Transcriptomics and Machine-Learning Approach Identifies Biomarker Genes and Drug Repurposing Candidates in Alzheimer’s Disease",
-      "title_zh": "majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422：综合转录组学和机器学习方法识别阿尔茨海默病中的生物标志物基因和药物再利用候选物",
-      "title_en": "majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422: Integrated Transcriptomics and Machine-Learning Approach Identifies Biomarker Genes and Drug Repurposing Candidates in Alzheimer’s Disease",
-      "url": "https://github.com/majidiitk-git/Alzheimers-Transcriptomic-ML-GSE84422",
-      "published_at": "2026-12-08T03:55:05Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "longevity_is_related": true,
-      "longevity_score": 0.57,
-      "signal_score": 0.524,
-      "domain_score": 0.57,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration",
-        "multi_omics",
-        "research_tool"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "software_project",
-      "evidence_type": "project",
-      "risk_flags": [],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ml"
-      ],
-      "longevity_signals": [
-        "alzheimer"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [
-        "biomarker",
-        "transcriptomic",
-        "transcriptomics"
-      ],
-      "biological_context_signals": [
-        "biomarker",
-        "disease"
-      ]
-    },
-    {
-      "id": "bf63f65957ec34321817a14289fef6e750ba19dd",
-      "canonical_key": "url:https://www.news-medical.net/news/20261207/Brain-penetrating-CAR-T-cells-clear-amyloid-plaques-in-mice.aspx",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "News-Medical Alzheimer",
-      "source_type": "news",
-      "title": "Brain-penetrating CAR T cells clear amyloid plaques in mice",
-      "title_en": "Brain-penetrating CAR T cells clear amyloid plaques in mice",
-      "url": "https://www.news-medical.net/news/20261207/Brain-penetrating-CAR-T-cells-clear-amyloid-plaques-in-mice.aspx",
-      "published_at": "2026-12-08T03:14:00Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": false,
-      "longevity_score": 0.16,
-      "signal_score": 0.11,
-      "domain_score": 0.16,
-      "relevance_tier": "all",
-      "relevance_path": "insufficient_domain_evidence",
-      "selection_reason": "仅保留在全部来源层",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "animal",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "animal_study",
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "brain",
-        "immune",
-        "mice"
-      ]
-    },
-    {
-      "id": "3e4238d56bb2f2fb7e4cc2c62da2c9d8a53d5102",
-      "canonical_key": "url:https://www.news-medical.net/news/20261207/Women-bear-higher-global-burden-of-low-back-pain-study-finds.aspx",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "News-Medical Aging",
-      "source_type": "news",
-      "title": "Women bear higher global burden of low back pain, study finds",
-      "title_en": "Women bear higher global burden of low back pain, study finds",
-      "url": "https://www.news-medical.net/news/20261207/Women-bear-higher-global-burden-of-low-back-pain-study-finds.aspx",
-      "published_at": "2026-12-08T03:06:10Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": false,
-      "longevity_score": 0.16,
-      "signal_score": 0.11,
-      "domain_score": 0.16,
-      "relevance_tier": "all",
-      "relevance_path": "insufficient_domain_evidence",
-      "selection_reason": "仅保留在全部来源层",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "42ee59f604f59a2fb87fe57089b602eb99378a90",
-      "canonical_key": "url:https://medicalxpress.com/news/2026-12-air-affect-brain-health.html",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "MedicalXpress Healthy Aging",
-      "source_type": "news",
-      "title": "Can the air we breathe affect our brain health?",
-      "title_en": "Can the air we breathe affect our brain health?",
-      "url": "https://medicalxpress.com/news/2026-12-air-affect-brain-health.html",
-      "published_at": "2026-12-08T01:00:04Z",
-      "first_seen_at": "2026-12-08T02:01:32.507670Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": false,
-      "longevity_score": 0.16,
-      "signal_score": 0.11,
-      "domain_score": 0.16,
-      "relevance_tier": "all",
-      "relevance_path": "insufficient_domain_evidence",
-      "selection_reason": "仅保留在全部来源层",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "brain",
-        "health"
       ]
     }
   ]
