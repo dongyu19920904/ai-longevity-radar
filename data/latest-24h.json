@@ -1,99 +1,42 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-09T11:26:40.045665Z",
+  "generated_at": "2026-12-10T03:04:11.170255Z",
   "window_hours": 24,
-  "total_items": 6,
-  "total_items_raw": 35,
-  "total_items_all_mode": 35,
-  "archive_total": 1738,
-  "site_count": 2,
-  "source_count": 3,
+  "total_items": 3,
+  "total_items_raw": 54,
+  "total_items_all_mode": 54,
+  "archive_total": 1589,
+  "site_count": 1,
+  "source_count": 2,
   "site_stats": [
     {
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "count": 5,
-      "raw_count": 30
-    },
-    {
-      "site_id": "papers_cool",
-      "site_name": "Papers.cool 论文精选",
-      "count": 1,
-      "raw_count": 4
+      "count": 3,
+      "raw_count": 34
     }
   ],
   "items": [
     {
-      "id": "e3701b0183ecea8c48aebec4f9e454b9e01aae66",
-      "canonical_key": "url:https://papers.cool/arxiv/2612.13658",
-      "site_id": "papers_cool",
-      "site_name": "Papers.cool 论文精选",
-      "source": "Papers.cool q-bio",
-      "source_type": "paper",
-      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
-      "title_zh": "用于白质束文献自动荟萃分析的标准化方案",
-      "title_en": "A standardized schema for automated meta-analysis of white-matter tracts literature",
-      "url": "https://papers.cool/arxiv/2612.13658",
-      "published_at": "2026-12-08T18:40:24Z",
-      "first_seen_at": "2026-12-09T11:26:40.045665Z",
-      "last_seen_at": "2026-12-09T11:26:40.045665Z",
-      "ai_is_related": true,
-      "ai_score": 0.61,
-      "longevity_is_related": true,
-      "longevity_score": 0.72,
-      "signal_score": 0.711,
-      "domain_score": 0.72,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "human",
-      "publication_stage": "preprint",
-      "evidence_type": "preprint",
-      "risk_flags": [
-        "preprint_not_peer_reviewed"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "llm"
-      ],
-      "longevity_signals": [
-        "aging",
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "brain",
-        "disease",
-        "human"
-      ]
-    },
-    {
-      "id": "43130e2b7794355d13f4d61cf67601e19d51e7e9",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMixAFBVV95cUxOcEZnX0hHcWRPanNfM1ExYzZtTDZMcU9rcXp3NHRqRzVabUctdjFmTzlPOWRpdlk5ZDBlWW9BbEkxa2F1REZNMHNUS2R3bFdEM2x0LUZBS1N3Y3h3aXZ5QkFaT00tZ19RVzBma0lHb1JKWXA3dzNMUnBuT0VSeVliRVdVUGtHVzBBUmtuZ2dBNzJuZFJmeGVoSXZlemliekluRWp4SzJTSEJvZGJ5WGdvdS04V3FQckxnMnA1R3RobHJ0R05v?oc=5",
+      "id": "40917048c097a22d06d50dea8f12c17f097a8ea7",
+      "canonical_key": "url:https://longevity.technology/news/longevity-care-for-89-a-month-joice-bets-on-it",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
+      "source": "Longevity.Technology",
       "source_type": "news",
-      "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive - The Decoder",
-      "title_zh": "人工智能正在使抗衰老药物的研发成为一场更快、更廉价的竞赛，但证据仍然难以捉摸 - The Decoder",
-      "title_en": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive - The Decoder",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcEZnX0hHcWRPanNfM1ExYzZtTDZMcU9rcXp3NHRqRzVabUctdjFmTzlPOWRpdlk5ZDBlWW9BbEkxa2F1REZNMHNUS2R3bFdEM2x0LUZBS1N3Y3h3aXZ5QkFaT00tZ19RVzBma0lHb1JKWXA3dzNMUnBuT0VSeVliRVdVUGtHVzBBUmtuZ2dBNzJuZFJmeGVoSXZlemliekluRWp4SzJTSEJvZGJ5WGdvdS04V3FQckxnMnA1R3RobHJ0R05v?oc=5",
-      "published_at": "2026-12-08T12:59:58Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "title": "Longevity care for $89 a month? Joice bets on it",
+      "title_zh": "每月89美元的康养服务？Joice 对此充满信心",
+      "title_en": "Longevity care for $89 a month? Joice bets on it",
+      "url": "https://longevity.technology/news/longevity-care-for-89-a-month-joice-bets-on-it",
+      "published_at": "2026-12-09T17:15:58Z",
+      "first_seen_at": "2026-12-10T03:04:11.170255Z",
+      "last_seen_at": "2026-12-10T03:04:11.170255Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
-      "longevity_score": 0.7,
-      "signal_score": 0.605,
-      "domain_score": 0.7,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
@@ -113,56 +56,7 @@
         "ai"
       ],
       "longevity_signals": [
-        "aging",
-        "anti-aging"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "ff9b9626c969b0b0cc6c59fff8c9f6deb6474bc9",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkFTbXZRaGE4VUZXMmRlblYxVi16M0VRLU80dnpnUzIwMFJ5cUdtSXF1bXlfTm84ZjJPWVFhU1VBUWVGUDNxN1JpTlhaYUlOcU5XcFl5cWdQQm1oWUlKaGR5MUlka0UtMjBtS1ZKTTN2ZWc1dzJGUFpMeVJzOWpYakhuNXh1b2ZTZi1Ub0pWTEhrRVZ4UEdHYll6NFdPWGYwdHgzdHZna1NlM05yS2hqcw?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · Brain Age",
-      "source_type": "news",
-      "title": "Alzai Health (TSXV:ALZI) Develops An AI Model For All-Cause Dementia - Kalkine Media",
-      "title_zh": "Alzai Health（TSXV：ALZI）开发用于所有原因性失智症的AI模型 - Kalkine Media",
-      "title_en": "Alzai Health (TSXV:ALZI) Develops An AI Model For All-Cause Dementia - Kalkine Media",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkFTbXZRaGE4VUZXMmRlblYxVi16M0VRLU80dnpnUzIwMFJ5cUdtSXF1bXlfTm84ZjJPWVFhU1VBUWVGUDNxN1JpTlhaYUlOcU5XcFl5cWdQQm1oWUlKaGR5MUlka0UtMjBtS1ZKTTN2ZWc1dzJGUFpMeVJzOWpYakhuNXh1b2ZTZi1Ub0pWTEhrRVZ4UEdHYll6NFdPWGYwdHgzdHZna1NlM05yS2hqcw?oc=5",
-      "published_at": "2026-12-08T20:13:00Z",
-      "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": true,
-      "ai_score": 0.7,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.595,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai",
-        "ai model"
-      ],
-      "longevity_signals": [
-        "dementia"
+        "longevity"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
@@ -269,127 +163,29 @@
       "biological_context_signals": [
         "cellular"
       ]
-    },
-    {
-      "id": "b55c215f2400acd02a7e1dfdb3c77d68c938df04",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGZIS3hQSk9mWERORVpkRC1TY3BqYVlITi1tOTQwNlMyaEpWY29RMEZJQUc0N1h1aHkyTW1FNXNOZUFkaDN6b3RSWnQweEt1T1lIZ1llZVBvRGl3b2pfRWJJUmxyMlBDSjIwbE1RSUJ5Um9yYWZmNTM3R3N4UzFnNklYdkxycExBQktSWjJUUlJmd2tLaGh2UzBmX1RDc2YxdUFJR01zMGxGMzhZTXpF?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "NASA's Perseverance Breaks Mars Distance Record as Curiosity Nears 5,112-Sol Longevity Mark - MLQ.ai",
-      "title_zh": "NASA的“毅力号”打破了火星行驶里程纪录，而“好奇号”即将达到5112个火星日的寿命里程碑 - MLQ.ai",
-      "title_en": "NASA's Perseverance Breaks Mars Distance Record as Curiosity Nears 5,112-Sol Longevity Mark - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGZIS3hQSk9mWERORVpkRC1TY3BqYVlITi1tOTQwNlMyaEpWY29RMEZJQUc0N1h1aHkyTW1FNXNOZUFkaDN6b3RSWnQweEt1T1lIZ1llZVBvRGl3b2pfRWJJUmxyMlBDSjIwbE1RSUJ5Um9yYWZmNTM3R3N4UzFnNklYdkxycExBQktSWjJUUlJmd2tLaGh2UzBmX1RDc2YxdUFJR01zMGxGMzhZTXpF?oc=5",
-      "published_at": "2026-12-08T20:27:07Z",
-      "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
     }
   ],
   "items_ai": [
     {
-      "id": "e3701b0183ecea8c48aebec4f9e454b9e01aae66",
-      "canonical_key": "url:https://papers.cool/arxiv/2612.13658",
-      "site_id": "papers_cool",
-      "site_name": "Papers.cool 论文精选",
-      "source": "Papers.cool q-bio",
-      "source_type": "paper",
-      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
-      "title_zh": "用于白质束文献自动荟萃分析的标准化方案",
-      "title_en": "A standardized schema for automated meta-analysis of white-matter tracts literature",
-      "url": "https://papers.cool/arxiv/2612.13658",
-      "published_at": "2026-12-08T18:40:24Z",
-      "first_seen_at": "2026-12-09T11:26:40.045665Z",
-      "last_seen_at": "2026-12-09T11:26:40.045665Z",
-      "ai_is_related": true,
-      "ai_score": 0.61,
-      "longevity_is_related": true,
-      "longevity_score": 0.72,
-      "signal_score": 0.711,
-      "domain_score": 0.72,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "human",
-      "publication_stage": "preprint",
-      "evidence_type": "preprint",
-      "risk_flags": [
-        "preprint_not_peer_reviewed"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "llm"
-      ],
-      "longevity_signals": [
-        "aging",
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "brain",
-        "disease",
-        "human"
-      ]
-    },
-    {
-      "id": "43130e2b7794355d13f4d61cf67601e19d51e7e9",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMixAFBVV95cUxOcEZnX0hHcWRPanNfM1ExYzZtTDZMcU9rcXp3NHRqRzVabUctdjFmTzlPOWRpdlk5ZDBlWW9BbEkxa2F1REZNMHNUS2R3bFdEM2x0LUZBS1N3Y3h3aXZ5QkFaT00tZ19RVzBma0lHb1JKWXA3dzNMUnBuT0VSeVliRVdVUGtHVzBBUmtuZ2dBNzJuZFJmeGVoSXZlemliekluRWp4SzJTSEJvZGJ5WGdvdS04V3FQckxnMnA1R3RobHJ0R05v?oc=5",
+      "id": "40917048c097a22d06d50dea8f12c17f097a8ea7",
+      "canonical_key": "url:https://longevity.technology/news/longevity-care-for-89-a-month-joice-bets-on-it",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
+      "source": "Longevity.Technology",
       "source_type": "news",
-      "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive - The Decoder",
-      "title_zh": "人工智能正在使抗衰老药物的研发成为一场更快、更廉价的竞赛，但证据仍然难以捉摸 - The Decoder",
-      "title_en": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive - The Decoder",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcEZnX0hHcWRPanNfM1ExYzZtTDZMcU9rcXp3NHRqRzVabUctdjFmTzlPOWRpdlk5ZDBlWW9BbEkxa2F1REZNMHNUS2R3bFdEM2x0LUZBS1N3Y3h3aXZ5QkFaT00tZ19RVzBma0lHb1JKWXA3dzNMUnBuT0VSeVliRVdVUGtHVzBBUmtuZ2dBNzJuZFJmeGVoSXZlemliekluRWp4SzJTSEJvZGJ5WGdvdS04V3FQckxnMnA1R3RobHJ0R05v?oc=5",
-      "published_at": "2026-12-08T12:59:58Z",
-      "first_seen_at": "2026-12-08T13:14:48.314349Z",
-      "last_seen_at": "2026-12-09T11:26:40.045665Z",
+      "title": "Longevity care for $89 a month? Joice bets on it",
+      "title_zh": "每月89美元的康养服务？Joice 对此充满信心",
+      "title_en": "Longevity care for $89 a month? Joice bets on it",
+      "url": "https://longevity.technology/news/longevity-care-for-89-a-month-joice-bets-on-it",
+      "published_at": "2026-12-09T17:15:58Z",
+      "first_seen_at": "2026-12-10T03:04:11.170255Z",
+      "last_seen_at": "2026-12-10T03:04:11.170255Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
-      "longevity_score": 0.7,
-      "signal_score": 0.605,
-      "domain_score": 0.7,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
@@ -409,56 +205,7 @@
         "ai"
       ],
       "longevity_signals": [
-        "aging",
-        "anti-aging"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "ff9b9626c969b0b0cc6c59fff8c9f6deb6474bc9",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkFTbXZRaGE4VUZXMmRlblYxVi16M0VRLU80dnpnUzIwMFJ5cUdtSXF1bXlfTm84ZjJPWVFhU1VBUWVGUDNxN1JpTlhaYUlOcU5XcFl5cWdQQm1oWUlKaGR5MUlka0UtMjBtS1ZKTTN2ZWc1dzJGUFpMeVJzOWpYakhuNXh1b2ZTZi1Ub0pWTEhrRVZ4UEdHYll6NFdPWGYwdHgzdHZna1NlM05yS2hqcw?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · Brain Age",
-      "source_type": "news",
-      "title": "Alzai Health (TSXV:ALZI) Develops An AI Model For All-Cause Dementia - Kalkine Media",
-      "title_zh": "Alzai Health（TSXV：ALZI）开发用于所有原因性失智症的AI模型 - Kalkine Media",
-      "title_en": "Alzai Health (TSXV:ALZI) Develops An AI Model For All-Cause Dementia - Kalkine Media",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkFTbXZRaGE4VUZXMmRlblYxVi16M0VRLU80dnpnUzIwMFJ5cUdtSXF1bXlfTm84ZjJPWVFhU1VBUWVGUDNxN1JpTlhaYUlOcU5XcFl5cWdQQm1oWUlKaGR5MUlka0UtMjBtS1ZKTTN2ZWc1dzJGUFpMeVJzOWpYakhuNXh1b2ZTZi1Ub0pWTEhrRVZ4UEdHYll6NFdPWGYwdHgzdHZna1NlM05yS2hqcw?oc=5",
-      "published_at": "2026-12-08T20:13:00Z",
-      "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": true,
-      "ai_score": 0.7,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.595,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai",
-        "ai model"
-      ],
-      "longevity_signals": [
-        "dementia"
+        "longevity"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
@@ -565,53 +312,6 @@
       "biological_context_signals": [
         "cellular"
       ]
-    },
-    {
-      "id": "b55c215f2400acd02a7e1dfdb3c77d68c938df04",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGZIS3hQSk9mWERORVpkRC1TY3BqYVlITi1tOTQwNlMyaEpWY29RMEZJQUc0N1h1aHkyTW1FNXNOZUFkaDN6b3RSWnQweEt1T1lIZ1llZVBvRGl3b2pfRWJJUmxyMlBDSjIwbE1RSUJ5Um9yYWZmNTM3R3N4UzFnNklYdkxycExBQktSWjJUUlJmd2tLaGh2UzBmX1RDc2YxdUFJR01zMGxGMzhZTXpF?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "NASA's Perseverance Breaks Mars Distance Record as Curiosity Nears 5,112-Sol Longevity Mark - MLQ.ai",
-      "title_zh": "NASA的“毅力号”打破了火星行驶里程纪录，而“好奇号”即将达到5112个火星日的寿命里程碑 - MLQ.ai",
-      "title_en": "NASA's Perseverance Breaks Mars Distance Record as Curiosity Nears 5,112-Sol Longevity Mark - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGZIS3hQSk9mWERORVpkRC1TY3BqYVlITi1tOTQwNlMyaEpWY29RMEZJQUc0N1h1aHkyTW1FNXNOZUFkaDN6b3RSWnQweEt1T1lIZ1llZVBvRGl3b2pfRWJJUmxyMlBDSjIwbE1RSUJ5Um9yYWZmNTM3R3N4UzFnNklYdkxycExBQktSWjJUUlJmd2tLaGh2UzBmX1RDc2YxdUFJR01zMGxGMzhZTXpF?oc=5",
-      "published_at": "2026-12-08T20:27:07Z",
-      "first_seen_at": "2026-12-09T00:09:53.036645Z",
-      "last_seen_at": "2026-12-09T00:09:53.036645Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
     }
   ],
   "relevant_data_url": "data/latest-relevant.json",
