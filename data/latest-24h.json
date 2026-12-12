@@ -1,117 +1,117 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-12T03:23:39.556567Z",
+  "generated_at": "2026-12-12T19:41:06.003480Z",
   "window_hours": 24,
   "total_items": 1,
-  "total_items_raw": 21,
-  "total_items_all_mode": 21,
-  "archive_total": 1603,
+  "total_items_raw": 38,
+  "total_items_all_mode": 38,
+  "archive_total": 1657,
   "site_count": 1,
   "source_count": 1,
   "site_stats": [
     {
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
       "count": 1,
-      "raw_count": 21
+      "raw_count": 31
     }
   ],
   "items": [
     {
-      "id": "52d00150499ff160ede2210cf67e33a73259dc39",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMingFBVV95cUxNSkhLM29acU5zaTVWbXlqTmNOT3d2YmphQ2lROFRaTDZ6X1B1NFJUekREdDlPQTRUdTJxVGlJczhIOTJIOVFBTlZHNGdLWnEycGN6TzEwYkdMSkhRYjNPTDFJTnB5ZXo3cHlwcWVMOU1Gbk15RDZDVXFjZTM4NGtwR09xNUVfQXNnakJpZFhveDVaaERKTUE1RW1GUmM3dw?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "JAMA study links erratic sleep and activity to double dementia risk - MLQ.ai",
-      "title_zh": "JAMA研究将睡眠和活动不规律与痴呆风险翻倍联系起来 - MLQ.ai",
-      "title_en": "JAMA study links erratic sleep and activity to double dementia risk - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSkhLM29acU5zaTVWbXlqTmNOT3d2YmphQ2lROFRaTDZ6X1B1NFJUekREdDlPQTRUdTJxVGlJczhIOTJIOVFBTlZHNGdLWnEycGN6TzEwYkdMSkhRYjNPTDFJTnB5ZXo3cHlwcWVMOU1Gbk15RDZDVXFjZTM4NGtwR09xNUVfQXNnakJpZFhveDVaaERKTUE1RW1GUmM3dw?oc=5",
-      "published_at": "2026-12-11T16:45:18Z",
-      "first_seen_at": "2026-12-12T03:23:39.556567Z",
-      "last_seen_at": "2026-12-12T03:23:39.556567Z",
+      "id": "5c6e29fa8cf74440b21dd13c6ca42e95dcdaa38e",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13856028",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Editorial: Perioperative optimisation in elderly orthopaedic patients: role of sarcopenia, nutrition, and risk prediction",
+      "title_zh": "社论：老年骨科患者的围手术期优化：肌少症、营养和风险预测的作用",
+      "title_en": "Editorial: Perioperative optimisation in elderly orthopaedic patients: role of sarcopenia, nutrition, and risk prediction",
+      "url": "https://europepmc.org/article/MED/PMC13856028",
+      "published_at": "2026-12-12T00:00:00Z",
+      "first_seen_at": "2026-12-12T19:41:06.003480Z",
+      "last_seen_at": "2026-12-12T19:41:06.003480Z",
       "ai_is_related": true,
-      "ai_score": 0.59,
+      "ai_score": 0.65,
       "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
+      "longevity_score": 0.66,
+      "signal_score": 0.718,
+      "domain_score": 0.66,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
       "topics": [
-        "neurodegeneration"
+        "ai_longevity"
       ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "human",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [],
       "relevance_reason": "matched_ai_and_longevity_signals",
       "ai_signals": [
-        "ai"
+        "risk prediction"
       ],
       "longevity_signals": [
-        "dementia"
+        "sarcopenia"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
-      "biological_context_signals": []
+      "biological_context_signals": [
+        "patients",
+        "sarcopenia"
+      ]
     }
   ],
   "items_ai": [
     {
-      "id": "52d00150499ff160ede2210cf67e33a73259dc39",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMingFBVV95cUxNSkhLM29acU5zaTVWbXlqTmNOT3d2YmphQ2lROFRaTDZ6X1B1NFJUekREdDlPQTRUdTJxVGlJczhIOTJIOVFBTlZHNGdLWnEycGN6TzEwYkdMSkhRYjNPTDFJTnB5ZXo3cHlwcWVMOU1Gbk15RDZDVXFjZTM4NGtwR09xNUVfQXNnakJpZFhveDVaaERKTUE1RW1GUmM3dw?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "JAMA study links erratic sleep and activity to double dementia risk - MLQ.ai",
-      "title_zh": "JAMA研究将睡眠和活动不规律与痴呆风险翻倍联系起来 - MLQ.ai",
-      "title_en": "JAMA study links erratic sleep and activity to double dementia risk - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSkhLM29acU5zaTVWbXlqTmNOT3d2YmphQ2lROFRaTDZ6X1B1NFJUekREdDlPQTRUdTJxVGlJczhIOTJIOVFBTlZHNGdLWnEycGN6TzEwYkdMSkhRYjNPTDFJTnB5ZXo3cHlwcWVMOU1Gbk15RDZDVXFjZTM4NGtwR09xNUVfQXNnakJpZFhveDVaaERKTUE1RW1GUmM3dw?oc=5",
-      "published_at": "2026-12-11T16:45:18Z",
-      "first_seen_at": "2026-12-12T03:23:39.556567Z",
-      "last_seen_at": "2026-12-12T03:23:39.556567Z",
+      "id": "5c6e29fa8cf74440b21dd13c6ca42e95dcdaa38e",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13856028",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Editorial: Perioperative optimisation in elderly orthopaedic patients: role of sarcopenia, nutrition, and risk prediction",
+      "title_zh": "社论：老年骨科患者的围手术期优化：肌少症、营养和风险预测的作用",
+      "title_en": "Editorial: Perioperative optimisation in elderly orthopaedic patients: role of sarcopenia, nutrition, and risk prediction",
+      "url": "https://europepmc.org/article/MED/PMC13856028",
+      "published_at": "2026-12-12T00:00:00Z",
+      "first_seen_at": "2026-12-12T19:41:06.003480Z",
+      "last_seen_at": "2026-12-12T19:41:06.003480Z",
       "ai_is_related": true,
-      "ai_score": 0.59,
+      "ai_score": 0.65,
       "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
+      "longevity_score": 0.66,
+      "signal_score": 0.718,
+      "domain_score": 0.66,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
       "topics": [
-        "neurodegeneration"
+        "ai_longevity"
       ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "human",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [],
       "relevance_reason": "matched_ai_and_longevity_signals",
       "ai_signals": [
-        "ai"
+        "risk prediction"
       ],
       "longevity_signals": [
-        "dementia"
+        "sarcopenia"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
-      "biological_context_signals": []
+      "biological_context_signals": [
+        "patients",
+        "sarcopenia"
+      ]
     }
   ],
   "relevant_data_url": "data/latest-relevant.json",
