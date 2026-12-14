@@ -1,23 +1,176 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-14T00:55:55.502890Z",
+  "generated_at": "2026-12-14T15:39:54.783093Z",
   "window_hours": 24,
-  "total_items": 3,
-  "total_items_raw": 196,
-  "total_items_all_mode": 196,
-  "archive_total": 2007,
-  "site_count": 1,
-  "source_count": 2,
+  "total_items": 5,
+  "total_items_raw": 233,
+  "total_items_all_mode": 233,
+  "archive_total": 2105,
+  "site_count": 2,
+  "source_count": 4,
   "site_stats": [
     {
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "count": 3,
-      "raw_count": 7
+      "count": 4,
+      "raw_count": 17
+    },
+    {
+      "site_id": "github_projects",
+      "site_name": "GitHub 研究项目",
+      "count": 1,
+      "raw_count": 1
     }
   ],
   "items": [
     {
+      "id": "70d140a21de09a647172ca91b8ab3cb6cafc0204",
+      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/another-aging-clock-based-on-retinal-images",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Fight Aging!",
+      "source_type": "news",
+      "title": "Another Aging Clock Based on Retinal Images",
+      "title_zh": "另一种基于视网膜图像的老化时钟",
+      "title_en": "Another Aging Clock Based on Retinal Images",
+      "url": "https://www.fightaging.org/archives/2026/12/another-aging-clock-based-on-retinal-images",
+      "published_at": "2026-12-14T11:11:26Z",
+      "first_seen_at": "2026-12-14T15:39:54.783093Z",
+      "last_seen_at": "2026-12-14T15:39:54.783093Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "longevity_is_related": true,
+      "longevity_score": 0.8,
+      "signal_score": 0.681,
+      "domain_score": 0.8,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "aging_clock",
+        "digital_biomarker"
+      ],
+      "primary_topic": "aging_clock",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "algorithm",
+        "machine learning"
+      ],
+      "longevity_signals": [
+        "age-related",
+        "aging",
+        "aging clock"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "disease"
+      ]
+    },
+    {
+      "id": "30a111b989c0cc818689dbd89a8ec5652515e19e",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0hCbm1FdUF6NUxxcHpQSVBmVTYtWlQxdXJiMnRWUG1faTl2Z1hqR1NwSlJET3ZkeFdYdHZzLVExaXBSVlQ5aS1jM1h5S2lVdGQyU2lOZTRXZEk0Z000RFBUR05rSFdXV2JXLVByQnNOOVlnX21rSzRzSEd3SE5WRDhqUVZzenBCc0JoVWZ1NlV4REJQQUJWbXFXNEVEZlNS?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · Brain Age",
+      "source_type": "news",
+      "title": "AI audit under $100 flags reused images in 17 top Alzheimer's labs - Dealroom",
+      "title_zh": "一项费用不到100美元的人工智能审计发现17家顶级阿尔茨海默病实验室存在重复使用图像的情况 - Dealroom",
+      "title_en": "AI audit under $100 flags reused images in 17 top Alzheimer's labs - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0hCbm1FdUF6NUxxcHpQSVBmVTYtWlQxdXJiMnRWUG1faTl2Z1hqR1NwSlJET3ZkeFdYdHZzLVExaXBSVlQ5aS1jM1h5S2lVdGQyU2lOZTRXZEk0Z000RFBUR05rSFdXV2JXLVByQnNOOVlnX21rSzRzSEd3SE5WRDhqUVZzenBCc0JoVWZ1NlV4REJQQUJWbXFXNEVEZlNS?oc=5",
+      "published_at": "2026-12-14T08:56:31Z",
+      "first_seen_at": "2026-12-14T15:39:54.783093Z",
+      "last_seen_at": "2026-12-14T15:39:54.783093Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "e764cee10aa18ec5f18f11aad996a38eeb497101",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Wb2JUQjhDSlBfSVZtc0RfcHpkS1FoU09HUmVQSGpQSWZHN2dpdWNzNXNnU0tRLVVrS0J3b3pyOW5QV00zdjNfNGg0NjE2Tk1VYndVdmFn?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "JLK Secures Key AI Patent for Alzheimer’s Treatment Management - 뉴스1",
+      "title_zh": "JLK获得阿尔茨海默病治疗管理关键人工智能专利 - 뉴스1",
+      "title_en": "JLK Secures Key AI Patent for Alzheimer’s Treatment Management - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Wb2JUQjhDSlBfSVZtc0RfcHpkS1FoU09HUmVQSGpQSWZHN2dpdWNzNXNnU0tRLVVrS0J3b3pyOW5QV00zdjNfNGg0NjE2Tk1VYndVdmFn?oc=5",
+      "published_at": "2026-12-14T03:55:55Z",
+      "first_seen_at": "2026-12-14T15:39:54.783093Z",
+      "last_seen_at": "2026-12-14T15:39:54.783093Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
       "id": "37babd66c31cd4b31c49db8a9b835c5d6143ec31",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb2U4Qm9RQUxEYnh1WTZtSHF1bVpBS2hlRFU3eGQ0ZFdNWkZsRm5wZ3IzT1pIOW9OSU9LYU1uMTdjVm81OW1DWDJDNWdpVGFpODlaTGlzNFNpTC02YzVrWmFwbDdUYVdZQnljT0dLSkxMcmxTaE53Qm9ZbmVLYndIVy1SZzRqVVFLQXpuU0NWQ0V1a1Nwc0FMQThKeTdTWGpjbWVIZjNQeDBuY1huREYwN245dVVoWDZia3dQSkRVUU1zUTU4VkNaUUFDWmhzaE1TQW1FdkJHZTh3OUlSR2JFOGt6Yw?oc=5",
       "site_id": "official_rss",
@@ -30,7 +183,7 @@
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb2U4Qm9RQUxEYnh1WTZtSHF1bVpBS2hlRFU3eGQ0ZFdNWkZsRm5wZ3IzT1pIOW9OSU9LYU1uMTdjVm81OW1DWDJDNWdpVGFpODlaTGlzNFNpTC02YzVrWmFwbDdUYVdZQnljT0dLSkxMcmxTaE53Qm9ZbmVLYndIVy1SZzRqVVFLQXpuU0NWQ0V1a1Nwc0FMQThKeTdTWGpjbWVIZjNQeDBuY1huREYwN245dVVoWDZia3dQSkRVUU1zUTU4VkNaUUFDWmhzaE1TQW1FdkJHZTh3OUlSR2JFOGt6Yw?oc=5",
       "published_at": "2026-12-13T19:10:42Z",
       "first_seen_at": "2026-12-14T00:55:55.502890Z",
-      "last_seen_at": "2026-12-14T00:55:55.502890Z",
+      "last_seen_at": "2026-12-14T15:39:54.783093Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -65,102 +218,203 @@
       "biological_context_signals": []
     },
     {
-      "id": "955dc0a4b14f5754d7d26a0005aa03b8a7a11d60",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMigwFBVV95cUxQbE5NUm16ZTdJaUJGQXBrUjFyd2F5UDdGQzBmNXJkeEdCUEpIdHJ2VFlDN3ZxbVRCbUtwN2tqQkJNUlFWRlNFeXNHdVBCbnhNbVlSNEtYQjAxN3pHeFdZX2M2WHdlbE1NMTZFQlNuajZXZ1VmaklpUUlmTVBONmZNbVJTQQ?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "AI Screened 86,000 Alzheimer’s Figures for Under $100 - FourWeekMBA",
-      "title_zh": "人工智能以不到100美元的成本筛查了86,000例阿尔茨海默病病例 - FourWeekMBA",
-      "title_en": "AI Screened 86,000 Alzheimer’s Figures for Under $100 - FourWeekMBA",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbE5NUm16ZTdJaUJGQXBrUjFyd2F5UDdGQzBmNXJkeEdCUEpIdHJ2VFlDN3ZxbVRCbUtwN2tqQkJNUlFWRlNFeXNHdVBCbnhNbVlSNEtYQjAxN3pHeFdZX2M2WHdlbE1NMTZFQlNuajZXZ1VmaklpUUlmTVBONmZNbVJTQQ?oc=5",
-      "published_at": "2026-12-13T14:30:48Z",
-      "first_seen_at": "2026-12-14T00:55:55.502890Z",
-      "last_seen_at": "2026-12-14T00:55:55.502890Z",
+      "id": "26a46ff01a7e4f3d4b132056cc59f4706edb4beb",
+      "canonical_key": "repo:dayyappadu/brain-age-estimation-openbhb",
+      "site_id": "github_projects",
+      "site_name": "GitHub 研究项目",
+      "source": "dayyappadu/brain-age-estimation-openbhb",
+      "source_type": "project",
+      "title": "dayyappadu/brain-age-estimation-openbhb: Deep Learning-Based Brain Age Estimation Using OpenBHB T1-Weighted MRI: Comparative Evaluation of Six 3D Deep Learning Architectures.",
+      "title_zh": "dayyappadu/brain-age-estimation-openbhb：使用OpenBHB T1加权MRI的基于深度学习的大脑年龄估算：六种3D深度学习架构的比较评估。",
+      "title_en": "dayyappadu/brain-age-estimation-openbhb: Deep Learning-Based Brain Age Estimation Using OpenBHB T1-Weighted MRI: Comparative Evaluation of Six 3D Deep Learning Architectures.",
+      "url": "https://github.com/dayyappadu/brain-age-estimation-openbhb",
+      "published_at": "2026-12-14T15:18:01Z",
+      "first_seen_at": "2026-12-14T15:39:54.783093Z",
+      "last_seen_at": "2026-12-14T15:39:54.783093Z",
       "ai_is_related": true,
-      "ai_score": 0.59,
+      "ai_score": 0.56,
       "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
+      "longevity_score": 0.57,
+      "signal_score": 0.524,
+      "domain_score": 0.57,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
       "topics": [
-        "neurodegeneration"
+        "aging_clock",
+        "neurodegeneration",
+        "research_tool"
       ],
-      "primary_topic": "neurodegeneration",
+      "primary_topic": "aging_clock",
       "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
+      "publication_stage": "software_project",
+      "evidence_type": "project",
+      "risk_flags": [],
       "relevance_reason": "matched_ai_and_longevity_signals",
       "ai_signals": [
-        "ai"
+        "deep learning"
       ],
       "longevity_signals": [
-        "alzheimer"
+        "brain age"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "0222985a92e8da3b63228dff0b095e89b87cb068",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMikgFBVV95cUxPMVVkMTBBMU5BMGM2TlJvZWVXcEduZmk1UDhJU3ZiYnZHT2NrWGtDeUkwdHB5UlZNbUZ5dUV0Q0psdmEydUZXR0tkMDI3bjJqaUxSUGpSb3FFWGR5ZDZ0bEtLZFBiRVJzdkZnM3FPelQ3NTBfdk5wZWs1OUJuVFpwS0Z1UnFJZk5DaGJtM3kyTnRSdw?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · Brain Age",
-      "source_type": "news",
-      "title": "$100 AI audit flags reused figures in 17 top Alzheimer's labs - MLQ.ai",
-      "title_zh": "100美元的AI审计在17家顶级阿尔茨海默病实验室中发现了重复使用的图像 - MLQ.ai",
-      "title_en": "$100 AI audit flags reused figures in 17 top Alzheimer's labs - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMVVkMTBBMU5BMGM2TlJvZWVXcEduZmk1UDhJU3ZiYnZHT2NrWGtDeUkwdHB5UlZNbUZ5dUV0Q0psdmEydUZXR0tkMDI3bjJqaUxSUGpSb3FFWGR5ZDZ0bEtLZFBiRVJzdkZnM3FPelQ3NTBfdk5wZWs1OUJuVFpwS0Z1UnFJZk5DaGJtM3kyTnRSdw?oc=5",
-      "published_at": "2026-12-13T06:47:38Z",
-      "first_seen_at": "2026-12-13T08:35:20.214075Z",
-      "last_seen_at": "2026-12-14T00:55:55.502890Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "alzheimer"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
+      "biological_context_signals": [
+        "brain"
+      ]
     }
   ],
   "items_ai": [
     {
+      "id": "70d140a21de09a647172ca91b8ab3cb6cafc0204",
+      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/another-aging-clock-based-on-retinal-images",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Fight Aging!",
+      "source_type": "news",
+      "title": "Another Aging Clock Based on Retinal Images",
+      "title_zh": "另一种基于视网膜图像的老化时钟",
+      "title_en": "Another Aging Clock Based on Retinal Images",
+      "url": "https://www.fightaging.org/archives/2026/12/another-aging-clock-based-on-retinal-images",
+      "published_at": "2026-12-14T11:11:26Z",
+      "first_seen_at": "2026-12-14T15:39:54.783093Z",
+      "last_seen_at": "2026-12-14T15:39:54.783093Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "longevity_is_related": true,
+      "longevity_score": 0.8,
+      "signal_score": 0.681,
+      "domain_score": 0.8,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "aging_clock",
+        "digital_biomarker"
+      ],
+      "primary_topic": "aging_clock",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "algorithm",
+        "machine learning"
+      ],
+      "longevity_signals": [
+        "age-related",
+        "aging",
+        "aging clock"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "disease"
+      ]
+    },
+    {
+      "id": "30a111b989c0cc818689dbd89a8ec5652515e19e",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0hCbm1FdUF6NUxxcHpQSVBmVTYtWlQxdXJiMnRWUG1faTl2Z1hqR1NwSlJET3ZkeFdYdHZzLVExaXBSVlQ5aS1jM1h5S2lVdGQyU2lOZTRXZEk0Z000RFBUR05rSFdXV2JXLVByQnNOOVlnX21rSzRzSEd3SE5WRDhqUVZzenBCc0JoVWZ1NlV4REJQQUJWbXFXNEVEZlNS?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · Brain Age",
+      "source_type": "news",
+      "title": "AI audit under $100 flags reused images in 17 top Alzheimer's labs - Dealroom",
+      "title_zh": "一项费用不到100美元的人工智能审计发现17家顶级阿尔茨海默病实验室存在重复使用图像的情况 - Dealroom",
+      "title_en": "AI audit under $100 flags reused images in 17 top Alzheimer's labs - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0hCbm1FdUF6NUxxcHpQSVBmVTYtWlQxdXJiMnRWUG1faTl2Z1hqR1NwSlJET3ZkeFdYdHZzLVExaXBSVlQ5aS1jM1h5S2lVdGQyU2lOZTRXZEk0Z000RFBUR05rSFdXV2JXLVByQnNOOVlnX21rSzRzSEd3SE5WRDhqUVZzenBCc0JoVWZ1NlV4REJQQUJWbXFXNEVEZlNS?oc=5",
+      "published_at": "2026-12-14T08:56:31Z",
+      "first_seen_at": "2026-12-14T15:39:54.783093Z",
+      "last_seen_at": "2026-12-14T15:39:54.783093Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "e764cee10aa18ec5f18f11aad996a38eeb497101",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Wb2JUQjhDSlBfSVZtc0RfcHpkS1FoU09HUmVQSGpQSWZHN2dpdWNzNXNnU0tRLVVrS0J3b3pyOW5QV00zdjNfNGg0NjE2Tk1VYndVdmFn?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "JLK Secures Key AI Patent for Alzheimer’s Treatment Management - 뉴스1",
+      "title_zh": "JLK获得阿尔茨海默病治疗管理关键人工智能专利 - 뉴스1",
+      "title_en": "JLK Secures Key AI Patent for Alzheimer’s Treatment Management - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Wb2JUQjhDSlBfSVZtc0RfcHpkS1FoU09HUmVQSGpQSWZHN2dpdWNzNXNnU0tRLVVrS0J3b3pyOW5QV00zdjNfNGg0NjE2Tk1VYndVdmFn?oc=5",
+      "published_at": "2026-12-14T03:55:55Z",
+      "first_seen_at": "2026-12-14T15:39:54.783093Z",
+      "last_seen_at": "2026-12-14T15:39:54.783093Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
       "id": "37babd66c31cd4b31c49db8a9b835c5d6143ec31",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb2U4Qm9RQUxEYnh1WTZtSHF1bVpBS2hlRFU3eGQ0ZFdNWkZsRm5wZ3IzT1pIOW9OSU9LYU1uMTdjVm81OW1DWDJDNWdpVGFpODlaTGlzNFNpTC02YzVrWmFwbDdUYVdZQnljT0dLSkxMcmxTaE53Qm9ZbmVLYndIVy1SZzRqVVFLQXpuU0NWQ0V1a1Nwc0FMQThKeTdTWGpjbWVIZjNQeDBuY1huREYwN245dVVoWDZia3dQSkRVUU1zUTU4VkNaUUFDWmhzaE1TQW1FdkJHZTh3OUlSR2JFOGt6Yw?oc=5",
       "site_id": "official_rss",
@@ -173,7 +427,7 @@
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb2U4Qm9RQUxEYnh1WTZtSHF1bVpBS2hlRFU3eGQ0ZFdNWkZsRm5wZ3IzT1pIOW9OSU9LYU1uMTdjVm81OW1DWDJDNWdpVGFpODlaTGlzNFNpTC02YzVrWmFwbDdUYVdZQnljT0dLSkxMcmxTaE53Qm9ZbmVLYndIVy1SZzRqVVFLQXpuU0NWQ0V1a1Nwc0FMQThKeTdTWGpjbWVIZjNQeDBuY1huREYwN245dVVoWDZia3dQSkRVUU1zUTU4VkNaUUFDWmhzaE1TQW1FdkJHZTh3OUlSR2JFOGt6Yw?oc=5",
       "published_at": "2026-12-13T19:10:42Z",
       "first_seen_at": "2026-12-14T00:55:55.502890Z",
-      "last_seen_at": "2026-12-14T00:55:55.502890Z",
+      "last_seen_at": "2026-12-14T15:39:54.783093Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -208,98 +462,52 @@
       "biological_context_signals": []
     },
     {
-      "id": "955dc0a4b14f5754d7d26a0005aa03b8a7a11d60",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMigwFBVV95cUxQbE5NUm16ZTdJaUJGQXBrUjFyd2F5UDdGQzBmNXJkeEdCUEpIdHJ2VFlDN3ZxbVRCbUtwN2tqQkJNUlFWRlNFeXNHdVBCbnhNbVlSNEtYQjAxN3pHeFdZX2M2WHdlbE1NMTZFQlNuajZXZ1VmaklpUUlmTVBONmZNbVJTQQ?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "AI Screened 86,000 Alzheimer’s Figures for Under $100 - FourWeekMBA",
-      "title_zh": "人工智能以不到100美元的成本筛查了86,000例阿尔茨海默病病例 - FourWeekMBA",
-      "title_en": "AI Screened 86,000 Alzheimer’s Figures for Under $100 - FourWeekMBA",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbE5NUm16ZTdJaUJGQXBrUjFyd2F5UDdGQzBmNXJkeEdCUEpIdHJ2VFlDN3ZxbVRCbUtwN2tqQkJNUlFWRlNFeXNHdVBCbnhNbVlSNEtYQjAxN3pHeFdZX2M2WHdlbE1NMTZFQlNuajZXZ1VmaklpUUlmTVBONmZNbVJTQQ?oc=5",
-      "published_at": "2026-12-13T14:30:48Z",
-      "first_seen_at": "2026-12-14T00:55:55.502890Z",
-      "last_seen_at": "2026-12-14T00:55:55.502890Z",
+      "id": "26a46ff01a7e4f3d4b132056cc59f4706edb4beb",
+      "canonical_key": "repo:dayyappadu/brain-age-estimation-openbhb",
+      "site_id": "github_projects",
+      "site_name": "GitHub 研究项目",
+      "source": "dayyappadu/brain-age-estimation-openbhb",
+      "source_type": "project",
+      "title": "dayyappadu/brain-age-estimation-openbhb: Deep Learning-Based Brain Age Estimation Using OpenBHB T1-Weighted MRI: Comparative Evaluation of Six 3D Deep Learning Architectures.",
+      "title_zh": "dayyappadu/brain-age-estimation-openbhb：使用OpenBHB T1加权MRI的基于深度学习的大脑年龄估算：六种3D深度学习架构的比较评估。",
+      "title_en": "dayyappadu/brain-age-estimation-openbhb: Deep Learning-Based Brain Age Estimation Using OpenBHB T1-Weighted MRI: Comparative Evaluation of Six 3D Deep Learning Architectures.",
+      "url": "https://github.com/dayyappadu/brain-age-estimation-openbhb",
+      "published_at": "2026-12-14T15:18:01Z",
+      "first_seen_at": "2026-12-14T15:39:54.783093Z",
+      "last_seen_at": "2026-12-14T15:39:54.783093Z",
       "ai_is_related": true,
-      "ai_score": 0.59,
+      "ai_score": 0.56,
       "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
+      "longevity_score": 0.57,
+      "signal_score": 0.524,
+      "domain_score": 0.57,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
       "topics": [
-        "neurodegeneration"
+        "aging_clock",
+        "neurodegeneration",
+        "research_tool"
       ],
-      "primary_topic": "neurodegeneration",
+      "primary_topic": "aging_clock",
       "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
+      "publication_stage": "software_project",
+      "evidence_type": "project",
+      "risk_flags": [],
       "relevance_reason": "matched_ai_and_longevity_signals",
       "ai_signals": [
-        "ai"
+        "deep learning"
       ],
       "longevity_signals": [
-        "alzheimer"
+        "brain age"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "0222985a92e8da3b63228dff0b095e89b87cb068",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMikgFBVV95cUxPMVVkMTBBMU5BMGM2TlJvZWVXcEduZmk1UDhJU3ZiYnZHT2NrWGtDeUkwdHB5UlZNbUZ5dUV0Q0psdmEydUZXR0tkMDI3bjJqaUxSUGpSb3FFWGR5ZDZ0bEtLZFBiRVJzdkZnM3FPelQ3NTBfdk5wZWs1OUJuVFpwS0Z1UnFJZk5DaGJtM3kyTnRSdw?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · Brain Age",
-      "source_type": "news",
-      "title": "$100 AI audit flags reused figures in 17 top Alzheimer's labs - MLQ.ai",
-      "title_zh": "100美元的AI审计在17家顶级阿尔茨海默病实验室中发现了重复使用的图像 - MLQ.ai",
-      "title_en": "$100 AI audit flags reused figures in 17 top Alzheimer's labs - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMVVkMTBBMU5BMGM2TlJvZWVXcEduZmk1UDhJU3ZiYnZHT2NrWGtDeUkwdHB5UlZNbUZ5dUV0Q0psdmEydUZXR0tkMDI3bjJqaUxSUGpSb3FFWGR5ZDZ0bEtLZFBiRVJzdkZnM3FPelQ3NTBfdk5wZWs1OUJuVFpwS0Z1UnFJZk5DaGJtM3kyTnRSdw?oc=5",
-      "published_at": "2026-12-13T06:47:38Z",
-      "first_seen_at": "2026-12-13T08:35:20.214075Z",
-      "last_seen_at": "2026-12-14T00:55:55.502890Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "alzheimer"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
+      "biological_context_signals": [
+        "brain"
+      ]
     }
   ],
   "relevant_data_url": "data/latest-relevant.json",
