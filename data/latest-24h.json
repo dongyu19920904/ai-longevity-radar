@@ -1,74 +1,72 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-16T17:58:08.595231Z",
+  "generated_at": "2026-12-17T00:06:46.705185Z",
   "window_hours": 24,
-  "total_items": 7,
-  "total_items_raw": 240,
-  "total_items_all_mode": 240,
-  "archive_total": 2549,
-  "site_count": 2,
+  "total_items": 9,
+  "total_items_raw": 499,
+  "total_items_all_mode": 499,
+  "archive_total": 2889,
+  "site_count": 1,
   "source_count": 2,
   "site_stats": [
     {
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "count": 6,
-      "raw_count": 29
-    },
-    {
-      "site_id": "europepmc",
-      "site_name": "Europe PMC",
-      "count": 1,
-      "raw_count": 7
+      "count": 9,
+      "raw_count": 30
     }
   ],
   "items": [
     {
-      "id": "14ea2b86f1169dc06177321864bbb8a5588864f5",
-      "canonical_key": "url:https://europepmc.org/article/MED/PMC13871164",
-      "site_id": "europepmc",
-      "site_name": "Europe PMC",
-      "source": "Europe PMC",
-      "source_type": "paper",
-      "title": "Subject-wise validation for trustworthy AI: an explainable transfer learning framework for Alzheimer's disease classification",
-      "title_zh": "面向可信赖人工智能的受试者层面验证：用于阿尔茨海默病分类的可解释迁移学习框架",
-      "title_en": "Subject-wise validation for trustworthy AI: an explainable transfer learning framework for Alzheimer's disease classification",
-      "url": "https://europepmc.org/article/MED/PMC13871164",
-      "published_at": "2026-12-16T00:00:00Z",
-      "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-16T17:58:08.595231Z",
+      "id": "2e0e9d9ddedcf65af396b90ba1a7d7156201836b",
+      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/herpesviruses-provoke-microglial-activation-to-impair-maintenance-of-synaptic-connections",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Fight Aging!",
+      "source_type": "news",
+      "title": "Herpesviruses Provoke Microglial Activation to Impair Maintenance of Synaptic Connections",
+      "title_zh": "疱疹病毒引起小胶质细胞激活，损害突触连接的维持",
+      "title_en": "Herpesviruses Provoke Microglial Activation to Impair Maintenance of Synaptic Connections",
+      "url": "https://www.fightaging.org/archives/2026/12/herpesviruses-provoke-microglial-activation-to-impair-maintenance-of-synaptic-connections",
+      "published_at": "2026-12-16T19:12:28Z",
+      "first_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T00:06:46.705185Z",
       "ai_is_related": true,
-      "ai_score": 0.65,
+      "ai_score": 0.59,
       "longevity_is_related": true,
-      "longevity_score": 0.66,
-      "signal_score": 0.718,
-      "domain_score": 0.66,
+      "longevity_score": 0.7,
+      "signal_score": 0.605,
+      "domain_score": 0.7,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
       "topics": [
-        "neurodegeneration"
+        "ai_longevity"
       ],
-      "primary_topic": "neurodegeneration",
+      "primary_topic": "ai_longevity",
       "study_subject": "unknown",
-      "publication_stage": "peer_review_status_unknown",
-      "evidence_type": "paper",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
       "risk_flags": [
-        "study_subject_unknown"
+        "secondary_source",
+        "not_primary_evidence"
       ],
       "relevance_reason": "matched_ai_and_longevity_signals",
       "ai_signals": [
-        "ai"
+        "neural network"
       ],
       "longevity_signals": [
-        "alzheimer"
+        "age-related",
+        "aging"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
       "biological_context_signals": [
-        "disease"
+        "brain",
+        "immune",
+        "tissue"
       ]
     },
     {
@@ -84,7 +82,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcXk2bFBod252Tnk5b296TWVEU2FEVnZYS3IxbFJkY2FQc3hPSU92QVZieDloTFd2V0h4b0Q4Wkc3dV9rcmpPY05SY3RmVkxCNnZrVGdfSzV3a0lrcm1jMkstNk9pWUdGcy1idmI0WEttVmxGNHpESEZyOE1fWjY0X2t6OU9SWkJ2UmZYLXQ1MXZNNnNTd1E?oc=5",
       "published_at": "2026-12-16T10:05:38Z",
       "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-16T17:58:08.595231Z",
+      "last_seen_at": "2026-12-17T00:06:46.705185Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
@@ -112,6 +110,53 @@
       ],
       "longevity_signals": [
         "biological age"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "7d2406c00589bd7a530cc7417e4add7358c9be5a",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMimAJBVV95cUxQQVVQTnZ4OE95ME0wbUJRYktBQ0YyNHNBY3cwOGpuT05obmdTMmxOOVNuOGpFajVQSHJmVHduRDFWR19Id1BnWU1EUEdFUjZ4RTV0cG15MUhaZUx4VURRNHJobEJBNHJHZldUemZWVVd2cEhwX3JmaWlJbmZTeXJHREpkQkh3bkhLOVpIS1ZVSlRsc08xanhMcDdWQXpDOUV5NUh0Vl9PUFowSzkwamh4RV9pZ25PcDdnUk1hZUQ0UnlRVTVFV0ItQXUwQnU3MG5RZkdsMHBLUVpoYm5DUmtxLUdmd0IxX2V5Z3VFVnNmTVVzSHRqQVF0bEFFRGdNQ24tX2ZHNGx3Mm1LU0hNLXNlY2Rvenh5VHhO?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "SBC: Q3 growth reaccelerated as AI, longevity, and global expansion build on a profitable clinic platform - TradingView",
+      "title_zh": "SBC：随着人工智能、长寿和全球扩张建立在盈利的诊所平台上，第三季度增长重新加速 - TradingView",
+      "title_en": "SBC: Q3 growth reaccelerated as AI, longevity, and global expansion build on a profitable clinic platform - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQVVQTnZ4OE95ME0wbUJRYktBQ0YyNHNBY3cwOGpuT05obmdTMmxOOVNuOGpFajVQSHJmVHduRDFWR19Id1BnWU1EUEdFUjZ4RTV0cG15MUhaZUx4VURRNHJobEJBNHJHZldUemZWVVd2cEhwX3JmaWlJbmZTeXJHREpkQkh3bkhLOVpIS1ZVSlRsc08xanhMcDdWQXpDOUV5NUh0Vl9PUFowSzkwamh4RV9pZ25PcDdnUk1hZUQ0UnlRVTVFV0ItQXUwQnU3MG5RZkdsMHBLUVpoYm5DUmtxLUdmd0IxX2V5Z3VFVnNmTVVzSHRqQVF0bEFFRGdNQ24tX2ZHNGx3Mm1LU0hNLXNlY2Rvenh5VHhO?oc=5",
+      "published_at": "2026-12-16T19:49:16Z",
+      "first_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T00:06:46.705185Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "longevity"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
@@ -169,6 +214,55 @@
       ]
     },
     {
+      "id": "2fa5989a9c183f924442f4f1ba0a262039c522e8",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMingFBVV95cUxQa0xGVU9SaGlmRHJXQS1FVVpCQWJSQmI1WENBaDh2Vll5SWM1UUcxc21zWHlDZ1RhNmNNYjNtOV85UzllUTNoU194bEVULTRXU1hialVZMlVZUzJiTzZrSFpwMWp6RzYyS09GT1lTd1VkcFZGMnphcVQycGRBWHRrbW9MR2FEbnZ6b1F1emNzUzVKRnM1b0dNeUFNQ0hEQQ?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "NovaGen Longevity and Veea Unveil Vision for a Global AI-Powered Personalized Healthcare Network - Yahoo Finance",
+      "title_zh": "NovaGen Longevity 和 Veea 公布了全球人工智能驱动的个性化医疗网络的愿景 - 雅虎财经",
+      "title_en": "NovaGen Longevity and Veea Unveil Vision for a Global AI-Powered Personalized Healthcare Network - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa0xGVU9SaGlmRHJXQS1FVVpCQWJSQmI1WENBaDh2Vll5SWM1UUcxc21zWHlDZ1RhNmNNYjNtOV85UzllUTNoU194bEVULTRXU1hialVZMlVZUzJiTzZrSFpwMWp6RzYyS09GT1lTd1VkcFZGMnphcVQycGRBWHRrbW9MR2FEbnZ6b1F1emNzUzVKRnM1b0dNeUFNQ0hEQQ?oc=5",
+      "published_at": "2026-12-16T13:30:00Z",
+      "first_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T00:06:46.705185Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "longevity"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "healthcare"
+      ]
+    },
+    {
       "id": "b0b5baf6d6f0312004a01a9c0a7d747e225d3a33",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSlN5NWZkZlE5Q0tNQ0JoeExVdFlsLVpzYkJTTFJhel9nQkViQ0x4NkFtNThuN3BxblpwUkNrdFAxcVpnb0locHhpTldaVVI3cHhvaDM3ODVKSHgwVlRwd0tWc2RLQmZXa0h4Ujk1RzhmNklySlByTktIa1RIbGpYejVCZE4xR015MW5SU1dXSUhvbW1LdGFVdWVnNENMUU5NX2t6bG1RUzE2NUNMTVVrcGk4VWJRR2g2?oc=5",
       "site_id": "official_rss",
@@ -181,7 +275,7 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSlN5NWZkZlE5Q0tNQ0JoeExVdFlsLVpzYkJTTFJhel9nQkViQ0x4NkFtNThuN3BxblpwUkNrdFAxcVpnb0locHhpTldaVVI3cHhvaDM3ODVKSHgwVlRwd0tWc2RLQmZXa0h4Ujk1RzhmNklySlByTktIa1RIbGpYejVCZE4xR015MW5SU1dXSUhvbW1LdGFVdWVnNENMUU5NX2t6bG1RUzE2NUNMTVVrcGk4VWJRR2g2?oc=5",
       "published_at": "2026-12-16T12:00:00Z",
       "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-16T17:58:08.595231Z",
+      "last_seen_at": "2026-12-17T00:06:46.705185Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -228,7 +322,7 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaEhqMGxVMVl3NjJ2cVJCbFVsM085cURfTlNEby1vNGx6U0w3UktsVGFGTG1IQzdGeWpvUmxRZk51a2o4aDY5cTZMQkpPUFlZbFNmRTU1WlQ3X0VIYzJFTnJCbjZBb2hvVGtTRHI1Rk9Zb3NSZzNaZERTTkczTUxmSVJrcHRmOTA4ZkhlZnNlMVNSQmh0WllDN0tQd3pCQWNqbjdWU3NDS19odDRWZVg0b0t3cEVHR3p0aUh5UDhPS1RYU09KWnZjTW9aMFJXdDFSV2V4czE5MENXbXo1RFc2UUJyaG1DeUFuOThWZjlUc24xM2FXbTY4NVZn?oc=5",
       "published_at": "2026-12-16T11:42:04Z",
       "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-16T17:58:08.595231Z",
+      "last_seen_at": "2026-12-17T00:06:46.705185Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -275,7 +369,7 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV3hTQ0ppS1JOVW9odExzUjBDZk8tUmFkUFdKcnpPSzM0cWRaZkJpakNjZlgyWmZQOXlhZUNsSkl2Sm1nek04YlkwUGZSQ2FSamVzaml1WkU4TVVYd2E5bXpFMDJBSlliaE9iazQ2SkJKU3RWekxrU1h0WTNBT0p1RkZoMjBTSXR1UFEtbVRyc0c3RzNLWUJxM3ZnaDhOU0l3UVlRQm50WENkbW1iRDBqZG5Iejg?oc=5",
       "published_at": "2026-12-16T11:09:10Z",
       "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-16T17:58:08.595231Z",
+      "last_seen_at": "2026-12-17T00:06:46.705185Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -361,51 +455,55 @@
   ],
   "items_ai": [
     {
-      "id": "14ea2b86f1169dc06177321864bbb8a5588864f5",
-      "canonical_key": "url:https://europepmc.org/article/MED/PMC13871164",
-      "site_id": "europepmc",
-      "site_name": "Europe PMC",
-      "source": "Europe PMC",
-      "source_type": "paper",
-      "title": "Subject-wise validation for trustworthy AI: an explainable transfer learning framework for Alzheimer's disease classification",
-      "title_zh": "面向可信赖人工智能的受试者层面验证：用于阿尔茨海默病分类的可解释迁移学习框架",
-      "title_en": "Subject-wise validation for trustworthy AI: an explainable transfer learning framework for Alzheimer's disease classification",
-      "url": "https://europepmc.org/article/MED/PMC13871164",
-      "published_at": "2026-12-16T00:00:00Z",
-      "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-16T17:58:08.595231Z",
+      "id": "2e0e9d9ddedcf65af396b90ba1a7d7156201836b",
+      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/herpesviruses-provoke-microglial-activation-to-impair-maintenance-of-synaptic-connections",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Fight Aging!",
+      "source_type": "news",
+      "title": "Herpesviruses Provoke Microglial Activation to Impair Maintenance of Synaptic Connections",
+      "title_zh": "疱疹病毒引起小胶质细胞激活，损害突触连接的维持",
+      "title_en": "Herpesviruses Provoke Microglial Activation to Impair Maintenance of Synaptic Connections",
+      "url": "https://www.fightaging.org/archives/2026/12/herpesviruses-provoke-microglial-activation-to-impair-maintenance-of-synaptic-connections",
+      "published_at": "2026-12-16T19:12:28Z",
+      "first_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T00:06:46.705185Z",
       "ai_is_related": true,
-      "ai_score": 0.65,
+      "ai_score": 0.59,
       "longevity_is_related": true,
-      "longevity_score": 0.66,
-      "signal_score": 0.718,
-      "domain_score": 0.66,
+      "longevity_score": 0.7,
+      "signal_score": 0.605,
+      "domain_score": 0.7,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
       "topics": [
-        "neurodegeneration"
+        "ai_longevity"
       ],
-      "primary_topic": "neurodegeneration",
+      "primary_topic": "ai_longevity",
       "study_subject": "unknown",
-      "publication_stage": "peer_review_status_unknown",
-      "evidence_type": "paper",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
       "risk_flags": [
-        "study_subject_unknown"
+        "secondary_source",
+        "not_primary_evidence"
       ],
       "relevance_reason": "matched_ai_and_longevity_signals",
       "ai_signals": [
-        "ai"
+        "neural network"
       ],
       "longevity_signals": [
-        "alzheimer"
+        "age-related",
+        "aging"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
       "biological_context_signals": [
-        "disease"
+        "brain",
+        "immune",
+        "tissue"
       ]
     },
     {
@@ -421,7 +519,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcXk2bFBod252Tnk5b296TWVEU2FEVnZYS3IxbFJkY2FQc3hPSU92QVZieDloTFd2V0h4b0Q4Wkc3dV9rcmpPY05SY3RmVkxCNnZrVGdfSzV3a0lrcm1jMkstNk9pWUdGcy1idmI0WEttVmxGNHpESEZyOE1fWjY0X2t6OU9SWkJ2UmZYLXQ1MXZNNnNTd1E?oc=5",
       "published_at": "2026-12-16T10:05:38Z",
       "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-16T17:58:08.595231Z",
+      "last_seen_at": "2026-12-17T00:06:46.705185Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
@@ -449,6 +547,53 @@
       ],
       "longevity_signals": [
         "biological age"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "7d2406c00589bd7a530cc7417e4add7358c9be5a",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMimAJBVV95cUxQQVVQTnZ4OE95ME0wbUJRYktBQ0YyNHNBY3cwOGpuT05obmdTMmxOOVNuOGpFajVQSHJmVHduRDFWR19Id1BnWU1EUEdFUjZ4RTV0cG15MUhaZUx4VURRNHJobEJBNHJHZldUemZWVVd2cEhwX3JmaWlJbmZTeXJHREpkQkh3bkhLOVpIS1ZVSlRsc08xanhMcDdWQXpDOUV5NUh0Vl9PUFowSzkwamh4RV9pZ25PcDdnUk1hZUQ0UnlRVTVFV0ItQXUwQnU3MG5RZkdsMHBLUVpoYm5DUmtxLUdmd0IxX2V5Z3VFVnNmTVVzSHRqQVF0bEFFRGdNQ24tX2ZHNGx3Mm1LU0hNLXNlY2Rvenh5VHhO?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "SBC: Q3 growth reaccelerated as AI, longevity, and global expansion build on a profitable clinic platform - TradingView",
+      "title_zh": "SBC：随着人工智能、长寿和全球扩张建立在盈利的诊所平台上，第三季度增长重新加速 - TradingView",
+      "title_en": "SBC: Q3 growth reaccelerated as AI, longevity, and global expansion build on a profitable clinic platform - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQVVQTnZ4OE95ME0wbUJRYktBQ0YyNHNBY3cwOGpuT05obmdTMmxOOVNuOGpFajVQSHJmVHduRDFWR19Id1BnWU1EUEdFUjZ4RTV0cG15MUhaZUx4VURRNHJobEJBNHJHZldUemZWVVd2cEhwX3JmaWlJbmZTeXJHREpkQkh3bkhLOVpIS1ZVSlRsc08xanhMcDdWQXpDOUV5NUh0Vl9PUFowSzkwamh4RV9pZ25PcDdnUk1hZUQ0UnlRVTVFV0ItQXUwQnU3MG5RZkdsMHBLUVpoYm5DUmtxLUdmd0IxX2V5Z3VFVnNmTVVzSHRqQVF0bEFFRGdNQ24tX2ZHNGx3Mm1LU0hNLXNlY2Rvenh5VHhO?oc=5",
+      "published_at": "2026-12-16T19:49:16Z",
+      "first_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T00:06:46.705185Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "longevity"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
@@ -506,6 +651,55 @@
       ]
     },
     {
+      "id": "2fa5989a9c183f924442f4f1ba0a262039c522e8",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMingFBVV95cUxQa0xGVU9SaGlmRHJXQS1FVVpCQWJSQmI1WENBaDh2Vll5SWM1UUcxc21zWHlDZ1RhNmNNYjNtOV85UzllUTNoU194bEVULTRXU1hialVZMlVZUzJiTzZrSFpwMWp6RzYyS09GT1lTd1VkcFZGMnphcVQycGRBWHRrbW9MR2FEbnZ6b1F1emNzUzVKRnM1b0dNeUFNQ0hEQQ?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "NovaGen Longevity and Veea Unveil Vision for a Global AI-Powered Personalized Healthcare Network - Yahoo Finance",
+      "title_zh": "NovaGen Longevity 和 Veea 公布了全球人工智能驱动的个性化医疗网络的愿景 - 雅虎财经",
+      "title_en": "NovaGen Longevity and Veea Unveil Vision for a Global AI-Powered Personalized Healthcare Network - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa0xGVU9SaGlmRHJXQS1FVVpCQWJSQmI1WENBaDh2Vll5SWM1UUcxc21zWHlDZ1RhNmNNYjNtOV85UzllUTNoU194bEVULTRXU1hialVZMlVZUzJiTzZrSFpwMWp6RzYyS09GT1lTd1VkcFZGMnphcVQycGRBWHRrbW9MR2FEbnZ6b1F1emNzUzVKRnM1b0dNeUFNQ0hEQQ?oc=5",
+      "published_at": "2026-12-16T13:30:00Z",
+      "first_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T00:06:46.705185Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "longevity"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "healthcare"
+      ]
+    },
+    {
       "id": "b0b5baf6d6f0312004a01a9c0a7d747e225d3a33",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSlN5NWZkZlE5Q0tNQ0JoeExVdFlsLVpzYkJTTFJhel9nQkViQ0x4NkFtNThuN3BxblpwUkNrdFAxcVpnb0locHhpTldaVVI3cHhvaDM3ODVKSHgwVlRwd0tWc2RLQmZXa0h4Ujk1RzhmNklySlByTktIa1RIbGpYejVCZE4xR015MW5SU1dXSUhvbW1LdGFVdWVnNENMUU5NX2t6bG1RUzE2NUNMTVVrcGk4VWJRR2g2?oc=5",
       "site_id": "official_rss",
@@ -518,7 +712,7 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSlN5NWZkZlE5Q0tNQ0JoeExVdFlsLVpzYkJTTFJhel9nQkViQ0x4NkFtNThuN3BxblpwUkNrdFAxcVpnb0locHhpTldaVVI3cHhvaDM3ODVKSHgwVlRwd0tWc2RLQmZXa0h4Ujk1RzhmNklySlByTktIa1RIbGpYejVCZE4xR015MW5SU1dXSUhvbW1LdGFVdWVnNENMUU5NX2t6bG1RUzE2NUNMTVVrcGk4VWJRR2g2?oc=5",
       "published_at": "2026-12-16T12:00:00Z",
       "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-16T17:58:08.595231Z",
+      "last_seen_at": "2026-12-17T00:06:46.705185Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -565,7 +759,7 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaEhqMGxVMVl3NjJ2cVJCbFVsM085cURfTlNEby1vNGx6U0w3UktsVGFGTG1IQzdGeWpvUmxRZk51a2o4aDY5cTZMQkpPUFlZbFNmRTU1WlQ3X0VIYzJFTnJCbjZBb2hvVGtTRHI1Rk9Zb3NSZzNaZERTTkczTUxmSVJrcHRmOTA4ZkhlZnNlMVNSQmh0WllDN0tQd3pCQWNqbjdWU3NDS19odDRWZVg0b0t3cEVHR3p0aUh5UDhPS1RYU09KWnZjTW9aMFJXdDFSV2V4czE5MENXbXo1RFc2UUJyaG1DeUFuOThWZjlUc24xM2FXbTY4NVZn?oc=5",
       "published_at": "2026-12-16T11:42:04Z",
       "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-16T17:58:08.595231Z",
+      "last_seen_at": "2026-12-17T00:06:46.705185Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -612,7 +806,7 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV3hTQ0ppS1JOVW9odExzUjBDZk8tUmFkUFdKcnpPSzM0cWRaZkJpakNjZlgyWmZQOXlhZUNsSkl2Sm1nek04YlkwUGZSQ2FSamVzaml1WkU4TVVYd2E5bXpFMDJBSlliaE9iazQ2SkJKU3RWekxrU1h0WTNBT0p1RkZoMjBTSXR1UFEtbVRyc0c3RzNLWUJxM3ZnaDhOU0l3UVlRQm50WENkbW1iRDBqZG5Iejg?oc=5",
       "published_at": "2026-12-16T11:09:10Z",
       "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-16T17:58:08.595231Z",
+      "last_seen_at": "2026-12-17T00:06:46.705185Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
