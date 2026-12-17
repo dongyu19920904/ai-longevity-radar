@@ -1,50 +1,51 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-17T18:27:01.382150Z",
+  "generated_at": "2026-12-17T22:49:04.760532Z",
   "window_hours": 24,
-  "total_items": 4,
-  "total_items_raw": 555,
-  "total_items_all_mode": 555,
-  "archive_total": 3342,
+  "total_items": 3,
+  "total_items_raw": 524,
+  "total_items_all_mode": 524,
+  "archive_total": 3447,
   "site_count": 1,
   "source_count": 3,
   "site_stats": [
     {
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "count": 4,
-      "raw_count": 30
+      "count": 3,
+      "raw_count": 29
     }
   ],
   "items": [
     {
-      "id": "2e0e9d9ddedcf65af396b90ba1a7d7156201836b",
-      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/herpesviruses-provoke-microglial-activation-to-impair-maintenance-of-synaptic-connections",
+      "id": "6b9dbfca6a1c08f208c76739e7bbb74b0bdc590f",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-ai-hospitals-drug-repurposing.html",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "source": "Fight Aging!",
+      "source": "MedicalXpress Healthy Aging",
       "source_type": "news",
-      "title": "Herpesviruses Provoke Microglial Activation to Impair Maintenance of Synaptic Connections",
-      "title_zh": "疱疹病毒引起小胶质细胞激活，损害突触连接的维持",
-      "title_en": "Herpesviruses Provoke Microglial Activation to Impair Maintenance of Synaptic Connections",
-      "url": "https://www.fightaging.org/archives/2026/12/herpesviruses-provoke-microglial-activation-to-impair-maintenance-of-synaptic-connections",
-      "published_at": "2026-12-16T19:12:28Z",
-      "first_seen_at": "2026-12-17T00:06:46.705185Z",
-      "last_seen_at": "2026-12-17T18:27:01.382150Z",
+      "title": "AI system allows hospitals to share data on drug repurposing studies",
+      "title_zh": "AI系统使医院能够共享药物再利用研究的数据",
+      "title_en": "AI system allows hospitals to share data on drug repurposing studies",
+      "url": "https://medicalxpress.com/news/2026-12-ai-hospitals-drug-repurposing.html",
+      "published_at": "2026-12-17T19:40:04Z",
+      "first_seen_at": "2026-12-17T22:49:04.760532Z",
+      "last_seen_at": "2026-12-17T22:49:04.760532Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
-      "longevity_score": 0.7,
-      "signal_score": 0.605,
-      "domain_score": 0.7,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
       "topics": [
-        "ai_longevity"
+        "neurodegeneration",
+        "clinical_trial"
       ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
+      "primary_topic": "neurodegeneration",
+      "study_subject": "human",
       "publication_stage": "secondary_report",
       "evidence_type": "news",
       "risk_flags": [
@@ -53,20 +54,24 @@
       ],
       "relevance_reason": "matched_ai_and_longevity_signals",
       "ai_signals": [
-        "neural network"
+        "ai"
       ],
       "longevity_signals": [
-        "age-related",
-        "aging"
+        "dementia"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
-      "biomedical_signals": [],
+      "biomedical_signals": [
+        "clinical trial"
+      ],
       "biological_context_signals": [
-        "brain",
-        "immune",
-        "tissue"
+        "clinical",
+        "cognitive",
+        "health",
+        "medicine",
+        "patient",
+        "patients"
       ]
     },
     {
@@ -82,7 +87,7 @@
       "url": "https://www.news-medical.net/news/20261217/Privacy-preserving-AI-framework-accelerates-drug-repurposing-research-for-dementia.aspx",
       "published_at": "2026-12-17T05:55:00Z",
       "first_seen_at": "2026-12-17T13:08:43.446335Z",
-      "last_seen_at": "2026-12-17T18:27:01.382150Z",
+      "last_seen_at": "2026-12-17T22:49:04.760532Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -138,7 +143,7 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX1lkZURnTmpybHZwMV82ZVptaXBCSkEweEJMbmJGZUxqUkw4bHZsTnAzQmhiNU4zRVJjMWVRLWRKTDRNbzVjNTY4Y0lNRWM5ZUVfR1VfWm1IU2Y2QnktcmJzc29qelUydENGUENMeEhtODI0NjBwU2JPazhlaHdPTVlIY18zbEtUV0RqbWlqdXYwUFMyX1NNcWNpUi1YSldUQ1dUZlpvWFZNZ05JaGY4dWFHTHdHYzNILUs5MWxUcmxWZUtaTkYwYmxB?oc=5",
       "published_at": "2026-12-17T05:55:00Z",
       "first_seen_at": "2026-12-17T13:08:43.446335Z",
-      "last_seen_at": "2026-12-17T18:27:01.382150Z",
+      "last_seen_at": "2026-12-17T22:49:04.760532Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -173,84 +178,38 @@
       "biological_context_signals": [
         "medical"
       ]
-    },
-    {
-      "id": "7d2406c00589bd7a530cc7417e4add7358c9be5a",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMimAJBVV95cUxQQVVQTnZ4OE95ME0wbUJRYktBQ0YyNHNBY3cwOGpuT05obmdTMmxOOVNuOGpFajVQSHJmVHduRDFWR19Id1BnWU1EUEdFUjZ4RTV0cG15MUhaZUx4VURRNHJobEJBNHJHZldUemZWVVd2cEhwX3JmaWlJbmZTeXJHREpkQkh3bkhLOVpIS1ZVSlRsc08xanhMcDdWQXpDOUV5NUh0Vl9PUFowSzkwamh4RV9pZ25PcDdnUk1hZUQ0UnlRVTVFV0ItQXUwQnU3MG5RZkdsMHBLUVpoYm5DUmtxLUdmd0IxX2V5Z3VFVnNmTVVzSHRqQVF0bEFFRGdNQ24tX2ZHNGx3Mm1LU0hNLXNlY2Rvenh5VHhO?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "SBC: Q3 growth reaccelerated as AI, longevity, and global expansion build on a profitable clinic platform - TradingView",
-      "title_zh": "SBC：随着人工智能、长寿和全球扩张建立在盈利的诊所平台上，第三季度增长重新加速 - TradingView",
-      "title_en": "SBC: Q3 growth reaccelerated as AI, longevity, and global expansion build on a profitable clinic platform - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQVVQTnZ4OE95ME0wbUJRYktBQ0YyNHNBY3cwOGpuT05obmdTMmxOOVNuOGpFajVQSHJmVHduRDFWR19Id1BnWU1EUEdFUjZ4RTV0cG15MUhaZUx4VURRNHJobEJBNHJHZldUemZWVVd2cEhwX3JmaWlJbmZTeXJHREpkQkh3bkhLOVpIS1ZVSlRsc08xanhMcDdWQXpDOUV5NUh0Vl9PUFowSzkwamh4RV9pZ25PcDdnUk1hZUQ0UnlRVTVFV0ItQXUwQnU3MG5RZkdsMHBLUVpoYm5DUmtxLUdmd0IxX2V5Z3VFVnNmTVVzSHRqQVF0bEFFRGdNQ24tX2ZHNGx3Mm1LU0hNLXNlY2Rvenh5VHhO?oc=5",
-      "published_at": "2026-12-16T19:49:16Z",
-      "first_seen_at": "2026-12-17T00:06:46.705185Z",
-      "last_seen_at": "2026-12-17T18:27:01.382150Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
     }
   ],
   "items_ai": [
     {
-      "id": "2e0e9d9ddedcf65af396b90ba1a7d7156201836b",
-      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/herpesviruses-provoke-microglial-activation-to-impair-maintenance-of-synaptic-connections",
+      "id": "6b9dbfca6a1c08f208c76739e7bbb74b0bdc590f",
+      "canonical_key": "url:https://medicalxpress.com/news/2026-12-ai-hospitals-drug-repurposing.html",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "source": "Fight Aging!",
+      "source": "MedicalXpress Healthy Aging",
       "source_type": "news",
-      "title": "Herpesviruses Provoke Microglial Activation to Impair Maintenance of Synaptic Connections",
-      "title_zh": "疱疹病毒引起小胶质细胞激活，损害突触连接的维持",
-      "title_en": "Herpesviruses Provoke Microglial Activation to Impair Maintenance of Synaptic Connections",
-      "url": "https://www.fightaging.org/archives/2026/12/herpesviruses-provoke-microglial-activation-to-impair-maintenance-of-synaptic-connections",
-      "published_at": "2026-12-16T19:12:28Z",
-      "first_seen_at": "2026-12-17T00:06:46.705185Z",
-      "last_seen_at": "2026-12-17T18:27:01.382150Z",
+      "title": "AI system allows hospitals to share data on drug repurposing studies",
+      "title_zh": "AI系统使医院能够共享药物再利用研究的数据",
+      "title_en": "AI system allows hospitals to share data on drug repurposing studies",
+      "url": "https://medicalxpress.com/news/2026-12-ai-hospitals-drug-repurposing.html",
+      "published_at": "2026-12-17T19:40:04Z",
+      "first_seen_at": "2026-12-17T22:49:04.760532Z",
+      "last_seen_at": "2026-12-17T22:49:04.760532Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
-      "longevity_score": 0.7,
-      "signal_score": 0.605,
-      "domain_score": 0.7,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
       "topics": [
-        "ai_longevity"
+        "neurodegeneration",
+        "clinical_trial"
       ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
+      "primary_topic": "neurodegeneration",
+      "study_subject": "human",
       "publication_stage": "secondary_report",
       "evidence_type": "news",
       "risk_flags": [
@@ -259,20 +218,24 @@
       ],
       "relevance_reason": "matched_ai_and_longevity_signals",
       "ai_signals": [
-        "neural network"
+        "ai"
       ],
       "longevity_signals": [
-        "age-related",
-        "aging"
+        "dementia"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
-      "biomedical_signals": [],
+      "biomedical_signals": [
+        "clinical trial"
+      ],
       "biological_context_signals": [
-        "brain",
-        "immune",
-        "tissue"
+        "clinical",
+        "cognitive",
+        "health",
+        "medicine",
+        "patient",
+        "patients"
       ]
     },
     {
@@ -288,7 +251,7 @@
       "url": "https://www.news-medical.net/news/20261217/Privacy-preserving-AI-framework-accelerates-drug-repurposing-research-for-dementia.aspx",
       "published_at": "2026-12-17T05:55:00Z",
       "first_seen_at": "2026-12-17T13:08:43.446335Z",
-      "last_seen_at": "2026-12-17T18:27:01.382150Z",
+      "last_seen_at": "2026-12-17T22:49:04.760532Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -344,7 +307,7 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX1lkZURnTmpybHZwMV82ZVptaXBCSkEweEJMbmJGZUxqUkw4bHZsTnAzQmhiNU4zRVJjMWVRLWRKTDRNbzVjNTY4Y0lNRWM5ZUVfR1VfWm1IU2Y2QnktcmJzc29qelUydENGUENMeEhtODI0NjBwU2JPazhlaHdPTVlIY18zbEtUV0RqbWlqdXYwUFMyX1NNcWNpUi1YSldUQ1dUZlpvWFZNZ05JaGY4dWFHTHdHYzNILUs5MWxUcmxWZUtaTkYwYmxB?oc=5",
       "published_at": "2026-12-17T05:55:00Z",
       "first_seen_at": "2026-12-17T13:08:43.446335Z",
-      "last_seen_at": "2026-12-17T18:27:01.382150Z",
+      "last_seen_at": "2026-12-17T22:49:04.760532Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -379,53 +342,6 @@
       "biological_context_signals": [
         "medical"
       ]
-    },
-    {
-      "id": "7d2406c00589bd7a530cc7417e4add7358c9be5a",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMimAJBVV95cUxQQVVQTnZ4OE95ME0wbUJRYktBQ0YyNHNBY3cwOGpuT05obmdTMmxOOVNuOGpFajVQSHJmVHduRDFWR19Id1BnWU1EUEdFUjZ4RTV0cG15MUhaZUx4VURRNHJobEJBNHJHZldUemZWVVd2cEhwX3JmaWlJbmZTeXJHREpkQkh3bkhLOVpIS1ZVSlRsc08xanhMcDdWQXpDOUV5NUh0Vl9PUFowSzkwamh4RV9pZ25PcDdnUk1hZUQ0UnlRVTVFV0ItQXUwQnU3MG5RZkdsMHBLUVpoYm5DUmtxLUdmd0IxX2V5Z3VFVnNmTVVzSHRqQVF0bEFFRGdNQ24tX2ZHNGx3Mm1LU0hNLXNlY2Rvenh5VHhO?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "SBC: Q3 growth reaccelerated as AI, longevity, and global expansion build on a profitable clinic platform - TradingView",
-      "title_zh": "SBC：随着人工智能、长寿和全球扩张建立在盈利的诊所平台上，第三季度增长重新加速 - TradingView",
-      "title_en": "SBC: Q3 growth reaccelerated as AI, longevity, and global expansion build on a profitable clinic platform - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQVVQTnZ4OE95ME0wbUJRYktBQ0YyNHNBY3cwOGpuT05obmdTMmxOOVNuOGpFajVQSHJmVHduRDFWR19Id1BnWU1EUEdFUjZ4RTV0cG15MUhaZUx4VURRNHJobEJBNHJHZldUemZWVVd2cEhwX3JmaWlJbmZTeXJHREpkQkh3bkhLOVpIS1ZVSlRsc08xanhMcDdWQXpDOUV5NUh0Vl9PUFowSzkwamh4RV9pZ25PcDdnUk1hZUQ0UnlRVTVFV0ItQXUwQnU3MG5RZkdsMHBLUVpoYm5DUmtxLUdmd0IxX2V5Z3VFVnNmTVVzSHRqQVF0bEFFRGdNQ24tX2ZHNGx3Mm1LU0hNLXNlY2Rvenh5VHhO?oc=5",
-      "published_at": "2026-12-16T19:49:16Z",
-      "first_seen_at": "2026-12-17T00:06:46.705185Z",
-      "last_seen_at": "2026-12-17T18:27:01.382150Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
     }
   ],
   "relevant_data_url": "data/latest-relevant.json",
