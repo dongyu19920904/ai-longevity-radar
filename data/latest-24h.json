@@ -1,19 +1,19 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-17T00:06:46.705185Z",
+  "generated_at": "2026-12-17T05:54:33.317242Z",
   "window_hours": 24,
-  "total_items": 9,
-  "total_items_raw": 499,
-  "total_items_all_mode": 499,
-  "archive_total": 2889,
+  "total_items": 8,
+  "total_items_raw": 503,
+  "total_items_all_mode": 503,
+  "archive_total": 3003,
   "site_count": 1,
   "source_count": 2,
   "site_stats": [
     {
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "count": 9,
-      "raw_count": 30
+      "count": 8,
+      "raw_count": 31
     }
   ],
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://www.fightaging.org/archives/2026/12/herpesviruses-provoke-microglial-activation-to-impair-maintenance-of-synaptic-connections",
       "published_at": "2026-12-16T19:12:28Z",
       "first_seen_at": "2026-12-17T00:06:46.705185Z",
-      "last_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T05:54:33.317242Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -82,7 +82,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcXk2bFBod252Tnk5b296TWVEU2FEVnZYS3IxbFJkY2FQc3hPSU92QVZieDloTFd2V0h4b0Q4Wkc3dV9rcmpPY05SY3RmVkxCNnZrVGdfSzV3a0lrcm1jMkstNk9pWUdGcy1idmI0WEttVmxGNHpESEZyOE1fWjY0X2t6OU9SWkJ2UmZYLXQ1MXZNNnNTd1E?oc=5",
       "published_at": "2026-12-16T10:05:38Z",
       "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T05:54:33.317242Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
@@ -130,7 +130,7 @@
       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQVVQTnZ4OE95ME0wbUJRYktBQ0YyNHNBY3cwOGpuT05obmdTMmxOOVNuOGpFajVQSHJmVHduRDFWR19Id1BnWU1EUEdFUjZ4RTV0cG15MUhaZUx4VURRNHJobEJBNHJHZldUemZWVVd2cEhwX3JmaWlJbmZTeXJHREpkQkh3bkhLOVpIS1ZVSlRsc08xanhMcDdWQXpDOUV5NUh0Vl9PUFowSzkwamh4RV9pZ25PcDdnUk1hZUQ0UnlRVTVFV0ItQXUwQnU3MG5RZkdsMHBLUVpoYm5DUmtxLUdmd0IxX2V5Z3VFVnNmTVVzSHRqQVF0bEFFRGdNQ24tX2ZHNGx3Mm1LU0hNLXNlY2Rvenh5VHhO?oc=5",
       "published_at": "2026-12-16T19:49:16Z",
       "first_seen_at": "2026-12-17T00:06:46.705185Z",
-      "last_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T05:54:33.317242Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -226,7 +226,7 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa0xGVU9SaGlmRHJXQS1FVVpCQWJSQmI1WENBaDh2Vll5SWM1UUcxc21zWHlDZ1RhNmNNYjNtOV85UzllUTNoU194bEVULTRXU1hialVZMlVZUzJiTzZrSFpwMWp6RzYyS09GT1lTd1VkcFZGMnphcVQycGRBWHRrbW9MR2FEbnZ6b1F1emNzUzVKRnM1b0dNeUFNQ0hEQQ?oc=5",
       "published_at": "2026-12-16T13:30:00Z",
       "first_seen_at": "2026-12-17T00:06:46.705185Z",
-      "last_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T05:54:33.317242Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -322,7 +322,7 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaEhqMGxVMVl3NjJ2cVJCbFVsM085cURfTlNEby1vNGx6U0w3UktsVGFGTG1IQzdGeWpvUmxRZk51a2o4aDY5cTZMQkpPUFlZbFNmRTU1WlQ3X0VIYzJFTnJCbjZBb2hvVGtTRHI1Rk9Zb3NSZzNaZERTTkczTUxmSVJrcHRmOTA4ZkhlZnNlMVNSQmh0WllDN0tQd3pCQWNqbjdWU3NDS19odDRWZVg0b0t3cEVHR3p0aUh5UDhPS1RYU09KWnZjTW9aMFJXdDFSV2V4czE5MENXbXo1RFc2UUJyaG1DeUFuOThWZjlUc24xM2FXbTY4NVZn?oc=5",
       "published_at": "2026-12-16T11:42:04Z",
       "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T05:54:33.317242Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -369,7 +369,7 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV3hTQ0ppS1JOVW9odExzUjBDZk8tUmFkUFdKcnpPSzM0cWRaZkJpakNjZlgyWmZQOXlhZUNsSkl2Sm1nek04YlkwUGZSQ2FSamVzaml1WkU4TVVYd2E5bXpFMDJBSlliaE9iazQ2SkJKU3RWekxrU1h0WTNBT0p1RkZoMjBTSXR1UFEtbVRyc0c3RzNLWUJxM3ZnaDhOU0l3UVlRQm50WENkbW1iRDBqZG5Iejg?oc=5",
       "published_at": "2026-12-16T11:09:10Z",
       "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T05:54:33.317242Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -402,55 +402,6 @@
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
       "biological_context_signals": []
-    },
-    {
-      "id": "a8ce61ea5a0286c176c375735dfbb98ab0fefed3",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcDZJZzdRdWtiV2ROQjhTUnk0czFuY0t1U1p2OFotdkhhQlZfLUhTX1pBNlpJamZVU3lONnc1RFlKYVExQmg4TUZoMUNqRUE5aE04NG1jTUdFdzFoZUJobFU0T0lUdk9nc0lDQkt3VGRxRFJsS2RDT3NFTEJGajFKUmw5V2dzem9zaUk5NTJQbl9fQ0VvNk4yNjhVV2p6aEZDbTBuQVprYlhhcnY5OExPcGhSVEdraEJBMm1ETTBDNGkzRTA5bm5TaWJudHRFeWppZ3RQMEJSNFBzUQ?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "Zhong Ji Longevity Announces Healthcare AI Platform and Healthcare AI Infrastructure Entry - TipRanks",
-      "title_zh": "中基长寿宣布推出医疗保健AI平台和医疗保健AI基础设施——TipRanks",
-      "title_en": "Zhong Ji Longevity Announces Healthcare AI Platform and Healthcare AI Infrastructure Entry - TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcDZJZzdRdWtiV2ROQjhTUnk0czFuY0t1U1p2OFotdkhhQlZfLUhTX1pBNlpJamZVU3lONnc1RFlKYVExQmg4TUZoMUNqRUE5aE04NG1jTUdFdzFoZUJobFU0T0lUdk9nc0lDQkt3VGRxRFJsS2RDT3NFTEJGajFKUmw5V2dzem9zaUk5NTJQbl9fQ0VvNk4yNjhVV2p6aEZDbTBuQVprYlhhcnY5OExPcGhSVEdraEJBMm1ETTBDNGkzRTA5bm5TaWJudHRFeWppZ3RQMEJSNFBzUQ?oc=5",
-      "published_at": "2026-12-16T01:21:11Z",
-      "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-16T17:58:08.595231Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "healthcare"
-      ]
     }
   ],
   "items_ai": [
@@ -467,7 +418,7 @@
       "url": "https://www.fightaging.org/archives/2026/12/herpesviruses-provoke-microglial-activation-to-impair-maintenance-of-synaptic-connections",
       "published_at": "2026-12-16T19:12:28Z",
       "first_seen_at": "2026-12-17T00:06:46.705185Z",
-      "last_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T05:54:33.317242Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -519,7 +470,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcXk2bFBod252Tnk5b296TWVEU2FEVnZYS3IxbFJkY2FQc3hPSU92QVZieDloTFd2V0h4b0Q4Wkc3dV9rcmpPY05SY3RmVkxCNnZrVGdfSzV3a0lrcm1jMkstNk9pWUdGcy1idmI0WEttVmxGNHpESEZyOE1fWjY0X2t6OU9SWkJ2UmZYLXQ1MXZNNnNTd1E?oc=5",
       "published_at": "2026-12-16T10:05:38Z",
       "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T05:54:33.317242Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
@@ -567,7 +518,7 @@
       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQVVQTnZ4OE95ME0wbUJRYktBQ0YyNHNBY3cwOGpuT05obmdTMmxOOVNuOGpFajVQSHJmVHduRDFWR19Id1BnWU1EUEdFUjZ4RTV0cG15MUhaZUx4VURRNHJobEJBNHJHZldUemZWVVd2cEhwX3JmaWlJbmZTeXJHREpkQkh3bkhLOVpIS1ZVSlRsc08xanhMcDdWQXpDOUV5NUh0Vl9PUFowSzkwamh4RV9pZ25PcDdnUk1hZUQ0UnlRVTVFV0ItQXUwQnU3MG5RZkdsMHBLUVpoYm5DUmtxLUdmd0IxX2V5Z3VFVnNmTVVzSHRqQVF0bEFFRGdNQ24tX2ZHNGx3Mm1LU0hNLXNlY2Rvenh5VHhO?oc=5",
       "published_at": "2026-12-16T19:49:16Z",
       "first_seen_at": "2026-12-17T00:06:46.705185Z",
-      "last_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T05:54:33.317242Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -663,7 +614,7 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa0xGVU9SaGlmRHJXQS1FVVpCQWJSQmI1WENBaDh2Vll5SWM1UUcxc21zWHlDZ1RhNmNNYjNtOV85UzllUTNoU194bEVULTRXU1hialVZMlVZUzJiTzZrSFpwMWp6RzYyS09GT1lTd1VkcFZGMnphcVQycGRBWHRrbW9MR2FEbnZ6b1F1emNzUzVKRnM1b0dNeUFNQ0hEQQ?oc=5",
       "published_at": "2026-12-16T13:30:00Z",
       "first_seen_at": "2026-12-17T00:06:46.705185Z",
-      "last_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T05:54:33.317242Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -759,7 +710,7 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaEhqMGxVMVl3NjJ2cVJCbFVsM085cURfTlNEby1vNGx6U0w3UktsVGFGTG1IQzdGeWpvUmxRZk51a2o4aDY5cTZMQkpPUFlZbFNmRTU1WlQ3X0VIYzJFTnJCbjZBb2hvVGtTRHI1Rk9Zb3NSZzNaZERTTkczTUxmSVJrcHRmOTA4ZkhlZnNlMVNSQmh0WllDN0tQd3pCQWNqbjdWU3NDS19odDRWZVg0b0t3cEVHR3p0aUh5UDhPS1RYU09KWnZjTW9aMFJXdDFSV2V4czE5MENXbXo1RFc2UUJyaG1DeUFuOThWZjlUc24xM2FXbTY4NVZn?oc=5",
       "published_at": "2026-12-16T11:42:04Z",
       "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T05:54:33.317242Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -806,7 +757,7 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV3hTQ0ppS1JOVW9odExzUjBDZk8tUmFkUFdKcnpPSzM0cWRaZkJpakNjZlgyWmZQOXlhZUNsSkl2Sm1nek04YlkwUGZSQ2FSamVzaml1WkU4TVVYd2E5bXpFMDJBSlliaE9iazQ2SkJKU3RWekxrU1h0WTNBT0p1RkZoMjBTSXR1UFEtbVRyc0c3RzNLWUJxM3ZnaDhOU0l3UVlRQm50WENkbW1iRDBqZG5Iejg?oc=5",
       "published_at": "2026-12-16T11:09:10Z",
       "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-17T00:06:46.705185Z",
+      "last_seen_at": "2026-12-17T05:54:33.317242Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -839,55 +790,6 @@
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
       "biological_context_signals": []
-    },
-    {
-      "id": "a8ce61ea5a0286c176c375735dfbb98ab0fefed3",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcDZJZzdRdWtiV2ROQjhTUnk0czFuY0t1U1p2OFotdkhhQlZfLUhTX1pBNlpJamZVU3lONnc1RFlKYVExQmg4TUZoMUNqRUE5aE04NG1jTUdFdzFoZUJobFU0T0lUdk9nc0lDQkt3VGRxRFJsS2RDT3NFTEJGajFKUmw5V2dzem9zaUk5NTJQbl9fQ0VvNk4yNjhVV2p6aEZDbTBuQVprYlhhcnY5OExPcGhSVEdraEJBMm1ETTBDNGkzRTA5bm5TaWJudHRFeWppZ3RQMEJSNFBzUQ?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "Zhong Ji Longevity Announces Healthcare AI Platform and Healthcare AI Infrastructure Entry - TipRanks",
-      "title_zh": "中基长寿宣布推出医疗保健AI平台和医疗保健AI基础设施——TipRanks",
-      "title_en": "Zhong Ji Longevity Announces Healthcare AI Platform and Healthcare AI Infrastructure Entry - TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcDZJZzdRdWtiV2ROQjhTUnk0czFuY0t1U1p2OFotdkhhQlZfLUhTX1pBNlpJamZVU3lONnc1RFlKYVExQmg4TUZoMUNqRUE5aE04NG1jTUdFdzFoZUJobFU0T0lUdk9nc0lDQkt3VGRxRFJsS2RDT3NFTEJGajFKUmw5V2dzem9zaUk5NTJQbl9fQ0VvNk4yNjhVV2p6aEZDbTBuQVprYlhhcnY5OExPcGhSVEdraEJBMm1ETTBDNGkzRTA5bm5TaWJudHRFeWppZ3RQMEJSNFBzUQ?oc=5",
-      "published_at": "2026-12-16T01:21:11Z",
-      "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-16T17:58:08.595231Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "healthcare"
-      ]
     }
   ],
   "relevant_data_url": "data/latest-relevant.json",
