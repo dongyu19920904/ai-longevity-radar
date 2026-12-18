@@ -1,21 +1,17 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-18T16:15:54.843270Z",
+  "generated_at": "2026-12-18T21:09:32.737354Z",
   "topics": {
-    "neurodegeneration": 5,
-    "clinical_trial": 1
+    "neurodegeneration": 6
   },
   "source_types": {
-    "paper": 1,
-    "news": 4
+    "news": 6
   },
   "study_subjects": {
-    "human": 2,
-    "unknown": 3
+    "unknown": 6
   },
   "publication_stages": {
-    "preprint": 1,
-    "secondary_report": 4
+    "secondary_report": 6
   },
   "relevant_topics": {
     "neurodegeneration": 29,

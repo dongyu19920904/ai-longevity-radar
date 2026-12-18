@@ -1,85 +1,23 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-18T16:15:54.843270Z",
+  "generated_at": "2026-12-18T21:09:32.737354Z",
   "window_hours": 24,
-  "total_items": 5,
-  "total_items_raw": 383,
-  "total_items_all_mode": 383,
-  "archive_total": 3661,
-  "site_count": 2,
-  "source_count": 4,
+  "total_items": 6,
+  "total_items_raw": 483,
+  "total_items_all_mode": 483,
+  "archive_total": 3917,
+  "site_count": 1,
+  "source_count": 2,
   "site_stats": [
     {
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "count": 4,
-      "raw_count": 24
-    },
-    {
-      "site_id": "papers_cool",
-      "site_name": "Papers.cool 论文精选",
-      "count": 1,
-      "raw_count": 5
+      "count": 6,
+      "raw_count": 28
     }
   ],
   "items": [
     {
-      "id": "dae792c7bebe09e8e5599dbd92e0b28b55b02602",
-      "canonical_key": "url:https://papers.cool/arxiv/2612.29308",
-      "site_id": "papers_cool",
-      "site_name": "Papers.cool 论文精选",
-      "source": "Papers.cool q-bio",
-      "source_type": "paper",
-      "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
-      "title_zh": "在2026年George B. Moody PhysioNet挑战赛中比较睡眠研究期间筛查认知障碍的方法",
-      "title_en": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
-      "url": "https://papers.cool/arxiv/2612.29308",
-      "published_at": "2026-12-17T18:15:51Z",
-      "first_seen_at": "2026-12-18T09:38:46.919299Z",
-      "last_seen_at": "2026-12-18T16:15:54.843270Z",
-      "ai_is_related": true,
-      "ai_score": 0.83,
-      "longevity_is_related": true,
-      "longevity_score": 0.82,
-      "signal_score": 0.82,
-      "domain_score": 0.82,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "human",
-      "publication_stage": "preprint",
-      "evidence_type": "preprint",
-      "risk_flags": [
-        "preprint_not_peer_reviewed"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "large language model",
-        "machine learning",
-        "neural network"
-      ],
-      "longevity_signals": [
-        "alzheimer",
-        "dementia",
-        "neurodegeneration"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [
-        "biomarkers"
-      ],
-      "biological_context_signals": [
-        "clinical",
-        "cognitive",
-        "disease"
-      ]
-    },
-    {
       "id": "19f4885aa0cc74fbeeeda1956f82b47463537475",
       "canonical_key": "url:https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
       "site_id": "official_rss",
@@ -92,7 +30,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
       "published_at": "2026-12-18T12:53:19Z",
       "first_seen_at": "2026-12-18T16:15:54.843270Z",
-      "last_seen_at": "2026-12-18T16:15:54.843270Z",
+      "last_seen_at": "2026-12-18T21:09:32.737354Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -143,7 +81,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
       "published_at": "2026-12-18T10:47:39Z",
       "first_seen_at": "2026-12-18T16:15:54.843270Z",
-      "last_seen_at": "2026-12-18T16:15:54.843270Z",
+      "last_seen_at": "2026-12-18T21:09:32.737354Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -183,19 +121,67 @@
       ]
     },
     {
-      "id": "7710e618755e74164a57a8648d98e12f71aefd31",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2JaV2pKVjZGVkZvZnkzblBjRUdtS0tXaWY0c0dyandZZ2VIX19hT29DdENYenZuZ29GRk9nYUFrTlRLdjFsOWctbmgyc2FfaEdWN2JhSENzeVlodmoxZlVLMURtOS1PMmE0X2U2c0t3TkZmOGhuRWIzeEd3VzJqQUVpQWdQc1Y3ejRINEpMSXg1SGJn?oc=5",
+      "id": "ddf49b646c3cbbd0b7a52b9b7d983db1803e3037",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVg5bEp3ek9aV0Q3aV8tVllQclpOUUFKX09Ob0ZpZFVsVzhFaXdjZU5qakFlVENDM0RTZVZfYk5KR1pYaUpJUHotdUt2RlVvdUo3VVQwTnlvZEdGR0l4MDVEcktNZWJWU1c5SWI1YWE5c24tLVhxcGw1bk4talVWSHcyRFdfdGsya2ZjaUt1cGpsMUZ4cVZ4UlM1cjQycF9qcEl0ckxDdjk0cDBrY0N1SEtoemk0OW1rS3dJYjAwYw?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "source": "Google News · AI Longevity",
       "source_type": "news",
-      "title": "AlziDetect: An AI-Based Tool for Early Alzheimer’s Screening - The Scientist",
-      "title_zh": "AlziDetect：一种基于人工智能的早期阿尔茨海默病筛查工具 - The Scientist",
-      "title_en": "AlziDetect: An AI-Based Tool for Early Alzheimer’s Screening - The Scientist",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2JaV2pKVjZGVkZvZnkzblBjRUdtS0tXaWY0c0dyandZZ2VIX19hT29DdENYenZuZ29GRk9nYUFrTlRLdjFsOWctbmgyc2FfaEdWN2JhSENzeVlodmoxZlVLMURtOS1PMmE0X2U2c0t3TkZmOGhuRWIzeEd3VzJqQUVpQWdQc1Y3ejRINEpMSXg1SGJn?oc=5",
-      "published_at": "2026-12-18T06:11:15Z",
-      "first_seen_at": "2026-12-18T09:38:46.919299Z",
-      "last_seen_at": "2026-12-18T09:38:46.919299Z",
+      "title": "VGG-16 AI Model Achieves 88.89 Percent Accuracy in Detecting Alzheimer’s Through Voice Analysis - www.geneonline.com",
+      "title_zh": "VGG-16 AI 模型通过语音分析检测阿尔茨海默病的准确率达到 88.89% - www.geneonline.com",
+      "title_en": "VGG-16 AI Model Achieves 88.89 Percent Accuracy in Detecting Alzheimer’s Through Voice Analysis - www.geneonline.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVg5bEp3ek9aV0Q3aV8tVllQclpOUUFKX09Ob0ZpZFVsVzhFaXdjZU5qakFlVENDM0RTZVZfYk5KR1pYaUpJUHotdUt2RlVvdUo3VVQwTnlvZEdGR0l4MDVEcktNZWJWU1c5SWI1YWE5c24tLVhxcGw1bk4talVWSHcyRFdfdGsya2ZjaUt1cGpsMUZ4cVZ4UlM1cjQycF9qcEl0ckxDdjk0cDBrY0N1SEtoemk0OW1rS3dJYjAwYw?oc=5",
+      "published_at": "2026-12-18T09:53:03Z",
+      "first_seen_at": "2026-12-18T21:09:32.737354Z",
+      "last_seen_at": "2026-12-18T21:09:32.737354Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.595,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai",
+        "ai model"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "e711ae69c70627f6179114ae984dcf40195c934b",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHBfZ19pb3dTWF9xUG9MQ1FaYzBqXzJ4bVpNS2lIMHZfX1FqYXZLV1pqSEQwLVN0TExRYjJtN1NUaDQwam1IbXVlSk9lT0dZb0p1REVqTjVYbGZHVkZDb1pIbWpQVW5GRWxDZVEzNnhfUi1JczJxSFMtTEpBRHdmaldiNnpFeFUxaHVSQmRJMzhoRUlnLUZtN2hCa1RLc2hBNUhvVExoMGxrSU9ibFNxazBuenI?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "AI may detect early signs of Alzheimer’s in under a minute — ScienceDaily - UA.NEWS",
+      "title_zh": "人工智能可以在一分钟内检测出阿尔茨海默病的早期迹象 - ScienceDaily - UA.NEWS",
+      "title_en": "AI may detect early signs of Alzheimer’s in under a minute — ScienceDaily - UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHBfZ19pb3dTWF9xUG9MQ1FaYzBqXzJ4bVpNS2lIMHZfX1FqYXZLV1pqSEQwLVN0TExRYjJtN1NUaDQwam1IbXVlSk9lT0dZb0p1REVqTjVYbGZHVkZDb1pIbWpQVW5GRWxDZVEzNnhfUi1JczJxSFMtTEpBRHdmaldiNnpFeFUxaHVSQmRJMzhoRUlnLUZtN2hCa1RLc2hBNUhvVExoMGxrSU9ibFNxazBuenI?oc=5",
+      "published_at": "2026-12-18T13:33:36Z",
+      "first_seen_at": "2026-12-18T21:09:32.737354Z",
+      "last_seen_at": "2026-12-18T21:09:32.737354Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -230,19 +216,19 @@
       "biological_context_signals": []
     },
     {
-      "id": "6b9dbfca6a1c08f208c76739e7bbb74b0bdc590f",
-      "canonical_key": "url:https://medicalxpress.com/news/2026-12-ai-hospitals-drug-repurposing.html",
+      "id": "f68bc6ac3a9866666dd74680d2d6f493c912e85f",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "source": "MedicalXpress Healthy Aging",
+      "source": "Google News · AI Longevity",
       "source_type": "news",
-      "title": "AI system allows hospitals to share data on drug repurposing studies",
-      "title_zh": "AI系统使医院能够共享药物再利用研究的数据",
-      "title_en": "AI system allows hospitals to share data on drug repurposing studies",
-      "url": "https://medicalxpress.com/news/2026-12-ai-hospitals-drug-repurposing.html",
-      "published_at": "2026-12-17T19:40:04Z",
-      "first_seen_at": "2026-12-17T22:49:04.760532Z",
-      "last_seen_at": "2026-12-18T16:15:54.843270Z",
+      "title": "AI could spot early signs of Alzheimer’s in under a minute - Science Daily",
+      "title_zh": "人工智能可以在一分钟内发现阿尔茨海默病的早期迹象 - 科学日报",
+      "title_en": "AI could spot early signs of Alzheimer’s in under a minute - Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5",
+      "published_at": "2026-12-18T12:54:01Z",
+      "first_seen_at": "2026-12-18T21:09:32.737354Z",
+      "last_seen_at": "2026-12-18T21:09:32.737354Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -253,11 +239,10 @@
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
       "topics": [
-        "neurodegeneration",
-        "clinical_trial"
+        "neurodegeneration"
       ],
       "primary_topic": "neurodegeneration",
-      "study_subject": "human",
+      "study_subject": "unknown",
       "publication_stage": "secondary_report",
       "evidence_type": "news",
       "risk_flags": [
@@ -269,82 +254,64 @@
         "ai"
       ],
       "longevity_signals": [
-        "dementia"
+        "alzheimer"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
-      "biomedical_signals": [
-        "clinical trial"
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "7710e618755e74164a57a8648d98e12f71aefd31",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2JaV2pKVjZGVkZvZnkzblBjRUdtS0tXaWY0c0dyandZZ2VIX19hT29DdENYenZuZ29GRk9nYUFrTlRLdjFsOWctbmgyc2FfaEdWN2JhSENzeVlodmoxZlVLMURtOS1PMmE0X2U2c0t3TkZmOGhuRWIzeEd3VzJqQUVpQWdQc1Y3ejRINEpMSXg1SGJn?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "AlziDetect: An AI-Based Tool for Early Alzheimer’s Screening - The Scientist",
+      "title_zh": "AlziDetect：一种基于人工智能的早期阿尔茨海默病筛查工具 - The Scientist",
+      "title_en": "AlziDetect: An AI-Based Tool for Early Alzheimer’s Screening - The Scientist",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2JaV2pKVjZGVkZvZnkzblBjRUdtS0tXaWY0c0dyandZZ2VIX19hT29DdENYenZuZ29GRk9nYUFrTlRLdjFsOWctbmgyc2FfaEdWN2JhSENzeVlodmoxZlVLMURtOS1PMmE0X2U2c0t3TkZmOGhuRWIzeEd3VzJqQUVpQWdQc1Y3ejRINEpMSXg1SGJn?oc=5",
+      "published_at": "2026-12-18T06:12:17Z",
+      "first_seen_at": "2026-12-18T09:38:46.919299Z",
+      "last_seen_at": "2026-12-18T21:09:32.737354Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
       ],
-      "biological_context_signals": [
-        "clinical",
-        "cognitive",
-        "health",
-        "medicine",
-        "patient",
-        "patients"
-      ]
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
     }
   ],
   "items_ai": [
     {
-      "id": "dae792c7bebe09e8e5599dbd92e0b28b55b02602",
-      "canonical_key": "url:https://papers.cool/arxiv/2612.29308",
-      "site_id": "papers_cool",
-      "site_name": "Papers.cool 论文精选",
-      "source": "Papers.cool q-bio",
-      "source_type": "paper",
-      "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
-      "title_zh": "在2026年George B. Moody PhysioNet挑战赛中比较睡眠研究期间筛查认知障碍的方法",
-      "title_en": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
-      "url": "https://papers.cool/arxiv/2612.29308",
-      "published_at": "2026-12-17T18:15:51Z",
-      "first_seen_at": "2026-12-18T09:38:46.919299Z",
-      "last_seen_at": "2026-12-18T16:15:54.843270Z",
-      "ai_is_related": true,
-      "ai_score": 0.83,
-      "longevity_is_related": true,
-      "longevity_score": 0.82,
-      "signal_score": 0.82,
-      "domain_score": 0.82,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "human",
-      "publication_stage": "preprint",
-      "evidence_type": "preprint",
-      "risk_flags": [
-        "preprint_not_peer_reviewed"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "large language model",
-        "machine learning",
-        "neural network"
-      ],
-      "longevity_signals": [
-        "alzheimer",
-        "dementia",
-        "neurodegeneration"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [
-        "biomarkers"
-      ],
-      "biological_context_signals": [
-        "clinical",
-        "cognitive",
-        "disease"
-      ]
-    },
-    {
       "id": "19f4885aa0cc74fbeeeda1956f82b47463537475",
       "canonical_key": "url:https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
       "site_id": "official_rss",
@@ -357,7 +324,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
       "published_at": "2026-12-18T12:53:19Z",
       "first_seen_at": "2026-12-18T16:15:54.843270Z",
-      "last_seen_at": "2026-12-18T16:15:54.843270Z",
+      "last_seen_at": "2026-12-18T21:09:32.737354Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -408,7 +375,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
       "published_at": "2026-12-18T10:47:39Z",
       "first_seen_at": "2026-12-18T16:15:54.843270Z",
-      "last_seen_at": "2026-12-18T16:15:54.843270Z",
+      "last_seen_at": "2026-12-18T21:09:32.737354Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -448,19 +415,67 @@
       ]
     },
     {
-      "id": "7710e618755e74164a57a8648d98e12f71aefd31",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2JaV2pKVjZGVkZvZnkzblBjRUdtS0tXaWY0c0dyandZZ2VIX19hT29DdENYenZuZ29GRk9nYUFrTlRLdjFsOWctbmgyc2FfaEdWN2JhSENzeVlodmoxZlVLMURtOS1PMmE0X2U2c0t3TkZmOGhuRWIzeEd3VzJqQUVpQWdQc1Y3ejRINEpMSXg1SGJn?oc=5",
+      "id": "ddf49b646c3cbbd0b7a52b9b7d983db1803e3037",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVg5bEp3ek9aV0Q3aV8tVllQclpOUUFKX09Ob0ZpZFVsVzhFaXdjZU5qakFlVENDM0RTZVZfYk5KR1pYaUpJUHotdUt2RlVvdUo3VVQwTnlvZEdGR0l4MDVEcktNZWJWU1c5SWI1YWE5c24tLVhxcGw1bk4talVWSHcyRFdfdGsya2ZjaUt1cGpsMUZ4cVZ4UlM1cjQycF9qcEl0ckxDdjk0cDBrY0N1SEtoemk0OW1rS3dJYjAwYw?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "source": "Google News · AI Longevity",
       "source_type": "news",
-      "title": "AlziDetect: An AI-Based Tool for Early Alzheimer’s Screening - The Scientist",
-      "title_zh": "AlziDetect：一种基于人工智能的早期阿尔茨海默病筛查工具 - The Scientist",
-      "title_en": "AlziDetect: An AI-Based Tool for Early Alzheimer’s Screening - The Scientist",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2JaV2pKVjZGVkZvZnkzblBjRUdtS0tXaWY0c0dyandZZ2VIX19hT29DdENYenZuZ29GRk9nYUFrTlRLdjFsOWctbmgyc2FfaEdWN2JhSENzeVlodmoxZlVLMURtOS1PMmE0X2U2c0t3TkZmOGhuRWIzeEd3VzJqQUVpQWdQc1Y3ejRINEpMSXg1SGJn?oc=5",
-      "published_at": "2026-12-18T06:11:15Z",
-      "first_seen_at": "2026-12-18T09:38:46.919299Z",
-      "last_seen_at": "2026-12-18T09:38:46.919299Z",
+      "title": "VGG-16 AI Model Achieves 88.89 Percent Accuracy in Detecting Alzheimer’s Through Voice Analysis - www.geneonline.com",
+      "title_zh": "VGG-16 AI 模型通过语音分析检测阿尔茨海默病的准确率达到 88.89% - www.geneonline.com",
+      "title_en": "VGG-16 AI Model Achieves 88.89 Percent Accuracy in Detecting Alzheimer’s Through Voice Analysis - www.geneonline.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVg5bEp3ek9aV0Q3aV8tVllQclpOUUFKX09Ob0ZpZFVsVzhFaXdjZU5qakFlVENDM0RTZVZfYk5KR1pYaUpJUHotdUt2RlVvdUo3VVQwTnlvZEdGR0l4MDVEcktNZWJWU1c5SWI1YWE5c24tLVhxcGw1bk4talVWSHcyRFdfdGsya2ZjaUt1cGpsMUZ4cVZ4UlM1cjQycF9qcEl0ckxDdjk0cDBrY0N1SEtoemk0OW1rS3dJYjAwYw?oc=5",
+      "published_at": "2026-12-18T09:53:03Z",
+      "first_seen_at": "2026-12-18T21:09:32.737354Z",
+      "last_seen_at": "2026-12-18T21:09:32.737354Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.595,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai",
+        "ai model"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "e711ae69c70627f6179114ae984dcf40195c934b",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHBfZ19pb3dTWF9xUG9MQ1FaYzBqXzJ4bVpNS2lIMHZfX1FqYXZLV1pqSEQwLVN0TExRYjJtN1NUaDQwam1IbXVlSk9lT0dZb0p1REVqTjVYbGZHVkZDb1pIbWpQVW5GRWxDZVEzNnhfUi1JczJxSFMtTEpBRHdmaldiNnpFeFUxaHVSQmRJMzhoRUlnLUZtN2hCa1RLc2hBNUhvVExoMGxrSU9ibFNxazBuenI?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "AI may detect early signs of Alzheimer’s in under a minute — ScienceDaily - UA.NEWS",
+      "title_zh": "人工智能可以在一分钟内检测出阿尔茨海默病的早期迹象 - ScienceDaily - UA.NEWS",
+      "title_en": "AI may detect early signs of Alzheimer’s in under a minute — ScienceDaily - UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHBfZ19pb3dTWF9xUG9MQ1FaYzBqXzJ4bVpNS2lIMHZfX1FqYXZLV1pqSEQwLVN0TExRYjJtN1NUaDQwam1IbXVlSk9lT0dZb0p1REVqTjVYbGZHVkZDb1pIbWpQVW5GRWxDZVEzNnhfUi1JczJxSFMtTEpBRHdmaldiNnpFeFUxaHVSQmRJMzhoRUlnLUZtN2hCa1RLc2hBNUhvVExoMGxrSU9ibFNxazBuenI?oc=5",
+      "published_at": "2026-12-18T13:33:36Z",
+      "first_seen_at": "2026-12-18T21:09:32.737354Z",
+      "last_seen_at": "2026-12-18T21:09:32.737354Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -495,19 +510,19 @@
       "biological_context_signals": []
     },
     {
-      "id": "6b9dbfca6a1c08f208c76739e7bbb74b0bdc590f",
-      "canonical_key": "url:https://medicalxpress.com/news/2026-12-ai-hospitals-drug-repurposing.html",
+      "id": "f68bc6ac3a9866666dd74680d2d6f493c912e85f",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "source": "MedicalXpress Healthy Aging",
+      "source": "Google News · AI Longevity",
       "source_type": "news",
-      "title": "AI system allows hospitals to share data on drug repurposing studies",
-      "title_zh": "AI系统使医院能够共享药物再利用研究的数据",
-      "title_en": "AI system allows hospitals to share data on drug repurposing studies",
-      "url": "https://medicalxpress.com/news/2026-12-ai-hospitals-drug-repurposing.html",
-      "published_at": "2026-12-17T19:40:04Z",
-      "first_seen_at": "2026-12-17T22:49:04.760532Z",
-      "last_seen_at": "2026-12-18T16:15:54.843270Z",
+      "title": "AI could spot early signs of Alzheimer’s in under a minute - Science Daily",
+      "title_zh": "人工智能可以在一分钟内发现阿尔茨海默病的早期迹象 - 科学日报",
+      "title_en": "AI could spot early signs of Alzheimer’s in under a minute - Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5",
+      "published_at": "2026-12-18T12:54:01Z",
+      "first_seen_at": "2026-12-18T21:09:32.737354Z",
+      "last_seen_at": "2026-12-18T21:09:32.737354Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -518,11 +533,10 @@
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
       "topics": [
-        "neurodegeneration",
-        "clinical_trial"
+        "neurodegeneration"
       ],
       "primary_topic": "neurodegeneration",
-      "study_subject": "human",
+      "study_subject": "unknown",
       "publication_stage": "secondary_report",
       "evidence_type": "news",
       "risk_flags": [
@@ -534,22 +548,60 @@
         "ai"
       ],
       "longevity_signals": [
-        "dementia"
+        "alzheimer"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
-      "biomedical_signals": [
-        "clinical trial"
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "7710e618755e74164a57a8648d98e12f71aefd31",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2JaV2pKVjZGVkZvZnkzblBjRUdtS0tXaWY0c0dyandZZ2VIX19hT29DdENYenZuZ29GRk9nYUFrTlRLdjFsOWctbmgyc2FfaEdWN2JhSENzeVlodmoxZlVLMURtOS1PMmE0X2U2c0t3TkZmOGhuRWIzeEd3VzJqQUVpQWdQc1Y3ejRINEpMSXg1SGJn?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "AlziDetect: An AI-Based Tool for Early Alzheimer’s Screening - The Scientist",
+      "title_zh": "AlziDetect：一种基于人工智能的早期阿尔茨海默病筛查工具 - The Scientist",
+      "title_en": "AlziDetect: An AI-Based Tool for Early Alzheimer’s Screening - The Scientist",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2JaV2pKVjZGVkZvZnkzblBjRUdtS0tXaWY0c0dyandZZ2VIX19hT29DdENYenZuZ29GRk9nYUFrTlRLdjFsOWctbmgyc2FfaEdWN2JhSENzeVlodmoxZlVLMURtOS1PMmE0X2U2c0t3TkZmOGhuRWIzeEd3VzJqQUVpQWdQc1Y3ejRINEpMSXg1SGJn?oc=5",
+      "published_at": "2026-12-18T06:12:17Z",
+      "first_seen_at": "2026-12-18T09:38:46.919299Z",
+      "last_seen_at": "2026-12-18T21:09:32.737354Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
       ],
-      "biological_context_signals": [
-        "clinical",
-        "cognitive",
-        "health",
-        "medicine",
-        "patient",
-        "patients"
-      ]
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
     }
   ],
   "relevant_data_url": "data/latest-relevant.json",
