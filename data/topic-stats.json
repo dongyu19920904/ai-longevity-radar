@@ -1,24 +1,26 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-18T02:20:59.692958Z",
+  "generated_at": "2026-12-18T09:38:46.919299Z",
   "topics": {
-    "neurodegeneration": 3,
-    "clinical_trial": 2
+    "neurodegeneration": 4,
+    "clinical_trial": 1
   },
   "source_types": {
+    "paper": 1,
     "news": 3
   },
   "study_subjects": {
     "human": 2,
-    "unknown": 1
+    "unknown": 2
   },
   "publication_stages": {
+    "preprint": 1,
     "secondary_report": 3
   },
   "relevant_topics": {
-    "neurodegeneration": 24,
-    "multi_omics": 7,
-    "ai_longevity": 20,
+    "neurodegeneration": 27,
+    "multi_omics": 6,
+    "ai_longevity": 18,
     "clinical_trial": 4,
     "aging_clock": 7,
     "digital_biomarker": 1,
@@ -27,7 +29,7 @@
     "aging_mechanism": 3
   },
   "relevance_tiers": {
-    "core": 38,
-    "related": 22
+    "core": 42,
+    "related": 18
   }
 }
