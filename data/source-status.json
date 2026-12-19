@@ -1,14 +1,14 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-19T00:30:37.592695Z",
+  "generated_at": "2026-12-19T06:13:45.071114Z",
   "sites": [
     {
       "site_id": "europepmc",
       "site_name": "Europe PMC",
       "ok": true,
       "partial_failures": 0,
-      "item_count": 175,
-      "duration_ms": 15682,
+      "item_count": 176,
+      "duration_ms": 28257,
       "error": null
     },
     {
@@ -16,7 +16,7 @@
       "site_name": "ClinicalTrials.gov",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 312,
+      "duration_ms": 340,
       "error": null
     },
     {
@@ -24,8 +24,8 @@
       "site_name": "机构与行业 RSS",
       "ok": true,
       "partial_failures": 0,
-      "item_count": 140,
-      "duration_ms": 14047,
+      "item_count": 144,
+      "duration_ms": 13623,
       "error": null,
       "feeds": [
         {
@@ -33,7 +33,7 @@
           "feed_url": "https://www.nature.com/subjects/ageing.rss",
           "ok": true,
           "item_count": 6,
-          "duration_ms": 251,
+          "duration_ms": 86,
           "error": null
         },
         {
@@ -41,7 +41,7 @@
           "feed_url": "https://www.fightaging.org/feed/",
           "ok": true,
           "item_count": 10,
-          "duration_ms": 3450,
+          "duration_ms": 2854,
           "error": null
         },
         {
@@ -49,7 +49,7 @@
           "feed_url": "https://www.lifespan.io/feed/",
           "ok": true,
           "item_count": 4,
-          "duration_ms": 400,
+          "duration_ms": 390,
           "error": null
         },
         {
@@ -57,7 +57,7 @@
           "feed_url": "https://www.buckinstitute.org/feed/",
           "ok": true,
           "item_count": 0,
-          "duration_ms": 230,
+          "duration_ms": 286,
           "error": null
         },
         {
@@ -65,7 +65,7 @@
           "feed_url": "https://longevity.technology/feed/",
           "ok": true,
           "item_count": 34,
-          "duration_ms": 14047,
+          "duration_ms": 13623,
           "error": null
         },
         {
@@ -73,7 +73,7 @@
           "feed_url": "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml",
           "ok": true,
           "item_count": 7,
-          "duration_ms": 273,
+          "duration_ms": 272,
           "error": null
         },
         {
@@ -81,7 +81,7 @@
           "feed_url": "https://www.sciencedaily.com/rss/mind_brain/dementia.xml",
           "ok": true,
           "item_count": 3,
-          "duration_ms": 309,
+          "duration_ms": 393,
           "error": null
         },
         {
@@ -89,7 +89,7 @@
           "feed_url": "https://medicalxpress.com/rss-feed/healthy-aging-news/",
           "ok": true,
           "item_count": 30,
-          "duration_ms": 281,
+          "duration_ms": 294,
           "error": null
         },
         {
@@ -97,7 +97,7 @@
           "feed_url": "https://www.news-medical.net/tag/feed/Aging.aspx",
           "ok": true,
           "item_count": 10,
-          "duration_ms": 183,
+          "duration_ms": 199,
           "error": null
         },
         {
@@ -105,23 +105,23 @@
           "feed_url": "https://www.news-medical.net/tag/feed/Alzheimers-Disease.aspx",
           "ok": true,
           "item_count": 10,
-          "duration_ms": 156,
+          "duration_ms": 163,
           "error": null
         },
         {
           "feed_name": "Google News · AI Longevity",
           "feed_url": "https://news.google.com/rss/search?q=(AI%20OR%20%22artificial%20intelligence%22%20OR%20%22machine%20learning%22)%20(longevity%20OR%20aging%20OR%20%22biological%20age%22%20OR%20dementia%20OR%20alzheimer)&hl=en-US&gl=US&ceid=US:en",
           "ok": true,
-          "item_count": 13,
-          "duration_ms": 667,
+          "item_count": 14,
+          "duration_ms": 755,
           "error": null
         },
         {
           "feed_name": "Google News · Aging Clocks",
           "feed_url": "https://news.google.com/rss/search?q=(%22biological%20age%22%20OR%20%22epigenetic%20clock%22%20OR%20%22aging%20clock%22%20OR%20%22brain%20age%22)%20(AI%20OR%20%22machine%20learning%22%20OR%20model)&hl=en-US&gl=US&ceid=US:en",
           "ok": true,
-          "item_count": 2,
-          "duration_ms": 555,
+          "item_count": 3,
+          "duration_ms": 601,
           "error": null
         },
         {
@@ -129,15 +129,15 @@
           "feed_url": "https://news.google.com/rss/search?q=(senescence%20OR%20senolytic%20OR%20%22partial%20reprogramming%22%20OR%20rejuvenation)%20(AI%20OR%20%22machine%20learning%22%20OR%20biotech)&hl=en-US&gl=US&ceid=US:en",
           "ok": true,
           "item_count": 1,
-          "duration_ms": 590,
+          "duration_ms": 660,
           "error": null
         },
         {
           "feed_name": "Google News · Brain Age",
           "feed_url": "https://news.google.com/rss/search?q=(%22brain%20age%22%20OR%20dementia%20OR%20alzheimer%20OR%20%22digital%20biomarker%22)%20(AI%20OR%20%22machine%20learning%22%20OR%20wearable)&hl=en-US&gl=US&ceid=US:en",
           "ok": true,
-          "item_count": 9,
-          "duration_ms": 519,
+          "item_count": 10,
+          "duration_ms": 679,
           "error": null
         },
         {
@@ -145,15 +145,15 @@
           "feed_url": "https://news.google.com/rss/search?q=(%22single-cell%22%20OR%20%22multi-omics%22%20OR%20metabolomics%20OR%20proteomics)%20(aging%20OR%20senescence%20OR%20rejuvenation)%20(AI%20OR%20%22machine%20learning%22%20OR%20model)&hl=en-US&gl=US&ceid=US:en",
           "ok": true,
           "item_count": 0,
-          "duration_ms": 480,
+          "duration_ms": 434,
           "error": null
         },
         {
           "feed_name": "Google News · Healthy Aging AI",
           "feed_url": "https://news.google.com/rss/search?q=(frailty%20OR%20sarcopenia%20OR%20healthspan%20OR%20%22healthy%20aging%22)%20(AI%20OR%20%22machine%20learning%22%20OR%20wearable%20OR%20biomarker)&hl=en-US&gl=US&ceid=US:en",
           "ok": true,
-          "item_count": 1,
-          "duration_ms": 623,
+          "item_count": 2,
+          "duration_ms": 644,
           "error": null
         }
       ]
@@ -164,7 +164,7 @@
       "ok": true,
       "partial_failures": 0,
       "item_count": 7,
-      "duration_ms": 2155,
+      "duration_ms": 2248,
       "error": null,
       "feeds": [
         {
@@ -172,7 +172,7 @@
           "feed_url": "https://papers.cool/arxiv/q-bio/feed",
           "ok": true,
           "item_count": 3,
-          "duration_ms": 1382,
+          "duration_ms": 1249,
           "error": null
         },
         {
@@ -180,7 +180,7 @@
           "feed_url": "https://papers.cool/arxiv/cs.LG/feed",
           "ok": true,
           "item_count": 2,
-          "duration_ms": 1945,
+          "duration_ms": 2049,
           "error": null
         },
         {
@@ -188,7 +188,7 @@
           "feed_url": "https://papers.cool/arxiv/cs.AI/feed",
           "ok": true,
           "item_count": 1,
-          "duration_ms": 2155,
+          "duration_ms": 2248,
           "error": null
         },
         {
@@ -196,7 +196,7 @@
           "feed_url": "https://papers.cool/arxiv/cs.CV/feed",
           "ok": true,
           "item_count": 0,
-          "duration_ms": 2026,
+          "duration_ms": 2248,
           "error": null
         },
         {
@@ -204,7 +204,7 @@
           "feed_url": "https://papers.cool/arxiv/stat.ML/feed",
           "ok": true,
           "item_count": 1,
-          "duration_ms": 1356,
+          "duration_ms": 1156,
           "error": null
         },
         {
@@ -212,7 +212,7 @@
           "feed_url": "https://papers.cool/arxiv/physics.med-ph/feed",
           "ok": true,
           "item_count": 0,
-          "duration_ms": 925,
+          "duration_ms": 885,
           "error": null
         }
       ]
@@ -223,45 +223,40 @@
       "ok": true,
       "partial_failures": 0,
       "item_count": 52,
-      "duration_ms": 961,
+      "duration_ms": 900,
       "error": null
     },
     {
       "site_id": "ai_radar_bridge",
       "site_name": "爱窝啦 AI雷达",
       "ok": true,
-      "item_count": 542,
-      "source_count": 15,
+      "item_count": 520,
+      "source_count": 14,
       "upstream_sources": [
         {
           "site_id": "buzzing",
           "site_name": "Buzzing",
-          "item_count": 168
+          "item_count": 165
         },
         {
           "site_id": "techurls",
           "site_name": "TechURLs",
-          "item_count": 91
+          "item_count": 98
         },
         {
           "site_id": "tophub",
           "site_name": "TopHub",
-          "item_count": 62
-        },
-        {
-          "site_id": "producthunt",
-          "site_name": "Product Hunt",
-          "item_count": 54
+          "item_count": 61
         },
         {
           "site_id": "zeli",
           "site_name": "Zeli",
-          "item_count": 51
+          "item_count": 57
         },
         {
-          "site_id": "newsnow",
-          "site_name": "NewsNow",
-          "item_count": 23
+          "site_id": "producthunt",
+          "site_name": "Product Hunt",
+          "item_count": 39
         },
         {
           "site_id": "aibase",
@@ -269,9 +264,14 @@
           "item_count": 23
         },
         {
+          "site_id": "newsnow",
+          "site_name": "NewsNow",
+          "item_count": 21
+        },
+        {
           "site_id": "aihot",
           "site_name": "AI HOT",
-          "item_count": 17
+          "item_count": 14
         },
         {
           "site_id": "curated_media",
@@ -279,19 +279,19 @@
           "item_count": 13
         },
         {
-          "site_id": "official_ai",
-          "site_name": "Official AI Updates",
-          "item_count": 12
+          "site_id": "github_trending",
+          "site_name": "GitHub Trending",
+          "item_count": 10
         },
         {
           "site_id": "opmlrss",
           "site_name": "OPML RSS",
-          "item_count": 11
+          "item_count": 8
         },
         {
-          "site_id": "github_trending",
-          "site_name": "GitHub Trending",
-          "item_count": 10
+          "site_id": "official_ai",
+          "site_name": "Official AI Updates",
+          "item_count": 7
         },
         {
           "site_id": "bestblogs",
@@ -301,17 +301,12 @@
         {
           "site_id": "followbuilders",
           "site_name": "Follow Builders",
-          "item_count": 3
-        },
-        {
-          "site_id": "hackernews",
-          "site_name": "Hacker News",
           "item_count": 1
         }
       ],
       "endpoint_used": "https://radar.aivora.cn/data/latest-24h.json",
       "fallback_errors": [],
-      "duration_ms": 734,
+      "duration_ms": 847,
       "error": null
     }
   ],
@@ -319,9 +314,9 @@
   "failed_sites": [],
   "partial_sites": [],
   "zero_item_sites": [],
-  "fetched_raw_items": 966,
-  "items_before_topic_filter": 407,
-  "items_in_24h": 7,
+  "fetched_raw_items": 949,
+  "items_before_topic_filter": 422,
+  "items_in_24h": 8,
   "items_core_7d": 44,
   "items_relevant_21d": 60,
   "relevance_tiers": {
