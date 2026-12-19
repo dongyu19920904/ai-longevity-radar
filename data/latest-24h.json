@@ -1,121 +1,22 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-19T12:28:06.002116Z",
+  "generated_at": "2026-12-19T17:38:41.725297Z",
   "window_hours": 24,
-  "total_items": 8,
-  "total_items_raw": 391,
-  "total_items_all_mode": 391,
-  "archive_total": 4076,
+  "total_items": 3,
+  "total_items_raw": 336,
+  "total_items_all_mode": 336,
+  "archive_total": 4160,
   "site_count": 1,
-  "source_count": 4,
+  "source_count": 1,
   "site_stats": [
     {
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "count": 8,
-      "raw_count": 24
+      "count": 3,
+      "raw_count": 10
     }
   ],
   "items": [
-    {
-      "id": "f51d40bfbb431c2bc2ba550cef7c69280e0c0c96",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXFud3R4YmxCRGtPXzk1X2x4aGEtRDlFWVRMZmZFUTE3M3d5cmQ2eUc5Vm9HeFJ3OGFGcTJmQi1IQlhsTk5hdlRwRzNmTWdvQk5lRXQxMkZUTlZaeGJSU1hkejRWeldhSWNNenZBelNWLXEwUE1PMEhraFZYZVZWUHVKSEhFQldiV1RRVUk2V0g4bUpTQk1XZFpDLWhPendNVWtId0lYdw?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "Tomorrow’s World Today: UCF Showcases the Future of AI, Healthy Aging at CES 2027 - University of Central Florida",
-      "title_zh": "明天的世界就在今天：中佛罗里达大学在2027年CES上展示人工智能和健康老龄化的未来 - 中佛罗里达大学",
-      "title_en": "Tomorrow’s World Today: UCF Showcases the Future of AI, Healthy Aging at CES 2027 - University of Central Florida",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXFud3R4YmxCRGtPXzk1X2x4aGEtRDlFWVRMZmZFUTE3M3d5cmQ2eUc5Vm9HeFJ3OGFGcTJmQi1IQlhsTk5hdlRwRzNmTWdvQk5lRXQxMkZUTlZaeGJSU1hkejRWeldhSWNNenZBelNWLXEwUE1PMEhraFZYZVZWUHVKSEhFQldiV1RRVUk2V0g4bUpTQk1XZFpDLWhPendNVWtId0lYdw?oc=5",
-      "published_at": "2026-12-18T14:52:47Z",
-      "first_seen_at": "2026-12-19T06:13:45.071114Z",
-      "last_seen_at": "2026-12-19T12:28:06.002116Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.7,
-      "signal_score": 0.605,
-      "domain_score": 0.7,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "aging",
-        "healthy aging"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "19f4885aa0cc74fbeeeda1956f82b47463537475",
-      "canonical_key": "url:https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "ScienceDaily Healthy Aging",
-      "source_type": "news",
-      "title": "AI could spot early signs of Alzheimer’s in under a minute",
-      "title_zh": "人工智能可以在一分钟内发现阿尔茨海默病的早期迹象",
-      "title_en": "AI could spot early signs of Alzheimer’s in under a minute",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-      "published_at": "2026-12-18T12:53:19Z",
-      "first_seen_at": "2026-12-18T16:15:54.843270Z",
-      "last_seen_at": "2026-12-19T12:28:06.002116Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.7,
-      "signal_score": 0.605,
-      "domain_score": 0.7,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "alzheimer",
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "cognitive",
-        "disease"
-      ]
-    },
     {
       "id": "ddf49b646c3cbbd0b7a52b9b7d983db1803e3037",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVg5bEp3ek9aV0Q3aV8tVllQclpOUUFKX09Ob0ZpZFVsVzhFaXdjZU5qakFlVENDM0RTZVZfYk5KR1pYaUpJUHotdUt2RlVvdUo3VVQwTnlvZEdGR0l4MDVEcktNZWJWU1c5SWI1YWE5c24tLVhxcGw1bk4talVWSHcyRFdfdGsya2ZjaUt1cGpsMUZ4cVZ4UlM1cjQycF9qcEl0ckxDdjk0cDBrY0N1SEtoemk0OW1rS3dJYjAwYw?oc=5",
@@ -129,7 +30,7 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVg5bEp3ek9aV0Q3aV8tVllQclpOUUFKX09Ob0ZpZFVsVzhFaXdjZU5qakFlVENDM0RTZVZfYk5KR1pYaUpJUHotdUt2RlVvdUo3VVQwTnlvZEdGR0l4MDVEcktNZWJWU1c5SWI1YWE5c24tLVhxcGw1bk4talVWSHcyRFdfdGsya2ZjaUt1cGpsMUZ4cVZ4UlM1cjQycF9qcEl0ckxDdjk0cDBrY0N1SEtoemk0OW1rS3dJYjAwYw?oc=5",
       "published_at": "2026-12-18T18:55:10Z",
       "first_seen_at": "2026-12-18T21:09:32.737354Z",
-      "last_seen_at": "2026-12-19T12:28:06.002116Z",
+      "last_seen_at": "2026-12-19T17:38:41.725297Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
@@ -177,7 +78,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVWFhTHlkMXhvUWdCbDUtQnR2dHN5LWRKRS1fb3VHYi1MaXdzb1BRRXBpQUdOdFNoaU9hZU5aVVFnNmFEaW5RRGFGYlVQODlpZS1GbnlXREhzX18tT2ZFdGVMYkluTjZhYlVBWUhGcFV6Q1E2NzJXRUd3cFU4X2RDZGNoV1RIY0ZuNnBVRUNEOVFOWFNMYncwbV84TmJqcDBiX3B3WDBGT3JZOTNZT0xKdW9jOXA4THc3S2ZKd092OG4?oc=5",
       "published_at": "2026-12-19T09:29:05Z",
       "first_seen_at": "2026-12-19T12:28:06.002116Z",
-      "last_seen_at": "2026-12-19T12:28:06.002116Z",
+      "last_seen_at": "2026-12-19T17:38:41.725297Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -226,7 +127,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaE5XS3ZQTHp2SWZucmhyX1RNZE9xOVpFa1lxUmRBTnhIejBtYUl1V0Nnd2RKb0xCVGRBRlFoNzlTbGNfNDZQcVROcGkwdm15Z0hiWlpZRmNGaHRUclNyVGVjUmJBeTlsei1WV1EtMXJUSWQxN1cyN0hEVEFRWTJZS0E2X2V2WkdrNkxMb0pKZHdKdXVUYk9LMlVDckhUQU51anRFcjVB?oc=5",
       "published_at": "2026-12-18T21:37:27Z",
       "first_seen_at": "2026-12-19T06:13:45.071114Z",
-      "last_seen_at": "2026-12-19T12:28:06.002116Z",
+      "last_seen_at": "2026-12-19T17:38:41.725297Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -253,147 +154,6 @@
       ],
       "longevity_signals": [
         "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "cfd6448a739c24f3d4443ee002ef8d2bc9c3dd0f",
-      "canonical_key": "url:https://longevity.technology/news/umethod-secures-four-patents-for-adaptive-dementia-care",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Longevity.Technology",
-      "source_type": "news",
-      "title": "uMETHOD secures four patents for adaptive dementia care",
-      "title_zh": "uMETHOD获得四项适应性失智症护理专利",
-      "title_en": "uMETHOD secures four patents for adaptive dementia care",
-      "url": "https://longevity.technology/news/umethod-secures-four-patents-for-adaptive-dementia-care",
-      "published_at": "2026-12-18T15:03:21Z",
-      "first_seen_at": "2026-12-19T00:30:37.592695Z",
-      "last_seen_at": "2026-12-19T06:13:45.071114Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "e711ae69c70627f6179114ae984dcf40195c934b",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHBfZ19pb3dTWF9xUG9MQ1FaYzBqXzJ4bVpNS2lIMHZfX1FqYXZLV1pqSEQwLVN0TExRYjJtN1NUaDQwam1IbXVlSk9lT0dZb0p1REVqTjVYbGZHVkZDb1pIbWpQVW5GRWxDZVEzNnhfUi1JczJxSFMtTEpBRHdmaldiNnpFeFUxaHVSQmRJMzhoRUlnLUZtN2hCa1RLc2hBNUhvVExoMGxrSU9ibFNxazBuenI?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · Brain Age",
-      "source_type": "news",
-      "title": "AI may detect early signs of Alzheimer’s in under a minute — ScienceDaily - UA.NEWS",
-      "title_zh": "人工智能可以在一分钟内检测出阿尔茨海默病的早期迹象 - ScienceDaily - UA.NEWS",
-      "title_en": "AI may detect early signs of Alzheimer’s in under a minute — ScienceDaily - UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHBfZ19pb3dTWF9xUG9MQ1FaYzBqXzJ4bVpNS2lIMHZfX1FqYXZLV1pqSEQwLVN0TExRYjJtN1NUaDQwam1IbXVlSk9lT0dZb0p1REVqTjVYbGZHVkZDb1pIbWpQVW5GRWxDZVEzNnhfUi1JczJxSFMtTEpBRHdmaldiNnpFeFUxaHVSQmRJMzhoRUlnLUZtN2hCa1RLc2hBNUhvVExoMGxrSU9ibFNxazBuenI?oc=5",
-      "published_at": "2026-12-18T13:33:36Z",
-      "first_seen_at": "2026-12-18T21:09:32.737354Z",
-      "last_seen_at": "2026-12-19T12:28:06.002116Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "alzheimer"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "f68bc6ac3a9866666dd74680d2d6f493c912e85f",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "AI could spot early signs of Alzheimer’s in under a minute - Science Daily",
-      "title_zh": "人工智能可以在一分钟内发现阿尔茨海默病的早期迹象 - 科学日报",
-      "title_en": "AI could spot early signs of Alzheimer’s in under a minute - Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5",
-      "published_at": "2026-12-18T12:54:01Z",
-      "first_seen_at": "2026-12-18T21:09:32.737354Z",
-      "last_seen_at": "2026-12-19T12:28:06.002116Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "alzheimer"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
@@ -404,105 +164,6 @@
   ],
   "items_ai": [
     {
-      "id": "f51d40bfbb431c2bc2ba550cef7c69280e0c0c96",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXFud3R4YmxCRGtPXzk1X2x4aGEtRDlFWVRMZmZFUTE3M3d5cmQ2eUc5Vm9HeFJ3OGFGcTJmQi1IQlhsTk5hdlRwRzNmTWdvQk5lRXQxMkZUTlZaeGJSU1hkejRWeldhSWNNenZBelNWLXEwUE1PMEhraFZYZVZWUHVKSEhFQldiV1RRVUk2V0g4bUpTQk1XZFpDLWhPendNVWtId0lYdw?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "Tomorrow’s World Today: UCF Showcases the Future of AI, Healthy Aging at CES 2027 - University of Central Florida",
-      "title_zh": "明天的世界就在今天：中佛罗里达大学在2027年CES上展示人工智能和健康老龄化的未来 - 中佛罗里达大学",
-      "title_en": "Tomorrow’s World Today: UCF Showcases the Future of AI, Healthy Aging at CES 2027 - University of Central Florida",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXFud3R4YmxCRGtPXzk1X2x4aGEtRDlFWVRMZmZFUTE3M3d5cmQ2eUc5Vm9HeFJ3OGFGcTJmQi1IQlhsTk5hdlRwRzNmTWdvQk5lRXQxMkZUTlZaeGJSU1hkejRWeldhSWNNenZBelNWLXEwUE1PMEhraFZYZVZWUHVKSEhFQldiV1RRVUk2V0g4bUpTQk1XZFpDLWhPendNVWtId0lYdw?oc=5",
-      "published_at": "2026-12-18T14:52:47Z",
-      "first_seen_at": "2026-12-19T06:13:45.071114Z",
-      "last_seen_at": "2026-12-19T12:28:06.002116Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.7,
-      "signal_score": 0.605,
-      "domain_score": 0.7,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "aging",
-        "healthy aging"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "19f4885aa0cc74fbeeeda1956f82b47463537475",
-      "canonical_key": "url:https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "ScienceDaily Healthy Aging",
-      "source_type": "news",
-      "title": "AI could spot early signs of Alzheimer’s in under a minute",
-      "title_zh": "人工智能可以在一分钟内发现阿尔茨海默病的早期迹象",
-      "title_en": "AI could spot early signs of Alzheimer’s in under a minute",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-      "published_at": "2026-12-18T12:53:19Z",
-      "first_seen_at": "2026-12-18T16:15:54.843270Z",
-      "last_seen_at": "2026-12-19T12:28:06.002116Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.7,
-      "signal_score": 0.605,
-      "domain_score": 0.7,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "alzheimer",
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "cognitive",
-        "disease"
-      ]
-    },
-    {
       "id": "ddf49b646c3cbbd0b7a52b9b7d983db1803e3037",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVg5bEp3ek9aV0Q3aV8tVllQclpOUUFKX09Ob0ZpZFVsVzhFaXdjZU5qakFlVENDM0RTZVZfYk5KR1pYaUpJUHotdUt2RlVvdUo3VVQwTnlvZEdGR0l4MDVEcktNZWJWU1c5SWI1YWE5c24tLVhxcGw1bk4talVWSHcyRFdfdGsya2ZjaUt1cGpsMUZ4cVZ4UlM1cjQycF9qcEl0ckxDdjk0cDBrY0N1SEtoemk0OW1rS3dJYjAwYw?oc=5",
       "site_id": "official_rss",
@@ -515,7 +176,7 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVg5bEp3ek9aV0Q3aV8tVllQclpOUUFKX09Ob0ZpZFVsVzhFaXdjZU5qakFlVENDM0RTZVZfYk5KR1pYaUpJUHotdUt2RlVvdUo3VVQwTnlvZEdGR0l4MDVEcktNZWJWU1c5SWI1YWE5c24tLVhxcGw1bk4talVWSHcyRFdfdGsya2ZjaUt1cGpsMUZ4cVZ4UlM1cjQycF9qcEl0ckxDdjk0cDBrY0N1SEtoemk0OW1rS3dJYjAwYw?oc=5",
       "published_at": "2026-12-18T18:55:10Z",
       "first_seen_at": "2026-12-18T21:09:32.737354Z",
-      "last_seen_at": "2026-12-19T12:28:06.002116Z",
+      "last_seen_at": "2026-12-19T17:38:41.725297Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
@@ -563,7 +224,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVWFhTHlkMXhvUWdCbDUtQnR2dHN5LWRKRS1fb3VHYi1MaXdzb1BRRXBpQUdOdFNoaU9hZU5aVVFnNmFEaW5RRGFGYlVQODlpZS1GbnlXREhzX18tT2ZFdGVMYkluTjZhYlVBWUhGcFV6Q1E2NzJXRUd3cFU4X2RDZGNoV1RIY0ZuNnBVRUNEOVFOWFNMYncwbV84TmJqcDBiX3B3WDBGT3JZOTNZT0xKdW9jOXA4THc3S2ZKd092OG4?oc=5",
       "published_at": "2026-12-19T09:29:05Z",
       "first_seen_at": "2026-12-19T12:28:06.002116Z",
-      "last_seen_at": "2026-12-19T12:28:06.002116Z",
+      "last_seen_at": "2026-12-19T17:38:41.725297Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -612,7 +273,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaE5XS3ZQTHp2SWZucmhyX1RNZE9xOVpFa1lxUmRBTnhIejBtYUl1V0Nnd2RKb0xCVGRBRlFoNzlTbGNfNDZQcVROcGkwdm15Z0hiWlpZRmNGaHRUclNyVGVjUmJBeTlsei1WV1EtMXJUSWQxN1cyN0hEVEFRWTJZS0E2X2V2WkdrNkxMb0pKZHdKdXVUYk9LMlVDckhUQU51anRFcjVB?oc=5",
       "published_at": "2026-12-18T21:37:27Z",
       "first_seen_at": "2026-12-19T06:13:45.071114Z",
-      "last_seen_at": "2026-12-19T12:28:06.002116Z",
+      "last_seen_at": "2026-12-19T17:38:41.725297Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -639,147 +300,6 @@
       ],
       "longevity_signals": [
         "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "cfd6448a739c24f3d4443ee002ef8d2bc9c3dd0f",
-      "canonical_key": "url:https://longevity.technology/news/umethod-secures-four-patents-for-adaptive-dementia-care",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Longevity.Technology",
-      "source_type": "news",
-      "title": "uMETHOD secures four patents for adaptive dementia care",
-      "title_zh": "uMETHOD获得四项适应性失智症护理专利",
-      "title_en": "uMETHOD secures four patents for adaptive dementia care",
-      "url": "https://longevity.technology/news/umethod-secures-four-patents-for-adaptive-dementia-care",
-      "published_at": "2026-12-18T15:03:21Z",
-      "first_seen_at": "2026-12-19T00:30:37.592695Z",
-      "last_seen_at": "2026-12-19T06:13:45.071114Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "e711ae69c70627f6179114ae984dcf40195c934b",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHBfZ19pb3dTWF9xUG9MQ1FaYzBqXzJ4bVpNS2lIMHZfX1FqYXZLV1pqSEQwLVN0TExRYjJtN1NUaDQwam1IbXVlSk9lT0dZb0p1REVqTjVYbGZHVkZDb1pIbWpQVW5GRWxDZVEzNnhfUi1JczJxSFMtTEpBRHdmaldiNnpFeFUxaHVSQmRJMzhoRUlnLUZtN2hCa1RLc2hBNUhvVExoMGxrSU9ibFNxazBuenI?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · Brain Age",
-      "source_type": "news",
-      "title": "AI may detect early signs of Alzheimer’s in under a minute — ScienceDaily - UA.NEWS",
-      "title_zh": "人工智能可以在一分钟内检测出阿尔茨海默病的早期迹象 - ScienceDaily - UA.NEWS",
-      "title_en": "AI may detect early signs of Alzheimer’s in under a minute — ScienceDaily - UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHBfZ19pb3dTWF9xUG9MQ1FaYzBqXzJ4bVpNS2lIMHZfX1FqYXZLV1pqSEQwLVN0TExRYjJtN1NUaDQwam1IbXVlSk9lT0dZb0p1REVqTjVYbGZHVkZDb1pIbWpQVW5GRWxDZVEzNnhfUi1JczJxSFMtTEpBRHdmaldiNnpFeFUxaHVSQmRJMzhoRUlnLUZtN2hCa1RLc2hBNUhvVExoMGxrSU9ibFNxazBuenI?oc=5",
-      "published_at": "2026-12-18T13:33:36Z",
-      "first_seen_at": "2026-12-18T21:09:32.737354Z",
-      "last_seen_at": "2026-12-19T12:28:06.002116Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "alzheimer"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
-    },
-    {
-      "id": "f68bc6ac3a9866666dd74680d2d6f493c912e85f",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "AI could spot early signs of Alzheimer’s in under a minute - Science Daily",
-      "title_zh": "人工智能可以在一分钟内发现阿尔茨海默病的早期迹象 - 科学日报",
-      "title_en": "AI could spot early signs of Alzheimer’s in under a minute - Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5",
-      "published_at": "2026-12-18T12:54:01Z",
-      "first_seen_at": "2026-12-18T21:09:32.737354Z",
-      "last_seen_at": "2026-12-19T12:28:06.002116Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "alzheimer"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],

@@ -1,18 +1,17 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-19T12:28:06.002116Z",
+  "generated_at": "2026-12-19T17:38:41.725297Z",
   "topics": {
-    "ai_longevity": 1,
-    "neurodegeneration": 7
+    "neurodegeneration": 3
   },
   "source_types": {
-    "news": 8
+    "news": 3
   },
   "study_subjects": {
-    "unknown": 8
+    "unknown": 3
   },
   "publication_stages": {
-    "secondary_report": 8
+    "secondary_report": 3
   },
   "relevant_topics": {
     "aging_clock": 8,
