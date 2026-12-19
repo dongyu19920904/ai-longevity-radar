@@ -1,6 +1,6 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-19T17:38:41.725297Z",
+  "generated_at": "2026-12-19T21:20:22.789943Z",
   "topics": {
     "neurodegeneration": 3
   },
@@ -15,10 +15,10 @@
   },
   "relevant_topics": {
     "aging_clock": 8,
-    "neurodegeneration": 30,
+    "neurodegeneration": 31,
     "digital_biomarker": 3,
     "multi_omics": 6,
-    "ai_longevity": 17,
+    "ai_longevity": 16,
     "clinical_trial": 3,
     "research_tool": 1,
     "drug_discovery": 1,
