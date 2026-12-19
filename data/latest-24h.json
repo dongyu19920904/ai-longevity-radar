@@ -1,19 +1,19 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-19T06:13:45.071114Z",
+  "generated_at": "2026-12-19T12:28:06.002116Z",
   "window_hours": 24,
   "total_items": 8,
-  "total_items_raw": 422,
-  "total_items_all_mode": 422,
-  "archive_total": 3975,
+  "total_items_raw": 391,
+  "total_items_all_mode": 391,
+  "archive_total": 4076,
   "site_count": 1,
-  "source_count": 3,
+  "source_count": 4,
   "site_stats": [
     {
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "count": 8,
-      "raw_count": 31
+      "raw_count": 24
     }
   ],
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXFud3R4YmxCRGtPXzk1X2x4aGEtRDlFWVRMZmZFUTE3M3d5cmQ2eUc5Vm9HeFJ3OGFGcTJmQi1IQlhsTk5hdlRwRzNmTWdvQk5lRXQxMkZUTlZaeGJSU1hkejRWeldhSWNNenZBelNWLXEwUE1PMEhraFZYZVZWUHVKSEhFQldiV1RRVUk2V0g4bUpTQk1XZFpDLWhPendNVWtId0lYdw?oc=5",
       "published_at": "2026-12-18T14:52:47Z",
       "first_seen_at": "2026-12-19T06:13:45.071114Z",
-      "last_seen_at": "2026-12-19T06:13:45.071114Z",
+      "last_seen_at": "2026-12-19T12:28:06.002116Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -78,7 +78,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
       "published_at": "2026-12-18T12:53:19Z",
       "first_seen_at": "2026-12-18T16:15:54.843270Z",
-      "last_seen_at": "2026-12-19T06:13:45.071114Z",
+      "last_seen_at": "2026-12-19T12:28:06.002116Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -117,58 +117,6 @@
       ]
     },
     {
-      "id": "a6a33ec24d0b815dc2bf8bd71f5b0f049d3278c1",
-      "canonical_key": "url:https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "ScienceDaily Healthy Aging",
-      "source_type": "news",
-      "title": "Your voice may reveal how fast your brain and body are aging",
-      "title_zh": "你的声音可能揭示你的大脑和身体衰老的速度",
-      "title_en": "Your voice may reveal how fast your brain and body are aging",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-      "published_at": "2026-12-18T10:47:39Z",
-      "first_seen_at": "2026-12-18T16:15:54.843270Z",
-      "last_seen_at": "2026-12-19T06:13:45.071114Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.7,
-      "signal_score": 0.605,
-      "domain_score": 0.7,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "aging",
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "brain",
-        "cognitive",
-        "health"
-      ]
-    },
-    {
       "id": "ddf49b646c3cbbd0b7a52b9b7d983db1803e3037",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVg5bEp3ek9aV0Q3aV8tVllQclpOUUFKX09Ob0ZpZFVsVzhFaXdjZU5qakFlVENDM0RTZVZfYk5KR1pYaUpJUHotdUt2RlVvdUo3VVQwTnlvZEdGR0l4MDVEcktNZWJWU1c5SWI1YWE5c24tLVhxcGw1bk4talVWSHcyRFdfdGsya2ZjaUt1cGpsMUZ4cVZ4UlM1cjQycF9qcEl0ckxDdjk0cDBrY0N1SEtoemk0OW1rS3dJYjAwYw?oc=5",
       "site_id": "official_rss",
@@ -181,7 +129,7 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVg5bEp3ek9aV0Q3aV8tVllQclpOUUFKX09Ob0ZpZFVsVzhFaXdjZU5qakFlVENDM0RTZVZfYk5KR1pYaUpJUHotdUt2RlVvdUo3VVQwTnlvZEdGR0l4MDVEcktNZWJWU1c5SWI1YWE5c24tLVhxcGw1bk4talVWSHcyRFdfdGsya2ZjaUt1cGpsMUZ4cVZ4UlM1cjQycF9qcEl0ckxDdjk0cDBrY0N1SEtoemk0OW1rS3dJYjAwYw?oc=5",
       "published_at": "2026-12-18T18:55:10Z",
       "first_seen_at": "2026-12-18T21:09:32.737354Z",
-      "last_seen_at": "2026-12-19T06:13:45.071114Z",
+      "last_seen_at": "2026-12-19T12:28:06.002116Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
@@ -217,6 +165,55 @@
       "biological_context_signals": []
     },
     {
+      "id": "67f59dfe307022729669efd872c024c4f8a9ed21",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVWFhTHlkMXhvUWdCbDUtQnR2dHN5LWRKRS1fb3VHYi1MaXdzb1BRRXBpQUdOdFNoaU9hZU5aVVFnNmFEaW5RRGFGYlVQODlpZS1GbnlXREhzX18tT2ZFdGVMYkluTjZhYlVBWUhGcFV6Q1E2NzJXRUd3cFU4X2RDZGNoV1RIY0ZuNnBVRUNEOVFOWFNMYncwbV84TmJqcDBiX3B3WDBGT3JZOTNZT0xKdW9jOXA4THc3S2ZKd092OG4?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "AI could detect early signs of Alzheimer’s disease by analyzing speech in less than a minute - IGIHE News",
+      "title_zh": "人工智能可以通过分析不到一分钟的语音来检测阿尔茨海默病的早期迹象 - IGIHE新闻",
+      "title_en": "AI could detect early signs of Alzheimer’s disease by analyzing speech in less than a minute - IGIHE News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVWFhTHlkMXhvUWdCbDUtQnR2dHN5LWRKRS1fb3VHYi1MaXdzb1BRRXBpQUdOdFNoaU9hZU5aVVFnNmFEaW5RRGFGYlVQODlpZS1GbnlXREhzX18tT2ZFdGVMYkluTjZhYlVBWUhGcFV6Q1E2NzJXRUd3cFU4X2RDZGNoV1RIY0ZuNnBVRUNEOVFOWFNMYncwbV84TmJqcDBiX3B3WDBGT3JZOTNZT0xKdW9jOXA4THc3S2ZKd092OG4?oc=5",
+      "published_at": "2026-12-19T09:29:05Z",
+      "first_seen_at": "2026-12-19T12:28:06.002116Z",
+      "last_seen_at": "2026-12-19T12:28:06.002116Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "disease"
+      ]
+    },
+    {
       "id": "e3b4183198664a5da1007b1bfd9c61fb74115f2a",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMipgFBVV95cUxNaE5XS3ZQTHp2SWZucmhyX1RNZE9xOVpFa1lxUmRBTnhIejBtYUl1V0Nnd2RKb0xCVGRBRlFoNzlTbGNfNDZQcVROcGkwdm15Z0hiWlpZRmNGaHRUclNyVGVjUmJBeTlsei1WV1EtMXJUSWQxN1cyN0hEVEFRWTJZS0E2X2V2WkdrNkxMb0pKZHdKdXVUYk9LMlVDckhUQU51anRFcjVB?oc=5",
       "site_id": "official_rss",
@@ -229,7 +226,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaE5XS3ZQTHp2SWZucmhyX1RNZE9xOVpFa1lxUmRBTnhIejBtYUl1V0Nnd2RKb0xCVGRBRlFoNzlTbGNfNDZQcVROcGkwdm15Z0hiWlpZRmNGaHRUclNyVGVjUmJBeTlsei1WV1EtMXJUSWQxN1cyN0hEVEFRWTJZS0E2X2V2WkdrNkxMb0pKZHdKdXVUYk9LMlVDckhUQU51anRFcjVB?oc=5",
       "published_at": "2026-12-18T21:37:27Z",
       "first_seen_at": "2026-12-19T06:13:45.071114Z",
-      "last_seen_at": "2026-12-19T06:13:45.071114Z",
+      "last_seen_at": "2026-12-19T12:28:06.002116Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -315,7 +312,7 @@
       "canonical_key": "url:https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHBfZ19pb3dTWF9xUG9MQ1FaYzBqXzJ4bVpNS2lIMHZfX1FqYXZLV1pqSEQwLVN0TExRYjJtN1NUaDQwam1IbXVlSk9lT0dZb0p1REVqTjVYbGZHVkZDb1pIbWpQVW5GRWxDZVEzNnhfUi1JczJxSFMtTEpBRHdmaldiNnpFeFUxaHVSQmRJMzhoRUlnLUZtN2hCa1RLc2hBNUhvVExoMGxrSU9ibFNxazBuenI?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
+      "source": "Google News · Brain Age",
       "source_type": "news",
       "title": "AI may detect early signs of Alzheimer’s in under a minute — ScienceDaily - UA.NEWS",
       "title_zh": "人工智能可以在一分钟内检测出阿尔茨海默病的早期迹象 - ScienceDaily - UA.NEWS",
@@ -323,7 +320,7 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHBfZ19pb3dTWF9xUG9MQ1FaYzBqXzJ4bVpNS2lIMHZfX1FqYXZLV1pqSEQwLVN0TExRYjJtN1NUaDQwam1IbXVlSk9lT0dZb0p1REVqTjVYbGZHVkZDb1pIbWpQVW5GRWxDZVEzNnhfUi1JczJxSFMtTEpBRHdmaldiNnpFeFUxaHVSQmRJMzhoRUlnLUZtN2hCa1RLc2hBNUhvVExoMGxrSU9ibFNxazBuenI?oc=5",
       "published_at": "2026-12-18T13:33:36Z",
       "first_seen_at": "2026-12-18T21:09:32.737354Z",
-      "last_seen_at": "2026-12-19T06:13:45.071114Z",
+      "last_seen_at": "2026-12-19T12:28:06.002116Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -370,7 +367,7 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5",
       "published_at": "2026-12-18T12:54:01Z",
       "first_seen_at": "2026-12-18T21:09:32.737354Z",
-      "last_seen_at": "2026-12-19T06:13:45.071114Z",
+      "last_seen_at": "2026-12-19T12:28:06.002116Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -419,7 +416,7 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXFud3R4YmxCRGtPXzk1X2x4aGEtRDlFWVRMZmZFUTE3M3d5cmQ2eUc5Vm9HeFJ3OGFGcTJmQi1IQlhsTk5hdlRwRzNmTWdvQk5lRXQxMkZUTlZaeGJSU1hkejRWeldhSWNNenZBelNWLXEwUE1PMEhraFZYZVZWUHVKSEhFQldiV1RRVUk2V0g4bUpTQk1XZFpDLWhPendNVWtId0lYdw?oc=5",
       "published_at": "2026-12-18T14:52:47Z",
       "first_seen_at": "2026-12-19T06:13:45.071114Z",
-      "last_seen_at": "2026-12-19T06:13:45.071114Z",
+      "last_seen_at": "2026-12-19T12:28:06.002116Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -467,7 +464,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
       "published_at": "2026-12-18T12:53:19Z",
       "first_seen_at": "2026-12-18T16:15:54.843270Z",
-      "last_seen_at": "2026-12-19T06:13:45.071114Z",
+      "last_seen_at": "2026-12-19T12:28:06.002116Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -506,58 +503,6 @@
       ]
     },
     {
-      "id": "a6a33ec24d0b815dc2bf8bd71f5b0f049d3278c1",
-      "canonical_key": "url:https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "ScienceDaily Healthy Aging",
-      "source_type": "news",
-      "title": "Your voice may reveal how fast your brain and body are aging",
-      "title_zh": "你的声音可能揭示你的大脑和身体衰老的速度",
-      "title_en": "Your voice may reveal how fast your brain and body are aging",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-      "published_at": "2026-12-18T10:47:39Z",
-      "first_seen_at": "2026-12-18T16:15:54.843270Z",
-      "last_seen_at": "2026-12-19T06:13:45.071114Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.7,
-      "signal_score": 0.605,
-      "domain_score": 0.7,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "neurodegeneration"
-      ],
-      "primary_topic": "neurodegeneration",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "aging",
-        "dementia"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "brain",
-        "cognitive",
-        "health"
-      ]
-    },
-    {
       "id": "ddf49b646c3cbbd0b7a52b9b7d983db1803e3037",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVg5bEp3ek9aV0Q3aV8tVllQclpOUUFKX09Ob0ZpZFVsVzhFaXdjZU5qakFlVENDM0RTZVZfYk5KR1pYaUpJUHotdUt2RlVvdUo3VVQwTnlvZEdGR0l4MDVEcktNZWJWU1c5SWI1YWE5c24tLVhxcGw1bk4talVWSHcyRFdfdGsya2ZjaUt1cGpsMUZ4cVZ4UlM1cjQycF9qcEl0ckxDdjk0cDBrY0N1SEtoemk0OW1rS3dJYjAwYw?oc=5",
       "site_id": "official_rss",
@@ -570,7 +515,7 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVg5bEp3ek9aV0Q3aV8tVllQclpOUUFKX09Ob0ZpZFVsVzhFaXdjZU5qakFlVENDM0RTZVZfYk5KR1pYaUpJUHotdUt2RlVvdUo3VVQwTnlvZEdGR0l4MDVEcktNZWJWU1c5SWI1YWE5c24tLVhxcGw1bk4talVWSHcyRFdfdGsya2ZjaUt1cGpsMUZ4cVZ4UlM1cjQycF9qcEl0ckxDdjk0cDBrY0N1SEtoemk0OW1rS3dJYjAwYw?oc=5",
       "published_at": "2026-12-18T18:55:10Z",
       "first_seen_at": "2026-12-18T21:09:32.737354Z",
-      "last_seen_at": "2026-12-19T06:13:45.071114Z",
+      "last_seen_at": "2026-12-19T12:28:06.002116Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
@@ -606,6 +551,55 @@
       "biological_context_signals": []
     },
     {
+      "id": "67f59dfe307022729669efd872c024c4f8a9ed21",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVWFhTHlkMXhvUWdCbDUtQnR2dHN5LWRKRS1fb3VHYi1MaXdzb1BRRXBpQUdOdFNoaU9hZU5aVVFnNmFEaW5RRGFGYlVQODlpZS1GbnlXREhzX18tT2ZFdGVMYkluTjZhYlVBWUhGcFV6Q1E2NzJXRUd3cFU4X2RDZGNoV1RIY0ZuNnBVRUNEOVFOWFNMYncwbV84TmJqcDBiX3B3WDBGT3JZOTNZT0xKdW9jOXA4THc3S2ZKd092OG4?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "AI could detect early signs of Alzheimer’s disease by analyzing speech in less than a minute - IGIHE News",
+      "title_zh": "人工智能可以通过分析不到一分钟的语音来检测阿尔茨海默病的早期迹象 - IGIHE新闻",
+      "title_en": "AI could detect early signs of Alzheimer’s disease by analyzing speech in less than a minute - IGIHE News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVWFhTHlkMXhvUWdCbDUtQnR2dHN5LWRKRS1fb3VHYi1MaXdzb1BRRXBpQUdOdFNoaU9hZU5aVVFnNmFEaW5RRGFGYlVQODlpZS1GbnlXREhzX18tT2ZFdGVMYkluTjZhYlVBWUhGcFV6Q1E2NzJXRUd3cFU4X2RDZGNoV1RIY0ZuNnBVRUNEOVFOWFNMYncwbV84TmJqcDBiX3B3WDBGT3JZOTNZT0xKdW9jOXA4THc3S2ZKd092OG4?oc=5",
+      "published_at": "2026-12-19T09:29:05Z",
+      "first_seen_at": "2026-12-19T12:28:06.002116Z",
+      "last_seen_at": "2026-12-19T12:28:06.002116Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "disease"
+      ]
+    },
+    {
       "id": "e3b4183198664a5da1007b1bfd9c61fb74115f2a",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMipgFBVV95cUxNaE5XS3ZQTHp2SWZucmhyX1RNZE9xOVpFa1lxUmRBTnhIejBtYUl1V0Nnd2RKb0xCVGRBRlFoNzlTbGNfNDZQcVROcGkwdm15Z0hiWlpZRmNGaHRUclNyVGVjUmJBeTlsei1WV1EtMXJUSWQxN1cyN0hEVEFRWTJZS0E2X2V2WkdrNkxMb0pKZHdKdXVUYk9LMlVDckhUQU51anRFcjVB?oc=5",
       "site_id": "official_rss",
@@ -618,7 +612,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaE5XS3ZQTHp2SWZucmhyX1RNZE9xOVpFa1lxUmRBTnhIejBtYUl1V0Nnd2RKb0xCVGRBRlFoNzlTbGNfNDZQcVROcGkwdm15Z0hiWlpZRmNGaHRUclNyVGVjUmJBeTlsei1WV1EtMXJUSWQxN1cyN0hEVEFRWTJZS0E2X2V2WkdrNkxMb0pKZHdKdXVUYk9LMlVDckhUQU51anRFcjVB?oc=5",
       "published_at": "2026-12-18T21:37:27Z",
       "first_seen_at": "2026-12-19T06:13:45.071114Z",
-      "last_seen_at": "2026-12-19T06:13:45.071114Z",
+      "last_seen_at": "2026-12-19T12:28:06.002116Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -704,7 +698,7 @@
       "canonical_key": "url:https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHBfZ19pb3dTWF9xUG9MQ1FaYzBqXzJ4bVpNS2lIMHZfX1FqYXZLV1pqSEQwLVN0TExRYjJtN1NUaDQwam1IbXVlSk9lT0dZb0p1REVqTjVYbGZHVkZDb1pIbWpQVW5GRWxDZVEzNnhfUi1JczJxSFMtTEpBRHdmaldiNnpFeFUxaHVSQmRJMzhoRUlnLUZtN2hCa1RLc2hBNUhvVExoMGxrSU9ibFNxazBuenI?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
+      "source": "Google News · Brain Age",
       "source_type": "news",
       "title": "AI may detect early signs of Alzheimer’s in under a minute — ScienceDaily - UA.NEWS",
       "title_zh": "人工智能可以在一分钟内检测出阿尔茨海默病的早期迹象 - ScienceDaily - UA.NEWS",
@@ -712,7 +706,7 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHBfZ19pb3dTWF9xUG9MQ1FaYzBqXzJ4bVpNS2lIMHZfX1FqYXZLV1pqSEQwLVN0TExRYjJtN1NUaDQwam1IbXVlSk9lT0dZb0p1REVqTjVYbGZHVkZDb1pIbWpQVW5GRWxDZVEzNnhfUi1JczJxSFMtTEpBRHdmaldiNnpFeFUxaHVSQmRJMzhoRUlnLUZtN2hCa1RLc2hBNUhvVExoMGxrSU9ibFNxazBuenI?oc=5",
       "published_at": "2026-12-18T13:33:36Z",
       "first_seen_at": "2026-12-18T21:09:32.737354Z",
-      "last_seen_at": "2026-12-19T06:13:45.071114Z",
+      "last_seen_at": "2026-12-19T12:28:06.002116Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -759,7 +753,7 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5",
       "published_at": "2026-12-18T12:54:01Z",
       "first_seen_at": "2026-12-18T21:09:32.737354Z",
-      "last_seen_at": "2026-12-19T06:13:45.071114Z",
+      "last_seen_at": "2026-12-19T12:28:06.002116Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
