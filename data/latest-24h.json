@@ -1,11 +1,11 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-21T08:56:56.463396Z",
+  "generated_at": "2026-12-21T18:59:14.762531Z",
   "window_hours": 24,
   "total_items": 1,
-  "total_items_raw": 319,
-  "total_items_all_mode": 319,
-  "archive_total": 4727,
+  "total_items_raw": 174,
+  "total_items_all_mode": 174,
+  "archive_total": 4713,
   "site_count": 1,
   "source_count": 1,
   "site_stats": [
@@ -13,7 +13,7 @@
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "count": 1,
-      "raw_count": 4
+      "raw_count": 8
     }
   ],
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY2UtWTIxN25ieU1oSi1MWC14bTlMR1BMSUJBMWhmY0FxWTRWZURFTkF0WVhabkl4dHRPT1pkRXNobWRYRzROVnFmOTNIc0g5YWxURGt1dmRaSEM2N2l6WDlVc1VOdkI1Z0Znek1Mc3RzN0lKaEo3VFJfR2NfTkhieGtsdm5OQ3B4UnNKWFVlTVpKMHZna2puX0lFb2NrVkkyeEZqVDAyRVdrTGE2WmxSUEQtSFJ3T2p1V2EtY3lHSG1uTUFEWTFlRHU2dVZHQUk?oc=5",
       "published_at": "2026-12-21T03:12:00Z",
       "first_seen_at": "2026-12-21T08:56:56.463396Z",
-      "last_seen_at": "2026-12-21T08:56:56.463396Z",
+      "last_seen_at": "2026-12-21T18:59:14.762531Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -81,7 +81,7 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY2UtWTIxN25ieU1oSi1MWC14bTlMR1BMSUJBMWhmY0FxWTRWZURFTkF0WVhabkl4dHRPT1pkRXNobWRYRzROVnFmOTNIc0g5YWxURGt1dmRaSEM2N2l6WDlVc1VOdkI1Z0Znek1Mc3RzN0lKaEo3VFJfR2NfTkhieGtsdm5OQ3B4UnNKWFVlTVpKMHZna2puX0lFb2NrVkkyeEZqVDAyRVdrTGE2WmxSUEQtSFJ3T2p1V2EtY3lHSG1uTUFEWTFlRHU2dVZHQUk?oc=5",
       "published_at": "2026-12-21T03:12:00Z",
       "first_seen_at": "2026-12-21T08:56:56.463396Z",
-      "last_seen_at": "2026-12-21T08:56:56.463396Z",
+      "last_seen_at": "2026-12-21T18:59:14.762531Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
