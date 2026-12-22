@@ -1,22 +1,70 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-21T18:59:14.762531Z",
+  "generated_at": "2026-12-22T01:27:23.996459Z",
   "window_hours": 24,
-  "total_items": 1,
-  "total_items_raw": 174,
-  "total_items_all_mode": 174,
-  "archive_total": 4713,
+  "total_items": 2,
+  "total_items_raw": 488,
+  "total_items_all_mode": 488,
+  "archive_total": 5003,
   "site_count": 1,
   "source_count": 1,
   "site_stats": [
     {
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "count": 1,
-      "raw_count": 8
+      "count": 2,
+      "raw_count": 17
     }
   ],
   "items": [
+    {
+      "id": "ee74a952e1a4d13c7688026fcf0a60d06b8a6fe8",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMijAFBVV95cUxNdzNlcXdMLThMNVlyTTZGM1hJVi12RWpMWUQ3djZPUWw2MEtZdE9FVi05VjF6UkI5WGZWYV9jaXhNYjBPbDFpdFpYOXdXb3pFazR0VGZ0SWUxeEJNMGtPc29rS21XVXFfeFRxcVdTUVVWVm5QMzZnZS1ycElESTBOWFBRNXFZTmFrbmdLaw?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "How AI Could Transform Alzheimer’s Diagnosis and Care - Being Patient",
+      "title_en": "How AI Could Transform Alzheimer’s Diagnosis and Care - Being Patient",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdzNlcXdMLThMNVlyTTZGM1hJVi12RWpMWUQ3djZPUWw2MEtZdE9FVi05VjF6UkI5WGZWYV9jaXhNYjBPbDFpdFpYOXdXb3pFazR0VGZ0SWUxeEJNMGtPc29rS21XVXFfeFRxcVdTUVVWVm5QMzZnZS1ycElESTBOWFBRNXFZTmFrbmdLaw?oc=5",
+      "published_at": "2026-12-21T22:35:35Z",
+      "first_seen_at": "2026-12-22T01:27:23.996459Z",
+      "last_seen_at": "2026-12-22T01:27:23.996459Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "human",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "patient"
+      ]
+    },
     {
       "id": "01687fc6620cefa63430ce83aba94fecd1591d09",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMizwFBVV95cUxOY2UtWTIxN25ieU1oSi1MWC14bTlMR1BMSUJBMWhmY0FxWTRWZURFTkF0WVhabkl4dHRPT1pkRXNobWRYRzROVnFmOTNIc0g5YWxURGt1dmRaSEM2N2l6WDlVc1VOdkI1Z0Znek1Mc3RzN0lKaEo3VFJfR2NfTkhieGtsdm5OQ3B4UnNKWFVlTVpKMHZna2puX0lFb2NrVkkyeEZqVDAyRVdrTGE2WmxSUEQtSFJ3T2p1V2EtY3lHSG1uTUFEWTFlRHU2dVZHQUk?oc=5",
@@ -30,7 +78,7 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY2UtWTIxN25ieU1oSi1MWC14bTlMR1BMSUJBMWhmY0FxWTRWZURFTkF0WVhabkl4dHRPT1pkRXNobWRYRzROVnFmOTNIc0g5YWxURGt1dmRaSEM2N2l6WDlVc1VOdkI1Z0Znek1Mc3RzN0lKaEo3VFJfR2NfTkhieGtsdm5OQ3B4UnNKWFVlTVpKMHZna2puX0lFb2NrVkkyeEZqVDAyRVdrTGE2WmxSUEQtSFJ3T2p1V2EtY3lHSG1uTUFEWTFlRHU2dVZHQUk?oc=5",
       "published_at": "2026-12-21T03:12:00Z",
       "first_seen_at": "2026-12-21T08:56:56.463396Z",
-      "last_seen_at": "2026-12-21T18:59:14.762531Z",
+      "last_seen_at": "2026-12-22T01:27:23.996459Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -69,6 +117,54 @@
   ],
   "items_ai": [
     {
+      "id": "ee74a952e1a4d13c7688026fcf0a60d06b8a6fe8",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMijAFBVV95cUxNdzNlcXdMLThMNVlyTTZGM1hJVi12RWpMWUQ3djZPUWw2MEtZdE9FVi05VjF6UkI5WGZWYV9jaXhNYjBPbDFpdFpYOXdXb3pFazR0VGZ0SWUxeEJNMGtPc29rS21XVXFfeFRxcVdTUVVWVm5QMzZnZS1ycElESTBOWFBRNXFZTmFrbmdLaw?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "How AI Could Transform Alzheimer’s Diagnosis and Care - Being Patient",
+      "title_en": "How AI Could Transform Alzheimer’s Diagnosis and Care - Being Patient",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdzNlcXdMLThMNVlyTTZGM1hJVi12RWpMWUQ3djZPUWw2MEtZdE9FVi05VjF6UkI5WGZWYV9jaXhNYjBPbDFpdFpYOXdXb3pFazR0VGZ0SWUxeEJNMGtPc29rS21XVXFfeFRxcVdTUVVWVm5QMzZnZS1ycElESTBOWFBRNXFZTmFrbmdLaw?oc=5",
+      "published_at": "2026-12-21T22:35:35Z",
+      "first_seen_at": "2026-12-22T01:27:23.996459Z",
+      "last_seen_at": "2026-12-22T01:27:23.996459Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "human",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "patient"
+      ]
+    },
+    {
       "id": "01687fc6620cefa63430ce83aba94fecd1591d09",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMizwFBVV95cUxOY2UtWTIxN25ieU1oSi1MWC14bTlMR1BMSUJBMWhmY0FxWTRWZURFTkF0WVhabkl4dHRPT1pkRXNobWRYRzROVnFmOTNIc0g5YWxURGt1dmRaSEM2N2l6WDlVc1VOdkI1Z0Znek1Mc3RzN0lKaEo3VFJfR2NfTkhieGtsdm5OQ3B4UnNKWFVlTVpKMHZna2puX0lFb2NrVkkyeEZqVDAyRVdrTGE2WmxSUEQtSFJ3T2p1V2EtY3lHSG1uTUFEWTFlRHU2dVZHQUk?oc=5",
       "site_id": "official_rss",
@@ -81,7 +177,7 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY2UtWTIxN25ieU1oSi1MWC14bTlMR1BMSUJBMWhmY0FxWTRWZURFTkF0WVhabkl4dHRPT1pkRXNobWRYRzROVnFmOTNIc0g5YWxURGt1dmRaSEM2N2l6WDlVc1VOdkI1Z0Znek1Mc3RzN0lKaEo3VFJfR2NfTkhieGtsdm5OQ3B4UnNKWFVlTVpKMHZna2puX0lFb2NrVkkyeEZqVDAyRVdrTGE2WmxSUEQtSFJ3T2p1V2EtY3lHSG1uTUFEWTFlRHU2dVZHQUk?oc=5",
       "published_at": "2026-12-21T03:12:00Z",
       "first_seen_at": "2026-12-21T08:56:56.463396Z",
-      "last_seen_at": "2026-12-21T18:59:14.762531Z",
+      "last_seen_at": "2026-12-22T01:27:23.996459Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
