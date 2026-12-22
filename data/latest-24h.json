@@ -1,22 +1,128 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-22T16:48:35.851815Z",
+  "generated_at": "2026-12-22T21:58:55.030823Z",
   "window_hours": 24,
-  "total_items": 3,
-  "total_items_raw": 362,
-  "total_items_all_mode": 362,
-  "archive_total": 5168,
-  "site_count": 1,
-  "source_count": 1,
+  "total_items": 6,
+  "total_items_raw": 527,
+  "total_items_all_mode": 527,
+  "archive_total": 5504,
+  "site_count": 3,
+  "source_count": 3,
   "site_stats": [
     {
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "count": 3,
-      "raw_count": 23
+      "count": 4,
+      "raw_count": 30
+    },
+    {
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "count": 1,
+      "raw_count": 13
+    },
+    {
+      "site_id": "github_projects",
+      "site_name": "GitHub 研究项目",
+      "count": 1,
+      "raw_count": 1
     }
   ],
   "items": [
+    {
+      "id": "ae5e29fa61a9de833f6f542b52cf4ea20928f350",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13890071",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Ethical dilemmas and adaptations of family caregivers in AI-assisted and digital dementia care from the perspective of technological mediation: a qualitative meta-synthesis",
+      "title_zh": "从技术中介的角度探讨家庭照护者在人工智能辅助和数字化失智症照护中的伦理困境与适应：一项定性元综合研究",
+      "title_en": "Ethical dilemmas and adaptations of family caregivers in AI-assisted and digital dementia care from the perspective of technological mediation: a qualitative meta-synthesis",
+      "url": "https://europepmc.org/article/MED/PMC13890071",
+      "published_at": "2026-12-22T00:00:00Z",
+      "first_seen_at": "2026-12-22T21:58:55.030823Z",
+      "last_seen_at": "2026-12-22T21:58:55.030823Z",
+      "ai_is_related": true,
+      "ai_score": 0.65,
+      "longevity_is_related": true,
+      "longevity_score": 0.66,
+      "signal_score": 0.718,
+      "domain_score": 0.66,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "dementia"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "7ba6d83b64bcf972a86d9a82b83ed6b9cbdb7915",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMib0FVX3lxTE9MMXFCOHU0MmxWWlB3R1lPR1Y0ZlJEVGJVc01xM3BfT2RFXzhXQjFrVWFlV1FTWGIxNzZCZ1lpTTNiOXVrcktONjJ0d1VpRWdjRnpvbS1XaTBhUTJiMjFXRVljMVhZRTBoeVhuWGZ5Zw?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Derya Unutmaz on How AI Will Defeat Aging - Lifespan Research Institute",
+      "title_zh": "Derya Unutmaz谈人工智能将如何战胜衰老——寿命研究学院",
+      "title_en": "Derya Unutmaz on How AI Will Defeat Aging - Lifespan Research Institute",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MMXFCOHU0MmxWWlB3R1lPR1Y0ZlJEVGJVc01xM3BfT2RFXzhXQjFrVWFlV1FTWGIxNzZCZ1lpTTNiOXVrcktONjJ0d1VpRWdjRnpvbS1XaTBhUTJiMjFXRVljMVhZRTBoeVhuWGZ5Zw?oc=5",
+      "published_at": "2026-12-22T18:02:18Z",
+      "first_seen_at": "2026-12-22T21:58:55.030823Z",
+      "last_seen_at": "2026-12-22T21:58:55.030823Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.605,
+      "domain_score": 0.7,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging",
+        "lifespan"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
     {
       "id": "4174f061074f9445a7cabaa67cfe11ffe5dcaadd",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMilgFBVV95cUxOcXk2bFBod252Tnk5b296TWVEU2FEVnZYS3IxbFJkY2FQc3hPSU92QVZieDloTFd2V0h4b0Q4Wkc3dV9rcmpPY05SY3RmVkxCNnZrVGdfSzV3a0lrcm1jMkstNk9pWUdGcy1idmI0WEttVmxGNHpESEZyOE1fWjY0X2t6OU9SWkJ2UmZYLXQ1MXZNNnNTd1E?oc=5",
@@ -25,11 +131,12 @@
       "source": "Google News · AI Longevity",
       "source_type": "news",
       "title": "New AI Model Can Estimate Biological Age without Molecular Testing - Hungary Today",
+      "title_zh": "新型人工智能模型无需分子检测即可估算生物年龄 - 《匈牙利今日报》",
       "title_en": "New AI Model Can Estimate Biological Age without Molecular Testing - Hungary Today",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcXk2bFBod252Tnk5b296TWVEU2FEVnZYS3IxbFJkY2FQc3hPSU92QVZieDloTFd2V0h4b0Q4Wkc3dV9rcmpPY05SY3RmVkxCNnZrVGdfSzV3a0lrcm1jMkstNk9pWUdGcy1idmI0WEttVmxGNHpESEZyOE1fWjY0X2t6OU9SWkJ2UmZYLXQ1MXZNNnNTd1E?oc=5",
       "published_at": "2026-12-22T01:19:52Z",
       "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-22T16:48:35.851815Z",
+      "last_seen_at": "2026-12-22T21:58:55.030823Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
@@ -72,11 +179,12 @@
       "source": "Google News · AI Longevity",
       "source_type": "news",
       "title": "[Longevity & Generations] The Compression of Early Adulthood in the Age of AI - economy.ac",
+      "title_zh": "[长寿与代际] 人工智能时代早期成年期的压缩 - economy.ac",
       "title_en": "[Longevity & Generations] The Compression of Early Adulthood in the Age of AI - economy.ac",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XamY0ZG9KSlgxdHA3cVZ0U0draC1mSkV2YTctM2hIc01aZTg4VFVsVm5DdVEyZXdsOVNFbTBfY1pTSkdJUi10ampvVjlQejFQVkEzSmFxUGQzdw?oc=5",
       "published_at": "2026-12-21T23:30:01Z",
       "first_seen_at": "2026-12-22T08:56:16.108706Z",
-      "last_seen_at": "2026-12-22T16:48:35.851815Z",
+      "last_seen_at": "2026-12-22T21:58:55.030823Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -123,7 +231,7 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdzNlcXdMLThMNVlyTTZGM1hJVi12RWpMWUQ3djZPUWw2MEtZdE9FVi05VjF6UkI5WGZWYV9jaXhNYjBPbDFpdFpYOXdXb3pFazR0VGZ0SWUxeEJNMGtPc29rS21XVXFfeFRxcVdTUVVWVm5QMzZnZS1ycElESTBOWFBRNXFZTmFrbmdLaw?oc=5",
       "published_at": "2026-12-21T22:35:35Z",
       "first_seen_at": "2026-12-22T01:27:23.996459Z",
-      "last_seen_at": "2026-12-22T16:48:35.851815Z",
+      "last_seen_at": "2026-12-22T21:58:55.030823Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -158,9 +266,149 @@
       "biological_context_signals": [
         "patient"
       ]
+    },
+    {
+      "id": "bc8ad2f07a09cae6c36a748d36433c2dbc358443",
+      "canonical_key": "repo:naveedahmed24/brain-age-estimation-using-deep-learning",
+      "site_id": "github_projects",
+      "site_name": "GitHub 研究项目",
+      "source": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning",
+      "source_type": "project",
+      "title": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning: AI longevity research project",
+      "title_zh": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning：人工智能长寿研究项目",
+      "title_en": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning: AI longevity research project",
+      "url": "https://github.com/naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning",
+      "published_at": "2026-12-22T18:58:50Z",
+      "first_seen_at": "2026-12-22T21:58:55.030823Z",
+      "last_seen_at": "2026-12-22T21:58:55.030823Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "longevity_is_related": true,
+      "longevity_score": 0.57,
+      "signal_score": 0.524,
+      "domain_score": 0.57,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "research_tool"
+      ],
+      "primary_topic": "research_tool",
+      "study_subject": "unknown",
+      "publication_stage": "software_project",
+      "evidence_type": "project",
+      "risk_flags": [],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "longevity"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain"
+      ]
     }
   ],
   "items_ai": [
+    {
+      "id": "ae5e29fa61a9de833f6f542b52cf4ea20928f350",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13890071",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Ethical dilemmas and adaptations of family caregivers in AI-assisted and digital dementia care from the perspective of technological mediation: a qualitative meta-synthesis",
+      "title_zh": "从技术中介的角度探讨家庭照护者在人工智能辅助和数字化失智症照护中的伦理困境与适应：一项定性元综合研究",
+      "title_en": "Ethical dilemmas and adaptations of family caregivers in AI-assisted and digital dementia care from the perspective of technological mediation: a qualitative meta-synthesis",
+      "url": "https://europepmc.org/article/MED/PMC13890071",
+      "published_at": "2026-12-22T00:00:00Z",
+      "first_seen_at": "2026-12-22T21:58:55.030823Z",
+      "last_seen_at": "2026-12-22T21:58:55.030823Z",
+      "ai_is_related": true,
+      "ai_score": 0.65,
+      "longevity_is_related": true,
+      "longevity_score": 0.66,
+      "signal_score": 0.718,
+      "domain_score": 0.66,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "dementia"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "7ba6d83b64bcf972a86d9a82b83ed6b9cbdb7915",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMib0FVX3lxTE9MMXFCOHU0MmxWWlB3R1lPR1Y0ZlJEVGJVc01xM3BfT2RFXzhXQjFrVWFlV1FTWGIxNzZCZ1lpTTNiOXVrcktONjJ0d1VpRWdjRnpvbS1XaTBhUTJiMjFXRVljMVhZRTBoeVhuWGZ5Zw?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Derya Unutmaz on How AI Will Defeat Aging - Lifespan Research Institute",
+      "title_zh": "Derya Unutmaz谈人工智能将如何战胜衰老——寿命研究学院",
+      "title_en": "Derya Unutmaz on How AI Will Defeat Aging - Lifespan Research Institute",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MMXFCOHU0MmxWWlB3R1lPR1Y0ZlJEVGJVc01xM3BfT2RFXzhXQjFrVWFlV1FTWGIxNzZCZ1lpTTNiOXVrcktONjJ0d1VpRWdjRnpvbS1XaTBhUTJiMjFXRVljMVhZRTBoeVhuWGZ5Zw?oc=5",
+      "published_at": "2026-12-22T18:02:18Z",
+      "first_seen_at": "2026-12-22T21:58:55.030823Z",
+      "last_seen_at": "2026-12-22T21:58:55.030823Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.7,
+      "signal_score": 0.605,
+      "domain_score": 0.7,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging",
+        "lifespan"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
     {
       "id": "4174f061074f9445a7cabaa67cfe11ffe5dcaadd",
       "canonical_key": "url:https://news.google.com/rss/articles/CBMilgFBVV95cUxOcXk2bFBod252Tnk5b296TWVEU2FEVnZYS3IxbFJkY2FQc3hPSU92QVZieDloTFd2V0h4b0Q4Wkc3dV9rcmpPY05SY3RmVkxCNnZrVGdfSzV3a0lrcm1jMkstNk9pWUdGcy1idmI0WEttVmxGNHpESEZyOE1fWjY0X2t6OU9SWkJ2UmZYLXQ1MXZNNnNTd1E?oc=5",
@@ -169,11 +417,12 @@
       "source": "Google News · AI Longevity",
       "source_type": "news",
       "title": "New AI Model Can Estimate Biological Age without Molecular Testing - Hungary Today",
+      "title_zh": "新型人工智能模型无需分子检测即可估算生物年龄 - 《匈牙利今日报》",
       "title_en": "New AI Model Can Estimate Biological Age without Molecular Testing - Hungary Today",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcXk2bFBod252Tnk5b296TWVEU2FEVnZYS3IxbFJkY2FQc3hPSU92QVZieDloTFd2V0h4b0Q4Wkc3dV9rcmpPY05SY3RmVkxCNnZrVGdfSzV3a0lrcm1jMkstNk9pWUdGcy1idmI0WEttVmxGNHpESEZyOE1fWjY0X2t6OU9SWkJ2UmZYLXQ1MXZNNnNTd1E?oc=5",
       "published_at": "2026-12-22T01:19:52Z",
       "first_seen_at": "2026-12-16T17:58:08.595231Z",
-      "last_seen_at": "2026-12-22T16:48:35.851815Z",
+      "last_seen_at": "2026-12-22T21:58:55.030823Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
@@ -216,11 +465,12 @@
       "source": "Google News · AI Longevity",
       "source_type": "news",
       "title": "[Longevity & Generations] The Compression of Early Adulthood in the Age of AI - economy.ac",
+      "title_zh": "[长寿与代际] 人工智能时代早期成年期的压缩 - economy.ac",
       "title_en": "[Longevity & Generations] The Compression of Early Adulthood in the Age of AI - economy.ac",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XamY0ZG9KSlgxdHA3cVZ0U0draC1mSkV2YTctM2hIc01aZTg4VFVsVm5DdVEyZXdsOVNFbTBfY1pTSkdJUi10ampvVjlQejFQVkEzSmFxUGQzdw?oc=5",
       "published_at": "2026-12-21T23:30:01Z",
       "first_seen_at": "2026-12-22T08:56:16.108706Z",
-      "last_seen_at": "2026-12-22T16:48:35.851815Z",
+      "last_seen_at": "2026-12-22T21:58:55.030823Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -267,7 +517,7 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdzNlcXdMLThMNVlyTTZGM1hJVi12RWpMWUQ3djZPUWw2MEtZdE9FVi05VjF6UkI5WGZWYV9jaXhNYjBPbDFpdFpYOXdXb3pFazR0VGZ0SWUxeEJNMGtPc29rS21XVXFfeFRxcVdTUVVWVm5QMzZnZS1ycElESTBOWFBRNXFZTmFrbmdLaw?oc=5",
       "published_at": "2026-12-21T22:35:35Z",
       "first_seen_at": "2026-12-22T01:27:23.996459Z",
-      "last_seen_at": "2026-12-22T16:48:35.851815Z",
+      "last_seen_at": "2026-12-22T21:58:55.030823Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -301,6 +551,52 @@
       "biomedical_signals": [],
       "biological_context_signals": [
         "patient"
+      ]
+    },
+    {
+      "id": "bc8ad2f07a09cae6c36a748d36433c2dbc358443",
+      "canonical_key": "repo:naveedahmed24/brain-age-estimation-using-deep-learning",
+      "site_id": "github_projects",
+      "site_name": "GitHub 研究项目",
+      "source": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning",
+      "source_type": "project",
+      "title": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning: AI longevity research project",
+      "title_zh": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning：人工智能长寿研究项目",
+      "title_en": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning: AI longevity research project",
+      "url": "https://github.com/naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning",
+      "published_at": "2026-12-22T18:58:50Z",
+      "first_seen_at": "2026-12-22T21:58:55.030823Z",
+      "last_seen_at": "2026-12-22T21:58:55.030823Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "longevity_is_related": true,
+      "longevity_score": 0.57,
+      "signal_score": 0.524,
+      "domain_score": 0.57,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "research_tool"
+      ],
+      "primary_topic": "research_tool",
+      "study_subject": "unknown",
+      "publication_stage": "software_project",
+      "evidence_type": "project",
+      "risk_flags": [],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "longevity"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain"
       ]
     }
   ],
