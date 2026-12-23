@@ -1,48 +1,96 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-23T17:19:51.369971Z",
+  "generated_at": "2026-12-23T22:58:22.692244Z",
   "window_hours": 24,
   "total_items": 3,
-  "total_items_raw": 387,
-  "total_items_all_mode": 387,
-  "archive_total": 5773,
-  "site_count": 2,
+  "total_items_raw": 397,
+  "total_items_all_mode": 397,
+  "archive_total": 5919,
+  "site_count": 1,
   "source_count": 2,
   "site_stats": [
     {
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "count": 2,
+      "count": 3,
       "raw_count": 20
-    },
-    {
-      "site_id": "github_projects",
-      "site_name": "GitHub 研究项目",
-      "count": 1,
-      "raw_count": 1
     }
   ],
   "items": [
     {
-      "id": "7ba6d83b64bcf972a86d9a82b83ed6b9cbdb7915",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMib0FVX3lxTE9MMXFCOHU0MmxWWlB3R1lPR1Y0ZlJEVGJVc01xM3BfT2RFXzhXQjFrVWFlV1FTWGIxNzZCZ1lpTTNiOXVrcktONjJ0d1VpRWdjRnpvbS1XaTBhUTJiMjFXRVljMVhZRTBoeVhuWGZ5Zw?oc=5",
+      "id": "236efe078e172ccfdcfbb361d42c76770dc36e94",
+      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/epigenetic-age-acceleration-predicts-faster-cognitive-decline-and-neurodegeneration",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
+      "source": "Fight Aging!",
       "source_type": "news",
-      "title": "Derya Unutmaz on How AI Will Defeat Aging - Lifespan Research Institute",
-      "title_zh": "Derya Unutmaz谈人工智能将如何战胜衰老——寿命研究学院",
-      "title_en": "Derya Unutmaz on How AI Will Defeat Aging - Lifespan Research Institute",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MMXFCOHU0MmxWWlB3R1lPR1Y0ZlJEVGJVc01xM3BfT2RFXzhXQjFrVWFlV1FTWGIxNzZCZ1lpTTNiOXVrcktONjJ0d1VpRWdjRnpvbS1XaTBhUTJiMjFXRVljMVhZRTBoeVhuWGZ5Zw?oc=5",
-      "published_at": "2026-12-22T18:02:18Z",
-      "first_seen_at": "2026-12-22T21:58:55.030823Z",
-      "last_seen_at": "2026-12-23T17:19:51.369971Z",
+      "title": "Epigenetic Age Acceleration Predicts Faster Cognitive Decline and Neurodegeneration",
+      "title_zh": "表观遗传年龄加速可预测认知功能更快衰退和神经退行性变",
+      "title_en": "Epigenetic Age Acceleration Predicts Faster Cognitive Decline and Neurodegeneration",
+      "url": "https://www.fightaging.org/archives/2026/12/epigenetic-age-acceleration-predicts-faster-cognitive-decline-and-neurodegeneration",
+      "published_at": "2026-12-23T19:06:24Z",
+      "first_seen_at": "2026-12-23T22:58:22.692244Z",
+      "last_seen_at": "2026-12-23T22:58:22.692244Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
       "longevity_score": 0.7,
       "signal_score": 0.605,
       "domain_score": 0.7,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "aging_clock",
+        "neurodegeneration",
+        "multi_omics"
+      ],
+      "primary_topic": "aging_clock",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "machine learning"
+      ],
+      "longevity_signals": [
+        "epigenetic clock",
+        "neurodegeneration"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cell",
+        "cognitive",
+        "immune"
+      ]
+    },
+    {
+      "id": "326239d9df3cf7420acc9c05e9b83a5a0c23d70b",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMidkFVX3lxTE1CZHJzM1NRMzRyTnFxM1lnVWplYUVaajVTYjFpb3RhY2t4bUxCWnJnX2NsQVhVWE42bE1QVXZKTUR5Rm5Yb2ZFMFhhRVYwR2sxWDJ4QzhZOEItQTJRSHBDUzlSUGJNYmFnS3dRT0NCaUNxOFhCZUE?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Taiwan's Bionet Posts 74% Jump in First Three Quarters' Exosome Revenue, Taps Longevity Medicine With AI Multi-Cancer Early Detection - BigGo Finance",
+      "title_zh": "台湾Bionet前三季度外泌体收入增长74%，通过AI多癌早期筛查进军长寿医学领域 - BigGo Finance",
+      "title_en": "Taiwan's Bionet Posts 74% Jump in First Three Quarters' Exosome Revenue, Taps Longevity Medicine With AI Multi-Cancer Early Detection - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CZHJzM1NRMzRyTnFxM1lnVWplYUVaajVTYjFpb3RhY2t4bUxCWnJnX2NsQVhVWE42bE1QVXZKTUR5Rm5Yb2ZFMFhhRVYwR2sxWDJ4QzhZOEItQTJRSHBDUzlSUGJNYmFnS3dRT0NCaUNxOFhCZUE?oc=5",
+      "published_at": "2026-12-23T20:25:00Z",
+      "first_seen_at": "2026-12-23T22:58:22.692244Z",
+      "last_seen_at": "2026-12-23T22:58:22.692244Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
@@ -62,14 +110,15 @@
         "ai"
       ],
       "longevity_signals": [
-        "aging",
-        "lifespan"
+        "longevity"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
-      "biological_context_signals": []
+      "biological_context_signals": [
+        "medicine"
+      ]
     },
     {
       "id": "e208fbda37acf054d9af4405dd74d5c65a123b19",
@@ -84,7 +133,7 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMTdjaVUxN2Roc0xiNXFkdWhpdDQxSzRiY3FfLWZtMU9vXzBnaUMxVmo3VWZLVXdfTmo4NUp0QTBCMTYza3JuZ3V2NDNjSGNRVW8xVzBzT2ZFbE93QXl1b0s5TThKRWVDOUZ0ZFlWYzZaMm1md3Rra3I5VGczR2hTTFpYeElUS1VmbkVOSVFBNVhyRlBHVmRIWVpfWXlGd01YQ0NRRy1DSjk1eTFDc0E?oc=5",
       "published_at": "2026-12-23T00:00:00Z",
       "first_seen_at": "2026-12-23T10:04:26.839583Z",
-      "last_seen_at": "2026-12-23T17:19:51.369971Z",
+      "last_seen_at": "2026-12-23T22:58:22.692244Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -117,75 +166,83 @@
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
       "biological_context_signals": []
-    },
-    {
-      "id": "bc8ad2f07a09cae6c36a748d36433c2dbc358443",
-      "canonical_key": "repo:naveedahmed24/brain-age-estimation-using-deep-learning",
-      "site_id": "github_projects",
-      "site_name": "GitHub 研究项目",
-      "source": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning",
-      "source_type": "project",
-      "title": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning: AI longevity research project",
-      "title_zh": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning：人工智能长寿研究项目",
-      "title_en": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning: AI longevity research project",
-      "url": "https://github.com/naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning",
-      "published_at": "2026-12-22T18:58:50Z",
-      "first_seen_at": "2026-12-22T21:58:55.030823Z",
-      "last_seen_at": "2026-12-23T17:19:51.369971Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "longevity_is_related": true,
-      "longevity_score": 0.57,
-      "signal_score": 0.524,
-      "domain_score": 0.57,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "research_tool"
-      ],
-      "primary_topic": "research_tool",
-      "study_subject": "unknown",
-      "publication_stage": "software_project",
-      "evidence_type": "project",
-      "risk_flags": [],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "brain"
-      ]
     }
   ],
   "items_ai": [
     {
-      "id": "7ba6d83b64bcf972a86d9a82b83ed6b9cbdb7915",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMib0FVX3lxTE9MMXFCOHU0MmxWWlB3R1lPR1Y0ZlJEVGJVc01xM3BfT2RFXzhXQjFrVWFlV1FTWGIxNzZCZ1lpTTNiOXVrcktONjJ0d1VpRWdjRnpvbS1XaTBhUTJiMjFXRVljMVhZRTBoeVhuWGZ5Zw?oc=5",
+      "id": "236efe078e172ccfdcfbb361d42c76770dc36e94",
+      "canonical_key": "url:https://www.fightaging.org/archives/2026/12/epigenetic-age-acceleration-predicts-faster-cognitive-decline-and-neurodegeneration",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
+      "source": "Fight Aging!",
       "source_type": "news",
-      "title": "Derya Unutmaz on How AI Will Defeat Aging - Lifespan Research Institute",
-      "title_zh": "Derya Unutmaz谈人工智能将如何战胜衰老——寿命研究学院",
-      "title_en": "Derya Unutmaz on How AI Will Defeat Aging - Lifespan Research Institute",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MMXFCOHU0MmxWWlB3R1lPR1Y0ZlJEVGJVc01xM3BfT2RFXzhXQjFrVWFlV1FTWGIxNzZCZ1lpTTNiOXVrcktONjJ0d1VpRWdjRnpvbS1XaTBhUTJiMjFXRVljMVhZRTBoeVhuWGZ5Zw?oc=5",
-      "published_at": "2026-12-22T18:02:18Z",
-      "first_seen_at": "2026-12-22T21:58:55.030823Z",
-      "last_seen_at": "2026-12-23T17:19:51.369971Z",
+      "title": "Epigenetic Age Acceleration Predicts Faster Cognitive Decline and Neurodegeneration",
+      "title_zh": "表观遗传年龄加速可预测认知功能更快衰退和神经退行性变",
+      "title_en": "Epigenetic Age Acceleration Predicts Faster Cognitive Decline and Neurodegeneration",
+      "url": "https://www.fightaging.org/archives/2026/12/epigenetic-age-acceleration-predicts-faster-cognitive-decline-and-neurodegeneration",
+      "published_at": "2026-12-23T19:06:24Z",
+      "first_seen_at": "2026-12-23T22:58:22.692244Z",
+      "last_seen_at": "2026-12-23T22:58:22.692244Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
       "longevity_score": 0.7,
       "signal_score": 0.605,
       "domain_score": 0.7,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "aging_clock",
+        "neurodegeneration",
+        "multi_omics"
+      ],
+      "primary_topic": "aging_clock",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "machine learning"
+      ],
+      "longevity_signals": [
+        "epigenetic clock",
+        "neurodegeneration"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cell",
+        "cognitive",
+        "immune"
+      ]
+    },
+    {
+      "id": "326239d9df3cf7420acc9c05e9b83a5a0c23d70b",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMidkFVX3lxTE1CZHJzM1NRMzRyTnFxM1lnVWplYUVaajVTYjFpb3RhY2t4bUxCWnJnX2NsQVhVWE42bE1QVXZKTUR5Rm5Yb2ZFMFhhRVYwR2sxWDJ4QzhZOEItQTJRSHBDUzlSUGJNYmFnS3dRT0NCaUNxOFhCZUE?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "Taiwan's Bionet Posts 74% Jump in First Three Quarters' Exosome Revenue, Taps Longevity Medicine With AI Multi-Cancer Early Detection - BigGo Finance",
+      "title_zh": "台湾Bionet前三季度外泌体收入增长74%，通过AI多癌早期筛查进军长寿医学领域 - BigGo Finance",
+      "title_en": "Taiwan's Bionet Posts 74% Jump in First Three Quarters' Exosome Revenue, Taps Longevity Medicine With AI Multi-Cancer Early Detection - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CZHJzM1NRMzRyTnFxM1lnVWplYUVaajVTYjFpb3RhY2t4bUxCWnJnX2NsQVhVWE42bE1QVXZKTUR5Rm5Yb2ZFMFhhRVYwR2sxWDJ4QzhZOEItQTJRSHBDUzlSUGJNYmFnS3dRT0NCaUNxOFhCZUE?oc=5",
+      "published_at": "2026-12-23T20:25:00Z",
+      "first_seen_at": "2026-12-23T22:58:22.692244Z",
+      "last_seen_at": "2026-12-23T22:58:22.692244Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
@@ -205,14 +262,15 @@
         "ai"
       ],
       "longevity_signals": [
-        "aging",
-        "lifespan"
+        "longevity"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
-      "biological_context_signals": []
+      "biological_context_signals": [
+        "medicine"
+      ]
     },
     {
       "id": "e208fbda37acf054d9af4405dd74d5c65a123b19",
@@ -227,7 +285,7 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMTdjaVUxN2Roc0xiNXFkdWhpdDQxSzRiY3FfLWZtMU9vXzBnaUMxVmo3VWZLVXdfTmo4NUp0QTBCMTYza3JuZ3V2NDNjSGNRVW8xVzBzT2ZFbE93QXl1b0s5TThKRWVDOUZ0ZFlWYzZaMm1md3Rra3I5VGczR2hTTFpYeElUS1VmbkVOSVFBNVhyRlBHVmRIWVpfWXlGd01YQ0NRRy1DSjk1eTFDc0E?oc=5",
       "published_at": "2026-12-23T00:00:00Z",
       "first_seen_at": "2026-12-23T10:04:26.839583Z",
-      "last_seen_at": "2026-12-23T17:19:51.369971Z",
+      "last_seen_at": "2026-12-23T22:58:22.692244Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -260,52 +318,6 @@
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
       "biological_context_signals": []
-    },
-    {
-      "id": "bc8ad2f07a09cae6c36a748d36433c2dbc358443",
-      "canonical_key": "repo:naveedahmed24/brain-age-estimation-using-deep-learning",
-      "site_id": "github_projects",
-      "site_name": "GitHub 研究项目",
-      "source": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning",
-      "source_type": "project",
-      "title": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning: AI longevity research project",
-      "title_zh": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning：人工智能长寿研究项目",
-      "title_en": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning: AI longevity research project",
-      "url": "https://github.com/naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning",
-      "published_at": "2026-12-22T18:58:50Z",
-      "first_seen_at": "2026-12-22T21:58:55.030823Z",
-      "last_seen_at": "2026-12-23T17:19:51.369971Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "longevity_is_related": true,
-      "longevity_score": 0.57,
-      "signal_score": 0.524,
-      "domain_score": 0.57,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "research_tool"
-      ],
-      "primary_topic": "research_tool",
-      "study_subject": "unknown",
-      "publication_stage": "software_project",
-      "evidence_type": "project",
-      "risk_flags": [],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "brain"
-      ]
     }
   ],
   "relevant_data_url": "data/latest-relevant.json",
