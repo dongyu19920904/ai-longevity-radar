@@ -1,19 +1,19 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-23T22:58:22.692244Z",
+  "generated_at": "2026-12-24T03:16:50.039991Z",
   "window_hours": 24,
-  "total_items": 3,
-  "total_items_raw": 397,
-  "total_items_all_mode": 397,
-  "archive_total": 5919,
+  "total_items": 2,
+  "total_items_raw": 395,
+  "total_items_all_mode": 395,
+  "archive_total": 5936,
   "site_count": 1,
   "source_count": 2,
   "site_stats": [
     {
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "count": 3,
-      "raw_count": 20
+      "count": 2,
+      "raw_count": 17
     }
   ],
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://www.fightaging.org/archives/2026/12/epigenetic-age-acceleration-predicts-faster-cognitive-decline-and-neurodegeneration",
       "published_at": "2026-12-23T19:06:24Z",
       "first_seen_at": "2026-12-23T22:58:22.692244Z",
-      "last_seen_at": "2026-12-23T22:58:22.692244Z",
+      "last_seen_at": "2026-12-24T03:16:50.039991Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -84,7 +84,7 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CZHJzM1NRMzRyTnFxM1lnVWplYUVaajVTYjFpb3RhY2t4bUxCWnJnX2NsQVhVWE42bE1QVXZKTUR5Rm5Yb2ZFMFhhRVYwR2sxWDJ4QzhZOEItQTJRSHBDUzlSUGJNYmFnS3dRT0NCaUNxOFhCZUE?oc=5",
       "published_at": "2026-12-23T20:25:00Z",
       "first_seen_at": "2026-12-23T22:58:22.692244Z",
-      "last_seen_at": "2026-12-23T22:58:22.692244Z",
+      "last_seen_at": "2026-12-24T03:16:50.039991Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -119,53 +119,6 @@
       "biological_context_signals": [
         "medicine"
       ]
-    },
-    {
-      "id": "e208fbda37acf054d9af4405dd74d5c65a123b19",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMirgFBVV95cUxQMTdjaVUxN2Roc0xiNXFkdWhpdDQxSzRiY3FfLWZtMU9vXzBnaUMxVmo3VWZLVXdfTmo4NUp0QTBCMTYza3JuZ3V2NDNjSGNRVW8xVzBzT2ZFbE93QXl1b0s5TThKRWVDOUZ0ZFlWYzZaMm1md3Rra3I5VGczR2hTTFpYeElUS1VmbkVOSVFBNVhyRlBHVmRIWVpfWXlGd01YQ0NRRy1DSjk1eTFDc0E?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "Watch AI Investment Cycle Has Longevity says JPMorgan's Clee - Bloomberg.com",
-      "title_zh": "摩根大通的Clee表示，人工智能投资周期具有长久性——Bloomberg.com",
-      "title_en": "Watch AI Investment Cycle Has Longevity says JPMorgan's Clee - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMTdjaVUxN2Roc0xiNXFkdWhpdDQxSzRiY3FfLWZtMU9vXzBnaUMxVmo3VWZLVXdfTmo4NUp0QTBCMTYza3JuZ3V2NDNjSGNRVW8xVzBzT2ZFbE93QXl1b0s5TThKRWVDOUZ0ZFlWYzZaMm1md3Rra3I5VGczR2hTTFpYeElUS1VmbkVOSVFBNVhyRlBHVmRIWVpfWXlGd01YQ0NRRy1DSjk1eTFDc0E?oc=5",
-      "published_at": "2026-12-23T00:00:00Z",
-      "first_seen_at": "2026-12-23T10:04:26.839583Z",
-      "last_seen_at": "2026-12-23T22:58:22.692244Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "industry"
-      ],
-      "primary_topic": "industry",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
     }
   ],
   "items_ai": [
@@ -182,7 +135,7 @@
       "url": "https://www.fightaging.org/archives/2026/12/epigenetic-age-acceleration-predicts-faster-cognitive-decline-and-neurodegeneration",
       "published_at": "2026-12-23T19:06:24Z",
       "first_seen_at": "2026-12-23T22:58:22.692244Z",
-      "last_seen_at": "2026-12-23T22:58:22.692244Z",
+      "last_seen_at": "2026-12-24T03:16:50.039991Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -236,7 +189,7 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CZHJzM1NRMzRyTnFxM1lnVWplYUVaajVTYjFpb3RhY2t4bUxCWnJnX2NsQVhVWE42bE1QVXZKTUR5Rm5Yb2ZFMFhhRVYwR2sxWDJ4QzhZOEItQTJRSHBDUzlSUGJNYmFnS3dRT0NCaUNxOFhCZUE?oc=5",
       "published_at": "2026-12-23T20:25:00Z",
       "first_seen_at": "2026-12-23T22:58:22.692244Z",
-      "last_seen_at": "2026-12-23T22:58:22.692244Z",
+      "last_seen_at": "2026-12-24T03:16:50.039991Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -271,53 +224,6 @@
       "biological_context_signals": [
         "medicine"
       ]
-    },
-    {
-      "id": "e208fbda37acf054d9af4405dd74d5c65a123b19",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMirgFBVV95cUxQMTdjaVUxN2Roc0xiNXFkdWhpdDQxSzRiY3FfLWZtMU9vXzBnaUMxVmo3VWZLVXdfTmo4NUp0QTBCMTYza3JuZ3V2NDNjSGNRVW8xVzBzT2ZFbE93QXl1b0s5TThKRWVDOUZ0ZFlWYzZaMm1md3Rra3I5VGczR2hTTFpYeElUS1VmbkVOSVFBNVhyRlBHVmRIWVpfWXlGd01YQ0NRRy1DSjk1eTFDc0E?oc=5",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Google News · AI Longevity",
-      "source_type": "news",
-      "title": "Watch AI Investment Cycle Has Longevity says JPMorgan's Clee - Bloomberg.com",
-      "title_zh": "摩根大通的Clee表示，人工智能投资周期具有长久性——Bloomberg.com",
-      "title_en": "Watch AI Investment Cycle Has Longevity says JPMorgan's Clee - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMTdjaVUxN2Roc0xiNXFkdWhpdDQxSzRiY3FfLWZtMU9vXzBnaUMxVmo3VWZLVXdfTmo4NUp0QTBCMTYza3JuZ3V2NDNjSGNRVW8xVzBzT2ZFbE93QXl1b0s5TThKRWVDOUZ0ZFlWYzZaMm1md3Rra3I5VGczR2hTTFpYeElUS1VmbkVOSVFBNVhyRlBHVmRIWVpfWXlGd01YQ0NRRy1DSjk1eTFDc0E?oc=5",
-      "published_at": "2026-12-23T00:00:00Z",
-      "first_seen_at": "2026-12-23T10:04:26.839583Z",
-      "last_seen_at": "2026-12-23T22:58:22.692244Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.562,
-      "domain_score": 0.6,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "topics": [
-        "industry"
-      ],
-      "primary_topic": "industry",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "matched_ai_and_longevity_signals",
-      "ai_signals": [
-        "ai"
-      ],
-      "longevity_signals": [
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": []
     }
   ],
   "relevant_data_url": "data/latest-relevant.json",
