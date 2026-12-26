@@ -1,6 +1,6 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-26T05:55:24.297502Z",
+  "generated_at": "2026-12-26T13:07:06.758367Z",
   "topics": {
     "aging_clock": 1,
     "multi_omics": 1,
@@ -20,9 +20,9 @@
     "multi_omics": 14,
     "aging_mechanism": 10,
     "digital_biomarker": 3,
-    "neurodegeneration": 17,
+    "neurodegeneration": 16,
     "aging_clock": 9,
-    "ai_longevity": 16,
+    "ai_longevity": 17,
     "industry": 1,
     "research_tool": 1,
     "drug_discovery": 1,
@@ -30,7 +30,7 @@
     "clinical_trial": 1
   },
   "relevance_tiers": {
-    "core": 30,
-    "related": 30
+    "core": 29,
+    "related": 31
   }
 }
