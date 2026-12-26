@@ -1,6 +1,6 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-26T00:00:05.106297Z",
+  "generated_at": "2026-12-26T05:55:24.297502Z",
   "window_hours": 504,
   "selection_mode": "core_first_related_fallback",
   "item_count": 8,
@@ -18,7 +18,7 @@
       "published_at": "2026-12-22T00:00:00Z",
       "signal_score": 0.837,
       "domain_score": 0.86,
-      "freshness_score": 0.429,
+      "freshness_score": 0.393,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
@@ -41,7 +41,7 @@
       "published_at": "2026-12-24T02:02:41Z",
       "signal_score": 0.668,
       "domain_score": 0.62,
-      "freshness_score": 0.726,
+      "freshness_score": 0.691,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
@@ -50,30 +50,6 @@
       "publication_stage": "preprint",
       "risk_flags": [
         "preprint_not_peer_reviewed"
-      ]
-    },
-    {
-      "id": "840c2fd3d6ff6052d96afc8726327afb8f25dc8e",
-      "title": "Multimodal modelling of the brain age gap reveals geographical disparities in healthy aging and cognitive decline - Nature",
-      "title_zh": "大脑年龄差距的多模态建模揭示了健康衰老和认知衰退的地域差异 - 《自然》",
-      "title_en": "Multimodal modelling of the brain age gap reveals geographical disparities in healthy aging and cognitive decline - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MR2NiTGo0NzVqTXJFelpVaHlvbDhlMF9EUllOWG5mU0FldzFHbmtHQU9aai1MeUtONTFuMXlBQ2g3bmNCYnZJZmcyd2d3YjVTUU5TRUhKUkc1djVTWjZ3?oc=5",
-      "source": "Google News · Aging Clocks",
-      "site_id": "official_rss",
-      "source_type": "news",
-      "published_at": "2026-12-19T01:29:52Z",
-      "signal_score": 0.648,
-      "domain_score": 0.8,
-      "freshness_score": 0.009,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "primary_topic": "aging_clock",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
       ]
     },
     {
@@ -88,7 +64,7 @@
       "published_at": "2026-12-25T19:26:03Z",
       "signal_score": 0.638,
       "domain_score": 0.7,
-      "freshness_score": 0.973,
+      "freshness_score": 0.938,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
@@ -112,7 +88,7 @@
       "published_at": "2026-12-22T18:02:18Z",
       "signal_score": 0.605,
       "domain_score": 0.7,
-      "freshness_score": 0.536,
+      "freshness_score": 0.501,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
@@ -136,7 +112,7 @@
       "published_at": "2026-12-23T14:09:01Z",
       "signal_score": 0.562,
       "domain_score": 0.6,
-      "freshness_score": 0.656,
+      "freshness_score": 0.62,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
@@ -160,7 +136,7 @@
       "published_at": "2026-12-21T05:06:07Z",
       "signal_score": 0.562,
       "domain_score": 0.6,
-      "freshness_score": 0.316,
+      "freshness_score": 0.281,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
@@ -184,7 +160,7 @@
       "published_at": "2026-12-19T18:00:53Z",
       "signal_score": 0.562,
       "domain_score": 0.6,
-      "freshness_score": 0.107,
+      "freshness_score": 0.072,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
@@ -195,6 +171,27 @@
         "secondary_source",
         "not_primary_evidence"
       ]
+    },
+    {
+      "id": "bc8ad2f07a09cae6c36a748d36433c2dbc358443",
+      "title": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning: AI longevity research project",
+      "title_zh": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning：人工智能长寿研究项目",
+      "title_en": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning: AI longevity research project",
+      "url": "https://github.com/naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning",
+      "source": "naveedahmed24/Brain-Age-Estimation-Using-Deep-Learning",
+      "site_id": "github_projects",
+      "source_type": "project",
+      "published_at": "2026-12-22T18:58:50Z",
+      "signal_score": 0.524,
+      "domain_score": 0.57,
+      "freshness_score": 0.506,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "primary_topic": "research_tool",
+      "study_subject": "unknown",
+      "publication_stage": "software_project",
+      "risk_flags": []
     }
   ]
 }
