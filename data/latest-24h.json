@@ -1,36 +1,83 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-29T11:00:17.962233Z",
+  "generated_at": "2026-12-29T18:50:38.658334Z",
   "window_hours": 24,
-  "total_items": 1,
-  "total_items_raw": 291,
-  "total_items_all_mode": 291,
-  "archive_total": 7612,
+  "total_items": 2,
+  "total_items_raw": 351,
+  "total_items_all_mode": 351,
+  "archive_total": 7800,
   "site_count": 1,
-  "source_count": 1,
+  "source_count": 2,
   "site_stats": [
     {
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
-      "count": 1,
-      "raw_count": 12
+      "count": 2,
+      "raw_count": 22
     }
   ],
   "items": [
     {
-      "id": "7a7b2301f56567acffd2d372e7c53de752500855",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMixgFBVV95cUxOVW1pUXB4THU4bm01UWx6MUtFLUpwaDdUMGkwNWhpZEhPSjFHeVNMN082M1Rzd1c0U3djTXlEZHNFbXZySURPd2hOcTllS2xuTVdWUDhpNjIybnF3SnlzX2RDSW5KRWNEUVFGYTVPMEdNWmczbTVZMHBFb05ueTdidElNeGRRaXpEYzJQZ18tWWtoanBwaFZ0LTRMWGtWZzdLYWZ2bWJzYmV2Q1ZLLTJfNFpWV1NXNkZBbC1UMkNiclVqVTd6NWc?oc=5",
+      "id": "32218ee021c0f4a814725aa0a04c571b039412d1",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2ZsWTkzdnFlWWpnTmJCalFGb05kVUxUUFZxYWlXaERoSXdRdzZOWEpHdzVRV2V1U3RoZjU4N05yRGZYeE1NQ1BjTEpYYTRScEdOMmtnWnZwZG9DWGhsYXgyaE03S2E3b1JQalFRc0ZITDhfcXV4VkNNQWtUbU0tT0xRd05rQV9NdmFaag?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · Aging Clocks",
+      "source_type": "news",
+      "title": "Blood-Based Biological Age Refines Surgical Risk Prediction - Bioengineer.org",
+      "title_zh": "基于血液的生物年龄可更准确地预测手术风险 - Bioengineer.org",
+      "title_en": "Blood-Based Biological Age Refines Surgical Risk Prediction - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2ZsWTkzdnFlWWpnTmJCalFGb05kVUxUUFZxYWlXaERoSXdRdzZOWEpHdzVRV2V1U3RoZjU4N05yRGZYeE1NQ1BjTEpYYTRScEdOMmtnWnZwZG9DWGhsYXgyaE03S2E3b1JQalFRc0ZITDhfcXV4VkNNQWtUbU0tT0xRd05rQV9NdmFaag?oc=5",
+      "published_at": "2026-12-29T18:16:45Z",
+      "first_seen_at": "2026-12-29T18:50:38.658334Z",
+      "last_seen_at": "2026-12-29T18:50:38.658334Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "aging_clock"
+      ],
+      "primary_topic": "aging_clock",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "risk prediction"
+      ],
+      "longevity_signals": [
+        "biological age"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "a4acf02e12be64dafbb54cf3708fc5b7afb930bc",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMif0FVX3lxTE43dzhXVlZORWhYZ2ZvZlMwM2hZeGllQVdOVmFycVhIMkNPSUxNcDJqY1N3YmZrT2V5NmdUdkgyQmQ4cjI4b0ZCZlBtd1JHbTBWYkNKLVljcHJaSDhuX2lqLV9KVmxRTTF6N0tTTE5lYXRfUkdmQ1BTZW1HV01XeE0?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "source": "Google News · AI Longevity",
       "source_type": "news",
-      "title": "Biogen and Eisai launch LEQEMBI SC-AI in China for early-stage Alzheimer's - marketscreener.com",
-      "title_zh": "渤健和卫材在中国推出用于治疗早期阿尔茨海默病的LEQEMBI SC-AI - marketscreener.com",
-      "title_en": "Biogen and Eisai launch LEQEMBI SC-AI in China for early-stage Alzheimer's - marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVW1pUXB4THU4bm01UWx6MUtFLUpwaDdUMGkwNWhpZEhPSjFHeVNMN082M1Rzd1c0U3djTXlEZHNFbXZySURPd2hOcTllS2xuTVdWUDhpNjIybnF3SnlzX2RDSW5KRWNEUVFGYTVPMEdNWmczbTVZMHBFb05ueTdidElNeGRRaXpEYzJQZ18tWWtoanBwaFZ0LTRMWGtWZzdLYWZ2bWJzYmV2Q1ZLLTJfNFpWV1NXNkZBbC1UMkNiclVqVTd6NWc?oc=5",
-      "published_at": "2026-12-28T14:09:43Z",
-      "first_seen_at": "2026-12-28T19:02:41.022588Z",
-      "last_seen_at": "2026-12-28T19:02:41.022588Z",
+      "title": "Socks with AI inspired by great-grandmother: a gadget for people with dementia has been created in Britain - dev.ua",
+      "title_zh": "灵感源自曾祖母的AI袜子：英国发明了一种用于失智症患者的小工具 - dev.ua",
+      "title_en": "Socks with AI inspired by great-grandmother: a gadget for people with dementia has been created in Britain - dev.ua",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43dzhXVlZORWhYZ2ZvZlMwM2hZeGllQVdOVmFycVhIMkNPSUxNcDJqY1N3YmZrT2V5NmdUdkgyQmQ4cjI4b0ZCZlBtd1JHbTBWYkNKLVljcHJaSDhuX2lqLV9KVmxRTTF6N0tTTE5lYXRfUkdmQ1BTZW1HV01XeE0?oc=5",
+      "published_at": "2026-12-29T08:43:00Z",
+      "first_seen_at": "2026-12-29T18:50:38.658334Z",
+      "last_seen_at": "2026-12-29T18:50:38.658334Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -56,7 +103,7 @@
         "ai"
       ],
       "longevity_signals": [
-        "alzheimer"
+        "dementia"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
@@ -67,19 +114,66 @@
   ],
   "items_ai": [
     {
-      "id": "7a7b2301f56567acffd2d372e7c53de752500855",
-      "canonical_key": "url:https://news.google.com/rss/articles/CBMixgFBVV95cUxOVW1pUXB4THU4bm01UWx6MUtFLUpwaDdUMGkwNWhpZEhPSjFHeVNMN082M1Rzd1c0U3djTXlEZHNFbXZySURPd2hOcTllS2xuTVdWUDhpNjIybnF3SnlzX2RDSW5KRWNEUVFGYTVPMEdNWmczbTVZMHBFb05ueTdidElNeGRRaXpEYzJQZ18tWWtoanBwaFZ0LTRMWGtWZzdLYWZ2bWJzYmV2Q1ZLLTJfNFpWV1NXNkZBbC1UMkNiclVqVTd6NWc?oc=5",
+      "id": "32218ee021c0f4a814725aa0a04c571b039412d1",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2ZsWTkzdnFlWWpnTmJCalFGb05kVUxUUFZxYWlXaERoSXdRdzZOWEpHdzVRV2V1U3RoZjU4N05yRGZYeE1NQ1BjTEpYYTRScEdOMmtnWnZwZG9DWGhsYXgyaE03S2E3b1JQalFRc0ZITDhfcXV4VkNNQWtUbU0tT0xRd05rQV9NdmFaag?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · Aging Clocks",
+      "source_type": "news",
+      "title": "Blood-Based Biological Age Refines Surgical Risk Prediction - Bioengineer.org",
+      "title_zh": "基于血液的生物年龄可更准确地预测手术风险 - Bioengineer.org",
+      "title_en": "Blood-Based Biological Age Refines Surgical Risk Prediction - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2ZsWTkzdnFlWWpnTmJCalFGb05kVUxUUFZxYWlXaERoSXdRdzZOWEpHdzVRV2V1U3RoZjU4N05yRGZYeE1NQ1BjTEpYYTRScEdOMmtnWnZwZG9DWGhsYXgyaE03S2E3b1JQalFRc0ZITDhfcXV4VkNNQWtUbU0tT0xRd05rQV9NdmFaag?oc=5",
+      "published_at": "2026-12-29T18:16:45Z",
+      "first_seen_at": "2026-12-29T18:50:38.658334Z",
+      "last_seen_at": "2026-12-29T18:50:38.658334Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.562,
+      "domain_score": 0.6,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "aging_clock"
+      ],
+      "primary_topic": "aging_clock",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "risk prediction"
+      ],
+      "longevity_signals": [
+        "biological age"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "a4acf02e12be64dafbb54cf3708fc5b7afb930bc",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMif0FVX3lxTE43dzhXVlZORWhYZ2ZvZlMwM2hZeGllQVdOVmFycVhIMkNPSUxNcDJqY1N3YmZrT2V5NmdUdkgyQmQ4cjI4b0ZCZlBtd1JHbTBWYkNKLVljcHJaSDhuX2lqLV9KVmxRTTF6N0tTTE5lYXRfUkdmQ1BTZW1HV01XeE0?oc=5",
       "site_id": "official_rss",
       "site_name": "机构与行业 RSS",
       "source": "Google News · AI Longevity",
       "source_type": "news",
-      "title": "Biogen and Eisai launch LEQEMBI SC-AI in China for early-stage Alzheimer's - marketscreener.com",
-      "title_zh": "渤健和卫材在中国推出用于治疗早期阿尔茨海默病的LEQEMBI SC-AI - marketscreener.com",
-      "title_en": "Biogen and Eisai launch LEQEMBI SC-AI in China for early-stage Alzheimer's - marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVW1pUXB4THU4bm01UWx6MUtFLUpwaDdUMGkwNWhpZEhPSjFHeVNMN082M1Rzd1c0U3djTXlEZHNFbXZySURPd2hOcTllS2xuTVdWUDhpNjIybnF3SnlzX2RDSW5KRWNEUVFGYTVPMEdNWmczbTVZMHBFb05ueTdidElNeGRRaXpEYzJQZ18tWWtoanBwaFZ0LTRMWGtWZzdLYWZ2bWJzYmV2Q1ZLLTJfNFpWV1NXNkZBbC1UMkNiclVqVTd6NWc?oc=5",
-      "published_at": "2026-12-28T14:09:43Z",
-      "first_seen_at": "2026-12-28T19:02:41.022588Z",
-      "last_seen_at": "2026-12-28T19:02:41.022588Z",
+      "title": "Socks with AI inspired by great-grandmother: a gadget for people with dementia has been created in Britain - dev.ua",
+      "title_zh": "灵感源自曾祖母的AI袜子：英国发明了一种用于失智症患者的小工具 - dev.ua",
+      "title_en": "Socks with AI inspired by great-grandmother: a gadget for people with dementia has been created in Britain - dev.ua",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43dzhXVlZORWhYZ2ZvZlMwM2hZeGllQVdOVmFycVhIMkNPSUxNcDJqY1N3YmZrT2V5NmdUdkgyQmQ4cjI4b0ZCZlBtd1JHbTBWYkNKLVljcHJaSDhuX2lqLV9KVmxRTTF6N0tTTE5lYXRfUkdmQ1BTZW1HV01XeE0?oc=5",
+      "published_at": "2026-12-29T08:43:00Z",
+      "first_seen_at": "2026-12-29T18:50:38.658334Z",
+      "last_seen_at": "2026-12-29T18:50:38.658334Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "longevity_is_related": true,
@@ -105,7 +199,7 @@
         "ai"
       ],
       "longevity_signals": [
-        "alzheimer"
+        "dementia"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
