@@ -1,19 +1,19 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2026-12-31T18:47:15.195634Z",
+  "generated_at": "2027-01-01T00:38:35.708092Z",
   "window_hours": 24,
-  "total_items": 2,
-  "total_items_raw": 58,
-  "total_items_all_mode": 58,
-  "archive_total": 7949,
+  "total_items": 5,
+  "total_items_raw": 32,
+  "total_items_all_mode": 32,
+  "archive_total": 7944,
   "site_count": 2,
   "source_count": 2,
   "site_stats": [
     {
       "site_id": "europepmc",
       "site_name": "Europe PMC",
-      "count": 1,
-      "raw_count": 49
+      "count": 4,
+      "raw_count": 23
     },
     {
       "site_id": "official_rss",
@@ -24,32 +24,83 @@
   ],
   "items": [
     {
-      "id": "fb97ca61447029f5e58c1977f31c4ca8340a84ee",
-      "canonical_key": "url:https://europepmc.org/article/MED/PMC13920063",
+      "id": "ce3b8fcb8f84c7b6448420580bbb344f5171095b",
+      "canonical_key": "doi:10.1111/acel.70894",
       "site_id": "europepmc",
       "site_name": "Europe PMC",
       "source": "Europe PMC",
       "source_type": "paper",
-      "title": "How linguistic and semantic features predict the performance of machine learning tasks in informal dementia texts: a named entity recognition case study",
-      "title_zh": "语言和语义特征如何预测非正式失智症文本中机器学习任务的表现：一项命名实体识别案例研究",
-      "title_en": "How linguistic and semantic features predict the performance of machine learning tasks in informal dementia texts: a named entity recognition case study",
-      "url": "https://europepmc.org/article/MED/PMC13920063",
-      "published_at": "2026-12-31T00:00:00Z",
-      "first_seen_at": "2026-12-31T18:47:15.195634Z",
-      "last_seen_at": "2026-12-31T18:47:15.195634Z",
+      "title": "Machine Learning Approaches For Cellular Senescence Detection: Integrating Morphology, Multi-Omics and Computational Insight.",
+      "title_en": "Machine Learning Approaches For Cellular Senescence Detection: Integrating Morphology, Multi-Omics and Computational Insight.",
+      "url": "https://europepmc.org/article/MED/43237076",
+      "published_at": "2027-01-01T00:00:00Z",
+      "first_seen_at": "2027-01-01T00:38:35.708092Z",
+      "last_seen_at": "2027-01-01T00:38:35.708092Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "longevity_is_related": true,
-      "longevity_score": 0.66,
-      "signal_score": 0.718,
-      "domain_score": 0.66,
+      "longevity_score": 0.86,
+      "signal_score": 0.804,
+      "domain_score": 0.86,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
       "topics": [
-        "neurodegeneration"
+        "multi_omics",
+        "aging_mechanism"
       ],
-      "primary_topic": "neurodegeneration",
+      "primary_topic": "multi_omics",
+      "study_subject": "computational_or_dataset",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "machine learning"
+      ],
+      "longevity_signals": [
+        "age-related",
+        "ageing",
+        "senescence"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "multi-omics"
+      ],
+      "biological_context_signals": [
+        "cell",
+        "cellular",
+        "tissue"
+      ]
+    },
+    {
+      "id": "4cecd6112ca9f2fd755d7d3c0c58483be3fab7d1",
+      "canonical_key": "doi:10.1007/978-1-0716-5519-1_13",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Artificial Intelligence and Machine Learning in Mass Spectrometry-Based Proteomics and Metabolomics.",
+      "title_en": "Artificial Intelligence and Machine Learning in Mass Spectrometry-Based Proteomics and Metabolomics.",
+      "url": "https://europepmc.org/article/MED/42878764",
+      "published_at": "2027-01-01T00:00:00Z",
+      "first_seen_at": "2027-01-01T00:38:35.708092Z",
+      "last_seen_at": "2027-01-01T00:38:35.708092Z",
+      "ai_is_related": true,
+      "ai_score": 0.76,
+      "longevity_is_related": true,
+      "longevity_score": 0.76,
+      "signal_score": 0.794,
+      "domain_score": 0.76,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "multi_omics"
+      ],
+      "primary_topic": "multi_omics",
       "study_subject": "unknown",
       "publication_stage": "peer_review_status_unknown",
       "evidence_type": "paper",
@@ -58,16 +109,124 @@
       ],
       "relevance_reason": "matched_ai_and_longevity_signals",
       "ai_signals": [
+        "artificial intelligence",
         "machine learning"
       ],
       "longevity_signals": [
-        "dementia"
+        "aging",
+        "healthy aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "metabolomics",
+        "proteomics",
+        "single-cell"
+      ],
+      "biological_context_signals": [
+        "cell",
+        "disease"
+      ]
+    },
+    {
+      "id": "7ed8ca424bd5a2236d0c6a864acd89af86abcf05",
+      "canonical_key": "doi:10.1097/qai.0000000000003952",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Association of Under-Reporting of Alcohol Use With HIV Viral Non-Suppression and an All-Cause Mortality Risk Score Among People With HIV on Antiretroviral Therapy.",
+      "title_en": "Association of Under-Reporting of Alcohol Use With HIV Viral Non-Suppression and an All-Cause Mortality Risk Score Among People With HIV on Antiretroviral Therapy.",
+      "url": "https://europepmc.org/article/MED/42624072",
+      "published_at": "2027-01-01T00:00:00Z",
+      "first_seen_at": "2027-01-01T00:38:35.708092Z",
+      "last_seen_at": "2027-01-01T00:38:35.708092Z",
+      "ai_is_related": true,
+      "ai_score": 0.65,
+      "longevity_is_related": true,
+      "longevity_score": 0.76,
+      "signal_score": 0.761,
+      "domain_score": 0.76,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ml"
+      ],
+      "longevity_signals": [
+        "aging",
+        "mortality risk"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "biomarker"
+      ],
+      "biological_context_signals": [
+        "biomarker"
+      ]
+    },
+    {
+      "id": "7169cf8d89eb8df2bd5b068ffed3ee6f8130c570",
+      "canonical_key": "doi:10.1002/clc.70576",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Construction of a Frailty Risk Prediction Model for Elderly Patients With Coronary Heart Disease After PCI Based on Machine Learning.",
+      "title_en": "Construction of a Frailty Risk Prediction Model for Elderly Patients With Coronary Heart Disease After PCI Based on Machine Learning.",
+      "url": "https://europepmc.org/article/MED/43251599",
+      "published_at": "2027-01-01T00:00:00Z",
+      "first_seen_at": "2027-01-01T00:38:35.708092Z",
+      "last_seen_at": "2027-01-01T00:38:35.708092Z",
+      "ai_is_related": true,
+      "ai_score": 0.76,
+      "longevity_is_related": true,
+      "longevity_score": 0.66,
+      "signal_score": 0.751,
+      "domain_score": 0.66,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "human",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "machine learning",
+        "risk prediction"
+      ],
+      "longevity_signals": [
+        "frailty"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
-      "biological_context_signals": []
+      "biological_context_signals": [
+        "clinical",
+        "disease",
+        "frailty",
+        "patients"
+      ]
     },
     {
       "id": "2f66210395063b70f62e4105b2b671522a6ba9a2",
@@ -82,7 +241,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaHU3YzQ1ZUZCWVl2VVluNC1TNjUzaUxaMU1JY3hVOEE5QnNwTElTVlpLT19aSlZ2cGhOTkpXSjJPQ0QwT09hTzMyNFRuMXZRbzl1emhOWjMyc2NqdlpHTjQyQVFoU0lpODdOc1djc25hWmhvMGwxTURmaHBMekFjZW9wMjNmMWZFZ0E0?oc=5",
       "published_at": "2026-12-31T07:02:57Z",
       "first_seen_at": "2026-12-31T10:58:41.013474Z",
-      "last_seen_at": "2026-12-31T18:47:15.195634Z",
+      "last_seen_at": "2027-01-01T00:38:35.708092Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
@@ -120,32 +279,83 @@
   ],
   "items_ai": [
     {
-      "id": "fb97ca61447029f5e58c1977f31c4ca8340a84ee",
-      "canonical_key": "url:https://europepmc.org/article/MED/PMC13920063",
+      "id": "ce3b8fcb8f84c7b6448420580bbb344f5171095b",
+      "canonical_key": "doi:10.1111/acel.70894",
       "site_id": "europepmc",
       "site_name": "Europe PMC",
       "source": "Europe PMC",
       "source_type": "paper",
-      "title": "How linguistic and semantic features predict the performance of machine learning tasks in informal dementia texts: a named entity recognition case study",
-      "title_zh": "语言和语义特征如何预测非正式失智症文本中机器学习任务的表现：一项命名实体识别案例研究",
-      "title_en": "How linguistic and semantic features predict the performance of machine learning tasks in informal dementia texts: a named entity recognition case study",
-      "url": "https://europepmc.org/article/MED/PMC13920063",
-      "published_at": "2026-12-31T00:00:00Z",
-      "first_seen_at": "2026-12-31T18:47:15.195634Z",
-      "last_seen_at": "2026-12-31T18:47:15.195634Z",
+      "title": "Machine Learning Approaches For Cellular Senescence Detection: Integrating Morphology, Multi-Omics and Computational Insight.",
+      "title_en": "Machine Learning Approaches For Cellular Senescence Detection: Integrating Morphology, Multi-Omics and Computational Insight.",
+      "url": "https://europepmc.org/article/MED/43237076",
+      "published_at": "2027-01-01T00:00:00Z",
+      "first_seen_at": "2027-01-01T00:38:35.708092Z",
+      "last_seen_at": "2027-01-01T00:38:35.708092Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "longevity_is_related": true,
-      "longevity_score": 0.66,
-      "signal_score": 0.718,
-      "domain_score": 0.66,
+      "longevity_score": 0.86,
+      "signal_score": 0.804,
+      "domain_score": 0.86,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
       "topics": [
-        "neurodegeneration"
+        "multi_omics",
+        "aging_mechanism"
       ],
-      "primary_topic": "neurodegeneration",
+      "primary_topic": "multi_omics",
+      "study_subject": "computational_or_dataset",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "machine learning"
+      ],
+      "longevity_signals": [
+        "age-related",
+        "ageing",
+        "senescence"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "multi-omics"
+      ],
+      "biological_context_signals": [
+        "cell",
+        "cellular",
+        "tissue"
+      ]
+    },
+    {
+      "id": "4cecd6112ca9f2fd755d7d3c0c58483be3fab7d1",
+      "canonical_key": "doi:10.1007/978-1-0716-5519-1_13",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Artificial Intelligence and Machine Learning in Mass Spectrometry-Based Proteomics and Metabolomics.",
+      "title_en": "Artificial Intelligence and Machine Learning in Mass Spectrometry-Based Proteomics and Metabolomics.",
+      "url": "https://europepmc.org/article/MED/42878764",
+      "published_at": "2027-01-01T00:00:00Z",
+      "first_seen_at": "2027-01-01T00:38:35.708092Z",
+      "last_seen_at": "2027-01-01T00:38:35.708092Z",
+      "ai_is_related": true,
+      "ai_score": 0.76,
+      "longevity_is_related": true,
+      "longevity_score": 0.76,
+      "signal_score": 0.794,
+      "domain_score": 0.76,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "multi_omics"
+      ],
+      "primary_topic": "multi_omics",
       "study_subject": "unknown",
       "publication_stage": "peer_review_status_unknown",
       "evidence_type": "paper",
@@ -154,16 +364,124 @@
       ],
       "relevance_reason": "matched_ai_and_longevity_signals",
       "ai_signals": [
+        "artificial intelligence",
         "machine learning"
       ],
       "longevity_signals": [
-        "dementia"
+        "aging",
+        "healthy aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "metabolomics",
+        "proteomics",
+        "single-cell"
+      ],
+      "biological_context_signals": [
+        "cell",
+        "disease"
+      ]
+    },
+    {
+      "id": "7ed8ca424bd5a2236d0c6a864acd89af86abcf05",
+      "canonical_key": "doi:10.1097/qai.0000000000003952",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Association of Under-Reporting of Alcohol Use With HIV Viral Non-Suppression and an All-Cause Mortality Risk Score Among People With HIV on Antiretroviral Therapy.",
+      "title_en": "Association of Under-Reporting of Alcohol Use With HIV Viral Non-Suppression and an All-Cause Mortality Risk Score Among People With HIV on Antiretroviral Therapy.",
+      "url": "https://europepmc.org/article/MED/42624072",
+      "published_at": "2027-01-01T00:00:00Z",
+      "first_seen_at": "2027-01-01T00:38:35.708092Z",
+      "last_seen_at": "2027-01-01T00:38:35.708092Z",
+      "ai_is_related": true,
+      "ai_score": 0.65,
+      "longevity_is_related": true,
+      "longevity_score": 0.76,
+      "signal_score": 0.761,
+      "domain_score": 0.76,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "ml"
+      ],
+      "longevity_signals": [
+        "aging",
+        "mortality risk"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "biomarker"
+      ],
+      "biological_context_signals": [
+        "biomarker"
+      ]
+    },
+    {
+      "id": "7169cf8d89eb8df2bd5b068ffed3ee6f8130c570",
+      "canonical_key": "doi:10.1002/clc.70576",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Construction of a Frailty Risk Prediction Model for Elderly Patients With Coronary Heart Disease After PCI Based on Machine Learning.",
+      "title_en": "Construction of a Frailty Risk Prediction Model for Elderly Patients With Coronary Heart Disease After PCI Based on Machine Learning.",
+      "url": "https://europepmc.org/article/MED/43251599",
+      "published_at": "2027-01-01T00:00:00Z",
+      "first_seen_at": "2027-01-01T00:38:35.708092Z",
+      "last_seen_at": "2027-01-01T00:38:35.708092Z",
+      "ai_is_related": true,
+      "ai_score": 0.76,
+      "longevity_is_related": true,
+      "longevity_score": 0.66,
+      "signal_score": 0.751,
+      "domain_score": 0.66,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "human",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "machine learning",
+        "risk prediction"
+      ],
+      "longevity_signals": [
+        "frailty"
       ],
       "noise_signals": [],
       "demographic_noise_signals": [],
       "non_biological_noise_signals": [],
       "biomedical_signals": [],
-      "biological_context_signals": []
+      "biological_context_signals": [
+        "clinical",
+        "disease",
+        "frailty",
+        "patients"
+      ]
     },
     {
       "id": "2f66210395063b70f62e4105b2b671522a6ba9a2",
@@ -178,7 +496,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaHU3YzQ1ZUZCWVl2VVluNC1TNjUzaUxaMU1JY3hVOEE5QnNwTElTVlpLT19aSlZ2cGhOTkpXSjJPQ0QwT09hTzMyNFRuMXZRbzl1emhOWjMyc2NqdlpHTjQyQVFoU0lpODdOc1djc25hWmhvMGwxTURmaHBMekFjZW9wMjNmMWZFZ0E0?oc=5",
       "published_at": "2026-12-31T07:02:57Z",
       "first_seen_at": "2026-12-31T10:58:41.013474Z",
-      "last_seen_at": "2026-12-31T18:47:15.195634Z",
+      "last_seen_at": "2027-01-01T00:38:35.708092Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "longevity_is_related": true,
