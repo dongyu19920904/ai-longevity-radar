@@ -1,6 +1,6 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2027-01-01T17:27:01.962011Z",
+  "generated_at": "2027-01-01T23:40:20.057905Z",
   "window_hours": 504,
   "selection_mode": "core_first_related_fallback",
   "item_count": 8,
@@ -18,7 +18,7 @@
       "published_at": "2026-12-31T00:00:00Z",
       "signal_score": 0.847,
       "domain_score": 0.96,
-      "freshness_score": 0.753,
+      "freshness_score": 0.716,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
@@ -27,30 +27,6 @@
       "publication_stage": "peer_review_status_unknown",
       "risk_flags": [
         "animal_study"
-      ]
-    },
-    {
-      "id": "2e22b38b1080b9702b4a35d43bd4380bc4402d56",
-      "title": "Age Acceleration in Clinical Chemistry Clocks Correlates with Low Muscle Mass",
-      "title_zh": "临床化学时钟的年龄加速与低肌肉量相关",
-      "title_en": "Age Acceleration in Clinical Chemistry Clocks Correlates with Low Muscle Mass",
-      "url": "https://www.fightaging.org/archives/2026/12/age-acceleration-in-clinical-chemistry-clocks-correlates-with-low-muscle-mass",
-      "source": "Fight Aging!",
-      "site_id": "official_rss",
-      "source_type": "news",
-      "published_at": "2026-12-25T19:26:03Z",
-      "signal_score": 0.638,
-      "domain_score": 0.7,
-      "freshness_score": 0.012,
-      "relevance_tier": "core",
-      "relevance_path": "local_ai_plus_longevity",
-      "selection_reason": "AI 与生命延续双重相关",
-      "primary_topic": "aging_clock",
-      "study_subject": "human",
-      "publication_stage": "secondary_report",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
       ]
     },
     {
@@ -65,7 +41,7 @@
       "published_at": "2026-12-28T16:10:07Z",
       "signal_score": 0.605,
       "domain_score": 0.7,
-      "freshness_score": 0.421,
+      "freshness_score": 0.384,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
@@ -89,7 +65,7 @@
       "published_at": "2026-12-31T07:02:57Z",
       "signal_score": 0.595,
       "domain_score": 0.6,
-      "freshness_score": 0.795,
+      "freshness_score": 0.758,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
@@ -113,7 +89,7 @@
       "published_at": "2026-12-30T13:45:00Z",
       "signal_score": 0.562,
       "domain_score": 0.6,
-      "freshness_score": 0.692,
+      "freshness_score": 0.655,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
@@ -137,7 +113,7 @@
       "published_at": "2026-12-29T18:16:45Z",
       "signal_score": 0.562,
       "domain_score": 0.6,
-      "freshness_score": 0.576,
+      "freshness_score": 0.539,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
@@ -161,7 +137,7 @@
       "published_at": "2026-12-30T10:07:54Z",
       "signal_score": 0.557,
       "domain_score": 0.57,
-      "freshness_score": 0.671,
+      "freshness_score": 0.634,
       "relevance_tier": "core",
       "relevance_path": "local_ai_plus_longevity",
       "selection_reason": "AI 与生命延续双重相关",
@@ -182,7 +158,7 @@
       "published_at": "2026-12-21T21:18:32Z",
       "signal_score": 0.749,
       "domain_score": 0.78,
-      "freshness_score": 0.484,
+      "freshness_score": 0.472,
       "relevance_tier": "related",
       "relevance_path": "ai_biomedical_tool",
       "selection_reason": "可用于生命科学研究的 AI 工具或方法",
@@ -193,6 +169,27 @@
         "preprint_not_peer_reviewed",
         "study_subject_unknown"
       ]
+    },
+    {
+      "id": "6402a9c49054d6976fede8ffb5aa3c9b4d3bb0a5",
+      "title": "Discovery and Validation of Protein Structural Complexes in Circulating Biofluids as Novel Biomarkers for Early Diagnosis, Prognosis and Therapeutic Management of Patients Affected by Neurodegenerative Disorders",
+      "title_zh": "在循环生物体液中发现和验证蛋白质结构复合物作为神经退行性疾病患者早期诊断、预后和治疗管理的新型生物标志物",
+      "title_en": "Discovery and Validation of Protein Structural Complexes in Circulating Biofluids as Novel Biomarkers for Early Diagnosis, Prognosis and Therapeutic Management of Patients Affected by Neurodegenerative Disorders",
+      "url": "https://clinicaltrials.gov/study/NCT06803784",
+      "source": "NCT06803784",
+      "site_id": "clinicaltrials",
+      "source_type": "trial",
+      "published_at": "2026-12-17T00:00:00Z",
+      "signal_score": 0.64,
+      "domain_score": 0.74,
+      "freshness_score": 0.239,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "primary_topic": "neurodegeneration",
+      "study_subject": "human",
+      "publication_stage": "registered_trial",
+      "risk_flags": []
     }
   ]
 }
