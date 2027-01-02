@@ -1,10 +1,453 @@
 {
   "schema_version": "bio-radar-v1",
-  "generated_at": "2027-01-02T06:21:42.749991Z",
+  "generated_at": "2027-01-02T14:29:55.706437Z",
   "window_hours": 24,
-  "total_items_raw": 5,
-  "total_items_all_mode": 5,
+  "total_items_raw": 13,
+  "total_items_all_mode": 13,
   "items_all": [
+    {
+      "id": "7f4184eeaa2b8cd2c177b0b446862f9ef138272d",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiywJBVV95cUxNQWpmYkdXMVpLYlgzei1uTnFoNS1hTFZjTkctMG5yb0x1QkE3LThPblNsaGI3VmJCSjFYN09VSGx1NkgtSUhlUHNMYm1zdG80aUdNcFlDUmgxcDdsSm1QakVobTlFajY2ZVZLM0E0Y0pwZ1BYZTQ2d2RkQTMtV1l5TzNUSFJqdWd6V05lQWFnUzNJc0QzSld5OHRUYmExeWtGbDVDRl9RLWRyQkRfVG43VGVvUWpVWmZsYXRiQlY5WGV4ek9tMmtrbmJPSUdQSVlWVXZBS2JBbUJEN0ZzeFViTHd6d3FHN0Q5cy0tdGx2U2tpb2ZyWXNvUFJRd2s0ajlaMDRLemZkUVJkcTZzV0FWcGZFcFlBbWQwMWRGZEEzLWlHVXMtb3hsTTlRUkZTOGZ2S3RyME54QkE2NmlEaXdZc0R1ZWpNNjZYQ1Zv?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "He Lets an AI \"Speech Clock\" Hear His Voice at 59, and It Says His Brain Is Aging Fast. He Feels Fine, So He Locks In Nursing Home Coverage Before Any Insurer Has a Reason to Say No - 24/7 Wall St.",
+      "title_en": "He Lets an AI \"Speech Clock\" Hear His Voice at 59, and It Says His Brain Is Aging Fast. He Feels Fine, So He Locks In Nursing Home Coverage Before Any Insurer Has a Reason to Say No - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNQWpmYkdXMVpLYlgzei1uTnFoNS1hTFZjTkctMG5yb0x1QkE3LThPblNsaGI3VmJCSjFYN09VSGx1NkgtSUhlUHNMYm1zdG80aUdNcFlDUmgxcDdsSm1QakVobTlFajY2ZVZLM0E0Y0pwZ1BYZTQ2d2RkQTMtV1l5TzNUSFJqdWd6V05lQWFnUzNJc0QzSld5OHRUYmExeWtGbDVDRl9RLWRyQkRfVG43VGVvUWpVWmZsYXRiQlY5WGV4ek9tMmtrbmJPSUdQSVlWVXZBS2JBbUJEN0ZzeFViTHd6d3FHN0Q5cy0tdGx2U2tpb2ZyWXNvUFJRd2s0ajlaMDRLemZkUVJkcTZzV0FWcGZFcFlBbWQwMWRGZEEzLWlHVXMtb3hsTTlRUkZTOGZ2S3RyME54QkE2NmlEaXdZc0R1ZWpNNjZYQ1Zv?oc=5",
+      "published_at": "2027-01-02T11:26:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.564,
+      "domain_score": 0.6,
+      "relevance_tier": "related",
+      "relevance_path": "ai_healthy_aging_context",
+      "selection_reason": "AI 与健康老龄化相邻研究",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_healthy_aging_context",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain"
+      ]
+    },
+    {
+      "id": "9abfb8a0e1ab88d6903f3e6f0e66bafb059becbb",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13932922",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Vocal analysis based on explainable machine learning and transfer learning approaches for early and ubiquitous Alzheimer’s disease identification",
+      "title_zh": "基于可解释机器学习和迁移学习方法的声学分析，用于早期和普遍性阿尔茨海默病的识别",
+      "title_en": "Vocal analysis based on explainable machine learning and transfer learning approaches for early and ubiquitous Alzheimer’s disease identification",
+      "url": "https://europepmc.org/article/MED/PMC13932922",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": true,
+      "ai_score": 0.65,
+      "longevity_is_related": true,
+      "longevity_score": 0.66,
+      "signal_score": 0.718,
+      "domain_score": 0.66,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "machine learning"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "disease"
+      ]
+    },
+    {
+      "id": "73e3b25cd535d3ec5180f642280fe469b52f71ac",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13932415",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Discriminative performance of prediction models for progression from mild cognitive impairment to Alzheimer’s disease: a systematic review and meta-analysis",
+      "title_en": "Discriminative performance of prediction models for progression from mild cognitive impairment to Alzheimer’s disease: a systematic review and meta-analysis",
+      "url": "https://europepmc.org/article/MED/PMC13932415",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": true,
+      "longevity_score": 0.66,
+      "signal_score": 0.615,
+      "domain_score": 0.66,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cognitive",
+        "disease"
+      ]
+    },
+    {
+      "id": "973b78941a5c7a776e7d4f3c47adef5963955dff",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13932671",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "A multi-database bibliometric and scientometric analysis of single-cell sequencing research in neuroscience: trends and frontiers",
+      "title_en": "A multi-database bibliometric and scientometric analysis of single-cell sequencing research in neuroscience: trends and frontiers",
+      "url": "https://europepmc.org/article/MED/PMC13932671",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.22,
+      "signal_score": 0.18,
+      "domain_score": 0.22,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "multi_omics"
+      ],
+      "primary_topic": "multi_omics",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "single-cell"
+      ],
+      "biological_context_signals": [
+        "cell"
+      ]
+    },
+    {
+      "id": "27a568e8f3468da87e1de70fc4b6e25a64832153",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13933064",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Ferroptosis and lipid peroxidation in gynecological cancers: aetiopathogenesis and therapeutic opportunities",
+      "title_en": "Ferroptosis and lipid peroxidation in gynecological cancers: aetiopathogenesis and therapeutic opportunities",
+      "url": "https://europepmc.org/article/MED/PMC13933064",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.22,
+      "signal_score": 0.18,
+      "domain_score": 0.22,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "1e3d544f50a9b846f3115eb6ba08e46e5e5a0878",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13932488",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "NOL3 promotes malignant phenotypes and TGF-β1-associated suppression of CD8+ T-cell effector responses in clear cell renal cell carcinoma",
+      "title_en": "NOL3 promotes malignant phenotypes and TGF-β1-associated suppression of CD8+ T-cell effector responses in clear cell renal cell carcinoma",
+      "url": "https://europepmc.org/article/MED/PMC13932488",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.22,
+      "signal_score": 0.18,
+      "domain_score": 0.22,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cell"
+      ]
+    },
+    {
+      "id": "aea442aaac204930bdd258960d586493153ea4bf",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13932958",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Clinical nutrition during neoadjuvant therapy for gastric cancer: preserving host reserve to support treatment deliverability and preoperative fitness",
+      "title_en": "Clinical nutrition during neoadjuvant therapy for gastric cancer: preserving host reserve to support treatment deliverability and preoperative fitness",
+      "url": "https://europepmc.org/article/MED/PMC13932958",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.22,
+      "signal_score": 0.18,
+      "domain_score": 0.22,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "human",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "clinical"
+      ]
+    },
+    {
+      "id": "7cfdb675cac722667f3ac821935312a11ec8d078",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13933089",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "The bovine oviductal immune map: a multi-omics synthesis of the periconception luminal microenvironment",
+      "title_en": "The bovine oviductal immune map: a multi-omics synthesis of the periconception luminal microenvironment",
+      "url": "https://europepmc.org/article/MED/PMC13933089",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.22,
+      "signal_score": 0.18,
+      "domain_score": 0.22,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "multi_omics"
+      ],
+      "primary_topic": "multi_omics",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "multi-omics"
+      ],
+      "biological_context_signals": [
+        "immune"
+      ]
+    },
+    {
+      "id": "8d26bd2f05d6e329cdc677d40d51c924364837ed",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13932477",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Association of PhenoAge-based biological aging and left atrial remodeling with atrial fibrillation recurrence after radiofrequency catheter ablation",
+      "title_en": "Association of PhenoAge-based biological aging and left atrial remodeling with atrial fibrillation recurrence after radiofrequency catheter ablation",
+      "url": "https://europepmc.org/article/MED/PMC13932477",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.0,
+      "signal_score": 0.138,
+      "domain_score": 0.0,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "383714d424eda4185d66b97c70a70afb589a001b",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13933094",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "The QUÉDATE project: a mixed-methods study protocol for identifying integrated multisectoral strategies to support aging in place among older adults in Spain",
+      "title_en": "The QUÉDATE project: a mixed-methods study protocol for identifying integrated multisectoral strategies to support aging in place among older adults in Spain",
+      "url": "https://europepmc.org/article/MED/PMC13933094",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.0,
+      "signal_score": 0.138,
+      "domain_score": 0.0,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
     {
       "id": "860fb44f158c542cf447785ba3840a4d3a476385",
       "canonical_key": "url:https://www.fightaging.org/archives/2027/01/the-hypoxia-response-slows-aging-in-nematodes-via-neural-mechanisms",
@@ -17,7 +460,7 @@
       "url": "https://www.fightaging.org/archives/2027/01/the-hypoxia-response-slows-aging-in-nematodes-via-neural-mechanisms",
       "published_at": "2027-01-01T19:22:20Z",
       "first_seen_at": "2027-01-01T23:40:20.057905Z",
-      "last_seen_at": "2027-01-02T06:21:42.749991Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
@@ -108,7 +551,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
       "published_at": "2027-01-01T14:34:43Z",
       "first_seen_at": "2027-01-01T17:27:01.962011Z",
-      "last_seen_at": "2027-01-02T06:21:42.749991Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
@@ -140,105 +583,454 @@
       "biomedical_signals": [],
       "biological_context_signals": [
         "health"
-      ]
-    },
-    {
-      "id": "2fe9e363df369c93d71b434c98dcacf0dd5aa88e",
-      "canonical_key": "url:https://www.fightaging.org/archives/2027/01/klotho-increase-after-exercise-correlates-with-some-measures-of-physical-fitness",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Fight Aging!",
-      "source_type": "news",
-      "title": "Klotho Increase After Exercise Correlates with Some Measures of Physical Fitness",
-      "title_en": "Klotho Increase After Exercise Correlates with Some Measures of Physical Fitness",
-      "url": "https://www.fightaging.org/archives/2027/01/klotho-increase-after-exercise-correlates-with-some-measures-of-physical-fitness",
-      "published_at": "2027-01-01T11:22:42Z",
-      "first_seen_at": "2027-01-01T17:27:01.962011Z",
-      "last_seen_at": "2027-01-02T06:21:42.749991Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.7,
-      "signal_score": 0.51,
-      "domain_score": 0.7,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "aging",
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "brain"
-      ]
-    },
-    {
-      "id": "6095301f36742ea2d05009445fe0ff58a433df24",
-      "canonical_key": "url:https://www.fightaging.org/archives/2027/01/diverse-roles-for-megakaryocytes-in-aging",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Fight Aging!",
-      "source_type": "news",
-      "title": "Diverse Roles for Megakaryocytes in Aging",
-      "title_en": "Diverse Roles for Megakaryocytes in Aging",
-      "url": "https://www.fightaging.org/archives/2027/01/diverse-roles-for-megakaryocytes-in-aging",
-      "published_at": "2027-01-01T11:06:06Z",
-      "first_seen_at": "2027-01-01T17:27:01.962011Z",
-      "last_seen_at": "2027-01-02T06:21:42.749991Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.46,
-      "domain_score": 0.6,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "aging"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "cell",
-        "immune"
       ]
     }
   ],
   "items_all_raw": [
     {
+      "id": "7f4184eeaa2b8cd2c177b0b446862f9ef138272d",
+      "canonical_key": "url:https://news.google.com/rss/articles/CBMiywJBVV95cUxNQWpmYkdXMVpLYlgzei1uTnFoNS1hTFZjTkctMG5yb0x1QkE3LThPblNsaGI3VmJCSjFYN09VSGx1NkgtSUhlUHNMYm1zdG80aUdNcFlDUmgxcDdsSm1QakVobTlFajY2ZVZLM0E0Y0pwZ1BYZTQ2d2RkQTMtV1l5TzNUSFJqdWd6V05lQWFnUzNJc0QzSld5OHRUYmExeWtGbDVDRl9RLWRyQkRfVG43VGVvUWpVWmZsYXRiQlY5WGV4ek9tMmtrbmJPSUdQSVlWVXZBS2JBbUJEN0ZzeFViTHd6d3FHN0Q5cy0tdGx2U2tpb2ZyWXNvUFJRd2s0ajlaMDRLemZkUVJkcTZzV0FWcGZFcFlBbWQwMWRGZEEzLWlHVXMtb3hsTTlRUkZTOGZ2S3RyME54QkE2NmlEaXdZc0R1ZWpNNjZYQ1Zv?oc=5",
+      "site_id": "official_rss",
+      "site_name": "机构与行业 RSS",
+      "source": "Google News · AI Longevity",
+      "source_type": "news",
+      "title": "He Lets an AI \"Speech Clock\" Hear His Voice at 59, and It Says His Brain Is Aging Fast. He Feels Fine, So He Locks In Nursing Home Coverage Before Any Insurer Has a Reason to Say No - 24/7 Wall St.",
+      "title_en": "He Lets an AI \"Speech Clock\" Hear His Voice at 59, and It Says His Brain Is Aging Fast. He Feels Fine, So He Locks In Nursing Home Coverage Before Any Insurer Has a Reason to Say No - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNQWpmYkdXMVpLYlgzei1uTnFoNS1hTFZjTkctMG5yb0x1QkE3LThPblNsaGI3VmJCSjFYN09VSGx1NkgtSUhlUHNMYm1zdG80aUdNcFlDUmgxcDdsSm1QakVobTlFajY2ZVZLM0E0Y0pwZ1BYZTQ2d2RkQTMtV1l5TzNUSFJqdWd6V05lQWFnUzNJc0QzSld5OHRUYmExeWtGbDVDRl9RLWRyQkRfVG43VGVvUWpVWmZsYXRiQlY5WGV4ek9tMmtrbmJPSUdQSVlWVXZBS2JBbUJEN0ZzeFViTHd6d3FHN0Q5cy0tdGx2U2tpb2ZyWXNvUFJRd2s0ajlaMDRLemZkUVJkcTZzV0FWcGZFcFlBbWQwMWRGZEEzLWlHVXMtb3hsTTlRUkZTOGZ2S3RyME54QkE2NmlEaXdZc0R1ZWpNNjZYQ1Zv?oc=5",
+      "published_at": "2027-01-02T11:26:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "longevity_is_related": true,
+      "longevity_score": 0.6,
+      "signal_score": 0.564,
+      "domain_score": 0.6,
+      "relevance_tier": "related",
+      "relevance_path": "ai_healthy_aging_context",
+      "selection_reason": "AI 与健康老龄化相邻研究",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "secondary_report",
+      "evidence_type": "news",
+      "risk_flags": [
+        "secondary_source",
+        "not_primary_evidence"
+      ],
+      "relevance_reason": "matched_ai_and_healthy_aging_context",
+      "ai_signals": [
+        "ai"
+      ],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "brain"
+      ]
+    },
+    {
+      "id": "9abfb8a0e1ab88d6903f3e6f0e66bafb059becbb",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13932922",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Vocal analysis based on explainable machine learning and transfer learning approaches for early and ubiquitous Alzheimer’s disease identification",
+      "title_zh": "基于可解释机器学习和迁移学习方法的声学分析，用于早期和普遍性阿尔茨海默病的识别",
+      "title_en": "Vocal analysis based on explainable machine learning and transfer learning approaches for early and ubiquitous Alzheimer’s disease identification",
+      "url": "https://europepmc.org/article/MED/PMC13932922",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": true,
+      "ai_score": 0.65,
+      "longevity_is_related": true,
+      "longevity_score": 0.66,
+      "signal_score": 0.718,
+      "domain_score": 0.66,
+      "relevance_tier": "core",
+      "relevance_path": "local_ai_plus_longevity",
+      "selection_reason": "AI 与生命延续双重相关",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "matched_ai_and_longevity_signals",
+      "ai_signals": [
+        "machine learning"
+      ],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "disease"
+      ]
+    },
+    {
+      "id": "73e3b25cd535d3ec5180f642280fe469b52f71ac",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13932415",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Discriminative performance of prediction models for progression from mild cognitive impairment to Alzheimer’s disease: a systematic review and meta-analysis",
+      "title_en": "Discriminative performance of prediction models for progression from mild cognitive impairment to Alzheimer’s disease: a systematic review and meta-analysis",
+      "url": "https://europepmc.org/article/MED/PMC13932415",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": true,
+      "longevity_score": 0.66,
+      "signal_score": 0.615,
+      "domain_score": 0.66,
+      "relevance_tier": "related",
+      "relevance_path": "longevity_background",
+      "selection_reason": "生命延续背景研究",
+      "topics": [
+        "neurodegeneration"
+      ],
+      "primary_topic": "neurodegeneration",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "alzheimer"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cognitive",
+        "disease"
+      ]
+    },
+    {
+      "id": "973b78941a5c7a776e7d4f3c47adef5963955dff",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13932671",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "A multi-database bibliometric and scientometric analysis of single-cell sequencing research in neuroscience: trends and frontiers",
+      "title_en": "A multi-database bibliometric and scientometric analysis of single-cell sequencing research in neuroscience: trends and frontiers",
+      "url": "https://europepmc.org/article/MED/PMC13932671",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.22,
+      "signal_score": 0.18,
+      "domain_score": 0.22,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "multi_omics"
+      ],
+      "primary_topic": "multi_omics",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "single-cell"
+      ],
+      "biological_context_signals": [
+        "cell"
+      ]
+    },
+    {
+      "id": "27a568e8f3468da87e1de70fc4b6e25a64832153",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13933064",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Ferroptosis and lipid peroxidation in gynecological cancers: aetiopathogenesis and therapeutic opportunities",
+      "title_en": "Ferroptosis and lipid peroxidation in gynecological cancers: aetiopathogenesis and therapeutic opportunities",
+      "url": "https://europepmc.org/article/MED/PMC13933064",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.22,
+      "signal_score": 0.18,
+      "domain_score": 0.22,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "1e3d544f50a9b846f3115eb6ba08e46e5e5a0878",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13932488",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "NOL3 promotes malignant phenotypes and TGF-β1-associated suppression of CD8+ T-cell effector responses in clear cell renal cell carcinoma",
+      "title_en": "NOL3 promotes malignant phenotypes and TGF-β1-associated suppression of CD8+ T-cell effector responses in clear cell renal cell carcinoma",
+      "url": "https://europepmc.org/article/MED/PMC13932488",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.22,
+      "signal_score": 0.18,
+      "domain_score": 0.22,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "cell"
+      ]
+    },
+    {
+      "id": "aea442aaac204930bdd258960d586493153ea4bf",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13932958",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Clinical nutrition during neoadjuvant therapy for gastric cancer: preserving host reserve to support treatment deliverability and preoperative fitness",
+      "title_en": "Clinical nutrition during neoadjuvant therapy for gastric cancer: preserving host reserve to support treatment deliverability and preoperative fitness",
+      "url": "https://europepmc.org/article/MED/PMC13932958",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.22,
+      "signal_score": 0.18,
+      "domain_score": 0.22,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "human",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": [
+        "clinical"
+      ]
+    },
+    {
+      "id": "7cfdb675cac722667f3ac821935312a11ec8d078",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13933089",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "The bovine oviductal immune map: a multi-omics synthesis of the periconception luminal microenvironment",
+      "title_en": "The bovine oviductal immune map: a multi-omics synthesis of the periconception luminal microenvironment",
+      "url": "https://europepmc.org/article/MED/PMC13933089",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.22,
+      "signal_score": 0.18,
+      "domain_score": 0.22,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "multi_omics"
+      ],
+      "primary_topic": "multi_omics",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [
+        "multi-omics"
+      ],
+      "biological_context_signals": [
+        "immune"
+      ]
+    },
+    {
+      "id": "8d26bd2f05d6e329cdc677d40d51c924364837ed",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13932477",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "Association of PhenoAge-based biological aging and left atrial remodeling with atrial fibrillation recurrence after radiofrequency catheter ablation",
+      "title_en": "Association of PhenoAge-based biological aging and left atrial remodeling with atrial fibrillation recurrence after radiofrequency catheter ablation",
+      "url": "https://europepmc.org/article/MED/PMC13932477",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.0,
+      "signal_score": 0.138,
+      "domain_score": 0.0,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
+      "id": "383714d424eda4185d66b97c70a70afb589a001b",
+      "canonical_key": "url:https://europepmc.org/article/MED/PMC13933094",
+      "site_id": "europepmc",
+      "site_name": "Europe PMC",
+      "source": "Europe PMC",
+      "source_type": "paper",
+      "title": "The QUÉDATE project: a mixed-methods study protocol for identifying integrated multisectoral strategies to support aging in place among older adults in Spain",
+      "title_en": "The QUÉDATE project: a mixed-methods study protocol for identifying integrated multisectoral strategies to support aging in place among older adults in Spain",
+      "url": "https://europepmc.org/article/MED/PMC13933094",
+      "published_at": "2027-01-02T00:00:00Z",
+      "first_seen_at": "2027-01-02T14:29:55.706437Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
+      "ai_is_related": false,
+      "ai_score": 0.22,
+      "longevity_is_related": false,
+      "longevity_score": 0.0,
+      "signal_score": 0.138,
+      "domain_score": 0.0,
+      "relevance_tier": "all",
+      "relevance_path": "insufficient_domain_evidence",
+      "selection_reason": "仅保留在全部来源层",
+      "topics": [
+        "ai_longevity"
+      ],
+      "primary_topic": "ai_longevity",
+      "study_subject": "unknown",
+      "publication_stage": "peer_review_status_unknown",
+      "evidence_type": "paper",
+      "risk_flags": [
+        "study_subject_unknown"
+      ],
+      "relevance_reason": "missing_ai_signal",
+      "ai_signals": [],
+      "longevity_signals": [
+        "aging"
+      ],
+      "noise_signals": [],
+      "demographic_noise_signals": [],
+      "non_biological_noise_signals": [],
+      "biomedical_signals": [],
+      "biological_context_signals": []
+    },
+    {
       "id": "860fb44f158c542cf447785ba3840a4d3a476385",
       "canonical_key": "url:https://www.fightaging.org/archives/2027/01/the-hypoxia-response-slows-aging-in-nematodes-via-neural-mechanisms",
       "site_id": "official_rss",
@@ -250,7 +1042,7 @@
       "url": "https://www.fightaging.org/archives/2027/01/the-hypoxia-response-slows-aging-in-nematodes-via-neural-mechanisms",
       "published_at": "2027-01-01T19:22:20Z",
       "first_seen_at": "2027-01-01T23:40:20.057905Z",
-      "last_seen_at": "2027-01-02T06:21:42.749991Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
@@ -341,7 +1133,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
       "published_at": "2027-01-01T14:34:43Z",
       "first_seen_at": "2027-01-01T17:27:01.962011Z",
-      "last_seen_at": "2027-01-02T06:21:42.749991Z",
+      "last_seen_at": "2027-01-02T14:29:55.706437Z",
       "ai_is_related": false,
       "ai_score": 0.16,
       "longevity_is_related": true,
@@ -373,100 +1165,6 @@
       "biomedical_signals": [],
       "biological_context_signals": [
         "health"
-      ]
-    },
-    {
-      "id": "2fe9e363df369c93d71b434c98dcacf0dd5aa88e",
-      "canonical_key": "url:https://www.fightaging.org/archives/2027/01/klotho-increase-after-exercise-correlates-with-some-measures-of-physical-fitness",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Fight Aging!",
-      "source_type": "news",
-      "title": "Klotho Increase After Exercise Correlates with Some Measures of Physical Fitness",
-      "title_en": "Klotho Increase After Exercise Correlates with Some Measures of Physical Fitness",
-      "url": "https://www.fightaging.org/archives/2027/01/klotho-increase-after-exercise-correlates-with-some-measures-of-physical-fitness",
-      "published_at": "2027-01-01T11:22:42Z",
-      "first_seen_at": "2027-01-01T17:27:01.962011Z",
-      "last_seen_at": "2027-01-02T06:21:42.749991Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.7,
-      "signal_score": 0.51,
-      "domain_score": 0.7,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "aging",
-        "longevity"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "brain"
-      ]
-    },
-    {
-      "id": "6095301f36742ea2d05009445fe0ff58a433df24",
-      "canonical_key": "url:https://www.fightaging.org/archives/2027/01/diverse-roles-for-megakaryocytes-in-aging",
-      "site_id": "official_rss",
-      "site_name": "机构与行业 RSS",
-      "source": "Fight Aging!",
-      "source_type": "news",
-      "title": "Diverse Roles for Megakaryocytes in Aging",
-      "title_en": "Diverse Roles for Megakaryocytes in Aging",
-      "url": "https://www.fightaging.org/archives/2027/01/diverse-roles-for-megakaryocytes-in-aging",
-      "published_at": "2027-01-01T11:06:06Z",
-      "first_seen_at": "2027-01-01T17:27:01.962011Z",
-      "last_seen_at": "2027-01-02T06:21:42.749991Z",
-      "ai_is_related": false,
-      "ai_score": 0.16,
-      "longevity_is_related": true,
-      "longevity_score": 0.6,
-      "signal_score": 0.46,
-      "domain_score": 0.6,
-      "relevance_tier": "related",
-      "relevance_path": "longevity_background",
-      "selection_reason": "生命延续背景研究",
-      "topics": [
-        "ai_longevity"
-      ],
-      "primary_topic": "ai_longevity",
-      "study_subject": "unknown",
-      "publication_stage": "secondary_report",
-      "evidence_type": "news",
-      "risk_flags": [
-        "secondary_source",
-        "not_primary_evidence"
-      ],
-      "relevance_reason": "missing_ai_signal",
-      "ai_signals": [],
-      "longevity_signals": [
-        "aging"
-      ],
-      "noise_signals": [],
-      "demographic_noise_signals": [],
-      "non_biological_noise_signals": [],
-      "biomedical_signals": [],
-      "biological_context_signals": [
-        "cell",
-        "immune"
       ]
     }
   ]
